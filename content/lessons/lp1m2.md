@@ -155,15 +155,9 @@ title: Management OF or IN the cloud?
 flowchart TD
     Q{"What is being described?"}
     Q -->|"What Azure does to<br/>your resources"| O["Management OF the cloud"]
-    O --> O1["Autoscale"]
-    O --> O2["Deploy from a template"]
-    O --> O3["Replace failing resources"]
-    O --> O4["Alerts from metrics"]
+    O --> O1["Autoscale<br/>Deploy from a template<br/>Replace failing resources<br/>Alerts from metrics"]
     Q -->|"How you reach<br/>and control them"| I["Management IN the cloud"]
-    I --> I1["Web portal"]
-    I --> I2["Command line"]
-    I --> I3["APIs"]
-    I --> I4["PowerShell"]
+    I --> I1["Web portal<br/>Command line<br/>APIs<br/>PowerShell"]
 ```
 
 **Key facts**

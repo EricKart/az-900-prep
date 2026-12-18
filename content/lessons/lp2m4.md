@@ -194,9 +194,9 @@ Moving house: **Azure Migrate** is the moving company's **planning office** that
 ---
 title: Online or offline migration?
 ---
-flowchart LR
+flowchart TD
     Q{"How much data,<br/>how good is the network?"}
-    Q -->|"Servers, databases, web apps<br/>over the network"| M["Azure Migrate"]
+    Q -->|"Servers, databases, apps<br/>over the network"| M["Azure Migrate"]
     M --> M1["Discover and assess"]
     M1 --> M2["Migrate and track"]
     Q -->|"Tens of terabytes,<br/>slow or limited network"| B["Azure Data Box"]
@@ -236,7 +236,7 @@ flowchart TD
     Q{"How do you want<br/>to move files?"}
     Q -->|"Command line or script"| A["AzCopy<br/>one-way sync, also works<br/>with other clouds"]
     Q -->|"A desktop app<br/>with a window"| S["Storage Explorer<br/>uses AzCopy underneath"]
-    Q -->|"Keep a Windows file server<br/>in step with Azure"| F["Azure File Sync<br/>two-way sync, cloud tiering"]
+    Q -->|"Keep a file server<br/>in step with Azure"| F["Azure File Sync<br/>two-way sync, cloud tiering"]
 ```
 
 **Key facts**

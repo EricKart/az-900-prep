@@ -98,7 +98,7 @@ A **region** is a city. **Availability zones** are separate buildings in that ci
 ---
 title: How many zones and regions survive?
 ---
-flowchart LR
+flowchart TD
     D["Datacenter<br/>own power, cooling, network"] --> Z["Availability zone<br/>one or more datacenters"]
     Z --> R["Region<br/>3 or more zones<br/>where zones are supported"]
     R --> P["Region pair<br/>same geography,<br/>usually 300+ miles apart"]

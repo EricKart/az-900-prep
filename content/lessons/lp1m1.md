@@ -126,7 +126,7 @@ flowchart TD
     Q{"What does the<br/>company need?"}
     Q -->|"Hardware used by one<br/>organization only"| P["Private cloud<br/>full control, you pay for it"]
     Q -->|"No hardware to buy,<br/>pay for what you use"| U["Public cloud<br/>run by a provider"]
-    Q -->|"Keep some systems private,<br/>use public cloud for the rest"| H["Hybrid cloud<br/>private and public connected"]
+    Q -->|"Some systems private,<br/>the rest public"| H["Hybrid cloud<br/>private and public connected"]
     Q -->|"Two or more<br/>public cloud providers"| M["Multicloud<br/>you manage each one"]
 ```
 
@@ -167,9 +167,9 @@ title: CapEx or OpEx?
 ---
 flowchart LR
     Q{"How do you pay?"}
-    Q -->|"Up front, for things you own"| C["CapEx<br/>servers, building, network gear"]
+    Q -->|"Up front,<br/>for things you own"| C["CapEx<br/>servers, building, network gear"]
     C --> CR["You guess capacity:<br/>too much is idle,<br/>too little is slow"]
-    Q -->|"As you go, for what you use"| O["OpEx<br/>consumption-based cloud"]
+    Q -->|"As you go,<br/>for what you use"| O["OpEx<br/>consumption-based cloud"]
     O --> OR["You follow demand:<br/>add at peaks,<br/>release afterwards"]
 ```
 

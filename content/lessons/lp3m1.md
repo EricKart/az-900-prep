@@ -135,7 +135,7 @@ title: Which cost alert?
 flowchart TD
     Q{"What should trigger it?"}
     Q -->|"Spending reaches<br/>your budget amount"| B["Budget alert<br/>cost or usage"]
-    Q -->|"The prepaid Enterprise<br/>Agreement credit runs down"| C["Credit alert<br/>at 90% and 100%"]
+    Q -->|"Enterprise Agreement<br/>prepaid credit runs down"| C["Credit alert<br/>at 90% and 100%"]
     Q -->|"A department uses up<br/>its quota"| D["Department spending<br/>quota alert"]
     B --> A["Can start automation<br/>through an action group"]
 ```

@@ -101,7 +101,7 @@ SaaS is a **hotel room**. Everything is ready when you arrive. You can't knock d
 ---
 title: How much is left for you?
 ---
-flowchart LR
+flowchart TD
     I["IaaS<br/>OS, middleware, apps, data"] -->|"hand over the OS<br/>and runtime"| P["PaaS<br/>apps, data"]
     P -->|"hand over the app too"| S["SaaS<br/>data, devices, accounts"]
     S --> E["Examples<br/>email, messaging,<br/>finance software"]

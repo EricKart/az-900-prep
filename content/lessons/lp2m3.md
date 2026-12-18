@@ -22,7 +22,7 @@ A virtual network is your **private office floor in Azure**. Subnets are rooms, 
 ---
 title: Inside a virtual network
 ---
-flowchart LR
+flowchart TD
     I["Internet"] --> L["Public IP or<br/>load balancer"]
     L --> N["Network security group<br/>allow or deny rules"]
     N --> W["Subnet: web<br/>10.0.1.0/24"]
@@ -117,14 +117,14 @@ A VPN is a sealed tube on the public road. **ExpressRoute is your own private ro
 ---
 title: VPN or ExpressRoute?
 ---
-flowchart LR
+flowchart TD
     O["On-premises network"] --> Q{"How should it connect?"}
     Q -->|"Encrypted, over the<br/>public internet"| V["VPN Gateway<br/>quicker and cheaper to set up"]
     Q -->|"Private, through a<br/>connectivity provider"| E["ExpressRoute circuit<br/>steady latency,<br/>high throughput"]
     V --> A["Azure"]
     E --> A
     E --> M["Microsoft 365"]
-    V -.->|"can be the backup path for"| E
+    V -.->|"can be<br/>the backup path"| E
 ```
 
 **Key facts**
@@ -156,7 +156,7 @@ Azure DNS is the **phone book** for your domain names, hosted on Azure's worldwi
 ---
 title: How a name becomes an address
 ---
-flowchart LR
+flowchart TD
     U["Browser asks for<br/>www.contoso.com"] --> D["Azure DNS<br/>nearest server answers"]
     D --> R["Record set<br/>A, AAAA, CNAME or alias"]
     R --> I["IP address or<br/>Azure resource"]

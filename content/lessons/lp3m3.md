@@ -131,7 +131,7 @@ ARM is the **front desk of a hotel**. Whether you phone, email or walk in (porta
 ---
 title: Every request goes through ARM
 ---
-flowchart LR
+flowchart TD
     T["Portal, PowerShell, CLI,<br/>SDK or template"] --> A["Azure Resource Manager<br/>authenticates and authorizes"]
     A --> S["Azure service"]
     S --> R["Resource created,<br/>updated or deleted"]

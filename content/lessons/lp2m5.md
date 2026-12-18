@@ -27,7 +27,7 @@ Microsoft Entra ID is the **cloud reception desk** that checks who you are befor
 ---
 title: Entra ID and your existing directory
 ---
-flowchart LR
+flowchart TD
     A["On-premises<br/>Active Directory"] -->|"Entra Connect<br/>synchronizes identities"| E["Microsoft Entra ID<br/>cloud identity"]
     E --> S["Azure, Microsoft 365,<br/>other SaaS apps"]
     E -->|"one-way sync"| D["Entra Domain Services<br/>managed domain"]
@@ -109,7 +109,7 @@ title: Which external identity option?
 flowchart TD
     Q{"Who is the outsider?"}
     Q -->|"Partner working<br/>in your apps"| B["B2B collaboration<br/>a guest user in your directory"]
-    Q -->|"Another Entra organization,<br/>in Teams shared channels"| D["B2B direct connect<br/>mutual trust, not in<br/>your directory"]
+    Q -->|"Another Entra tenant,<br/>Teams shared channels"| D["B2B direct connect<br/>mutual trust, not in<br/>your directory"]
     Q -->|"Customers of an app<br/>you publish"| C["External ID for customers"]
 ```
 
@@ -174,7 +174,7 @@ RBAC is a **key ring by job title**. Instead of cutting keys for each person, yo
 ---
 title: The three parts of a role assignment
 ---
-flowchart LR
+flowchart TD
     W["WHO<br/>user, group, service<br/>principal, managed identity"] --> R["WHAT<br/>role: Reader, Contributor,<br/>Owner or custom"]
     R --> S["WHERE<br/>scope"]
     S --> M["Management group"]
@@ -212,7 +212,7 @@ Old security was a **castle with a moat**: once inside, you were trusted. Zero T
 ---
 title: Zero Trust on every request
 ---
-flowchart LR
+flowchart TD
     R["Request arrives<br/>inside or outside<br/>the network"] --> V["Verify explicitly<br/>check all data points"]
     V --> L["Use least privilege<br/>just enough, just in time"]
     L --> A["Assume breach<br/>segment, encrypt, monitor"]

@@ -28,7 +28,7 @@ flowchart TD
     Q{"What do you need?"}
     Q -->|"Full control of one OS"| V["Azure virtual machine"]
     Q -->|"Many identical VMs that<br/>grow and shrink with load"| S["Virtual machine scale set<br/>load balanced, autoscale"]
-    Q -->|"A few VMs that must not all<br/>go down together"| A["Availability set"]
+    Q -->|"A few VMs that must<br/>not all go down together"| A["Availability set"]
     A --> U["Update domains<br/>reboot in turns"]
     A --> F["Fault domains<br/>separate power and<br/>network switch"]
 ```
@@ -72,7 +72,7 @@ Azure Virtual Desktop puts the **whole Windows desktop in the cloud**. Staff sig
 ---
 title: How a user reaches a virtual desktop
 ---
-flowchart LR
+flowchart TD
     U["User on any device<br/>Windows, Mac, phone, browser"] --> E["Microsoft Entra ID<br/>sign-in and MFA"]
     E --> A["Azure Virtual Desktop"]
     A --> H["Session host VM<br/>Windows multi-session"]
@@ -108,8 +108,8 @@ title: Which container service?
 ---
 flowchart TD
     C["You have a container image"] --> Q{"What do you need<br/>around it?"}
-    Q -->|"Just run it, fast and simple"| I["Azure Container Instances"]
-    Q -->|"Scaling and load balancing,<br/>no cluster to manage"| A["Azure Container Apps"]
+    Q -->|"Just run it,<br/>fast and simple"| I["Azure Container Instances"]
+    Q -->|"Scaling built in,<br/>no cluster to manage"| A["Azure Container Apps"]
     Q -->|"Full orchestration of<br/>many containers"| K["Azure Kubernetes Service"]
 ```
 
@@ -181,9 +181,9 @@ Need a **ready-made skill** (read text, recognize images)? Use **Azure AI servic
 ---
 title: Which AI or IoT service?
 ---
-flowchart TD
+flowchart LR
     Q{"What are you building?"}
-    Q -->|"Ready-made vision, speech,<br/>language through an API"| A["Azure AI services"]
+    Q -->|"Ready-made vision,<br/>speech or language"| A["Azure AI services"]
     Q -->|"Chat or content generation"| O["Azure OpenAI Service"]
     Q -->|"Your own trained model"| M["Azure Machine Learning"]
     Q -->|"Two-way messages<br/>with devices"| H["Azure IoT Hub"]
