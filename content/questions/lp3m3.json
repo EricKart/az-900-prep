@@ -1,0 +1,1423 @@
+{
+ "module": "lp3m3",
+ "title": "Describe features and tools for managing and deploying Azure resources",
+ "questions": [
+  {
+   "id": "lp3m3-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A new admin prefers clicking through a graphical interface in a web browser instead of typing commands. Which tool fits?",
+   "options": [
+    {
+     "text": "Azure CLI",
+     "why": "The Azure CLI is a command-line tool, not a graphical interface."
+    },
+    {
+     "text": "Bicep",
+     "why": "Bicep is a declarative language for deployment templates, not a console."
+    },
+    {
+     "text": "Azure PowerShell",
+     "why": "Azure PowerShell is a command-line shell that runs cmdlets."
+    },
+    {
+     "text": "Azure portal",
+     "why": "Correct. The Azure portal is a web-based, unified console with a GUI."
+    }
+   ],
+   "answer": 3,
+   "hint": "Graphical and in the browser, so no command line and no template language.",
+   "explain": "The Azure portal is the GUI alternative to command-line tools.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which TWO command-line experiences can you choose in Azure Cloud Shell? (Select two.)",
+   "options": [
+    {
+     "text": "Visual Basic scripts",
+     "why": "Visual Basic isn't one of the Cloud Shell experiences."
+    },
+    {
+     "text": "Windows Command Prompt (cmd.exe)",
+     "why": "Cloud Shell offers PowerShell and Bash, not the Windows Command Prompt."
+    },
+    {
+     "text": "Azure CLI (Bash)",
+     "why": "Correct. Cloud Shell supports the Azure CLI, which uses Bash."
+    },
+    {
+     "text": "Azure PowerShell",
+     "why": "Correct. Cloud Shell supports Azure PowerShell."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "hint": "One choice uses cmdlets, the other uses Bash.",
+   "explain": "Azure Cloud Shell supports both Azure PowerShell and the Azure CLI (Bash), so you can use whichever you know.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-003",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A trainer has a class of students on locked-down lab PCs where they can't install any software. The students need to run Azure CLI commands today. What should they use?",
+   "options": [
+    {
+     "text": "The pricing calculator",
+     "why": "The pricing calculator estimates costs. It can't run commands."
+    },
+    {
+     "text": "Azure Cloud Shell from the Azure portal",
+     "why": "Correct. Cloud Shell runs in the browser with no local installation, and supports the Azure CLI."
+    },
+    {
+     "text": "Install the Azure CLI on each PC",
+     "why": "The PCs are locked down, so installing software isn't possible."
+    },
+    {
+     "text": "Azure Arc",
+     "why": "Azure Arc manages non-Azure resources. It isn't a command shell."
+    }
+   ],
+   "answer": 1,
+   "hint": "Nothing can be installed. Which option runs in the browser with the tools ready?",
+   "explain": "Cloud Shell is browser-based, needs no installation, and is already authenticated with your Azure credentials.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-004",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Why does Microsoft Learn describe the Azure portal as resilient?",
+   "options": [
+    {
+     "text": "It's present in every Azure datacenter, with no maintenance downtime",
+     "why": "Correct. Its presence in every Azure datacenter protects it from individual datacenter failures, and it updates continuously without maintenance downtime."
+    },
+    {
+     "text": "It runs in one central datacenter with extra physical security",
+     "why": "Being in a single datacenter would make it less resilient. It's actually present in every Azure datacenter."
+    },
+    {
+     "text": "It can be installed locally for times when the internet is down",
+     "why": "The portal is web-based. There's no locally installed version."
+    },
+    {
+     "text": "It automatically backs up your resources to another region each night",
+     "why": "Resilience here means the portal itself stays available. It doesn't mean the portal backs up your resources."
+    }
+   ],
+   "answer": 0,
+   "explain": "The portal maintains a presence in every Azure datacenter, which makes it resilient and close to users, and it updates without downtime.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-005",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "You must sign in again inside Azure Cloud Shell before you can manage your resources.",
+     "answer": false,
+     "why": "Cloud Shell is already authenticated with your Azure credentials, so it knows who you are and what you can do."
+    },
+    {
+     "text": "You can create custom dashboards in the Azure portal.",
+     "answer": true,
+     "why": "Custom dashboards for an organized view of resources are a portal feature."
+    },
+    {
+     "text": "The Azure portal requires scheduled maintenance downtime each month.",
+     "answer": false,
+     "why": "The portal updates continuously and requires no downtime for maintenance."
+    },
+    {
+     "text": "Azure Cloud Shell needs no local installation or configuration.",
+     "answer": true,
+     "why": "It's a browser-based shell experience."
+    }
+   ],
+   "hint": "The shell uses your existing sign-in, and the portal is designed to stay available during updates.",
+   "explain": "Cloud Shell is pre-authenticated and needs no install; the portal has dashboards and no maintenance downtime.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-006",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each requirement to the best tool.",
+   "choices": [
+    "Azure portal",
+    "Azure Cloud Shell"
+   ],
+   "items": [
+    {
+     "text": "A new manager wants to click around and see all resources visually",
+     "answer": 0,
+     "why": "The portal is the graphical interface, ideal for exploring visually."
+    },
+    {
+     "text": "An admin on a borrowed laptop needs to run a PowerShell command with no installs",
+     "answer": 1,
+     "why": "Cloud Shell runs in the browser, with PowerShell available and no installation."
+    },
+    {
+     "text": "The operations team wants a shared custom dashboard of key resources",
+     "answer": 0,
+     "why": "Custom dashboards are created in the portal."
+    }
+   ],
+   "explain": "Visual exploring and dashboards → portal. Commands in a browser with nothing installed → Cloud Shell.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-007",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Cloud Shell opens and immediately lists only the subscriptions you have access to. Why?",
+   "options": [
+    {
+     "text": "Cloud Shell is authenticated with your own Azure credentials",
+     "why": "Correct. Cloud Shell inherently knows who you are and what permissions you have."
+    },
+    {
+     "text": "Cloud Shell shows a random sample of subscriptions",
+     "why": "The list isn't random. It reflects your access."
+    },
+    {
+     "text": "Cloud Shell uses a shared admin account for everyone",
+     "why": "Cloud Shell isn't a shared admin account. It uses your own credentials."
+    },
+    {
+     "text": "Cloud Shell reads the subscriptions from the pricing calculator",
+     "why": "The pricing calculator isn't connected to Cloud Shell or your subscriptions."
+    }
+   ],
+   "answer": 0,
+   "hint": "The list matches your access. Whose identity is the shell using?",
+   "explain": "Because Cloud Shell is authenticated with your Azure credentials, everything you do there is limited to your own permissions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-008",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin with low vision wants to adjust how the Azure portal looks and behaves for them. What does Learn say the portal supports?",
+   "options": [
+    {
+     "text": "Nothing; the portal can't be customized",
+     "why": "The portal supports custom dashboards and accessibility options."
+    },
+    {
+     "text": "Changing the subscription name",
+     "why": "Renaming a subscription isn't an accessibility setting."
+    },
+    {
+     "text": "Configuring accessibility options",
+     "why": "Correct. Learn lists configuring accessibility options for an optimal experience."
+    },
+    {
+     "text": "Switching to a sovereign region",
+     "why": "Sovereign regions are for compliance, not portal accessibility."
+    }
+   ],
+   "answer": 2,
+   "hint": "The question is about accessibility. Can the portal be adjusted by each user?",
+   "explain": "Portal: build/manage/monitor, custom dashboards, accessibility options.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-009",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin opens Azure Cloud Shell for the first time. Where in the Azure portal do they start it, and what do they choose?",
+   "options": [
+    {
+     "text": "Open Azure Advisor, then choose a category",
+     "why": "Advisor gives recommendations."
+    },
+    {
+     "text": "Select the Cloud Shell icon, then choose PowerShell or Bash (Azure CLI)",
+     "why": "Correct. Learn: open Cloud Shell from the Cloud Shell icon in the portal and choose Azure PowerShell or the Azure CLI (Bash)."
+    },
+    {
+     "text": "Open the Service Trust Portal, then pin it",
+     "why": "The Service Trust Portal holds compliance documents."
+    },
+    {
+     "text": "Install it from a USB drive, then choose Windows or Linux",
+     "why": "Cloud Shell needs no local installation."
+    }
+   ],
+   "answer": 1,
+   "explain": "Cloud Shell: browser-based, no install, signed in with your credentials, PowerShell or Bash.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-010",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What is the main difference between Azure PowerShell and the Azure CLI?",
+   "options": [
+    {
+     "text": "PowerShell runs on Windows but not Linux",
+     "why": "Azure PowerShell can be installed on Windows, Linux and Mac."
+    },
+    {
+     "text": "The Azure CLI can manage more services",
+     "why": "They're functionally equivalent, so neither manages more services."
+    },
+    {
+     "text": "The CLI can't be installed on a computer",
+     "why": "The CLI can be installed on Windows, Linux and Mac, as well as used in Cloud Shell."
+    },
+    {
+     "text": "The syntax of the commands they use",
+     "why": "Correct. They're functionally equivalent; PowerShell uses PowerShell commands and the CLI uses Bash commands."
+    }
+   ],
+   "answer": 3,
+   "hint": "Both tools can do nearly the same things and run on the same systems. What do you type differently?",
+   "explain": "The Azure CLI and Azure PowerShell can do the same things. Pick the one whose syntax you know.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-011",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What are the commands in Azure PowerShell called?",
+   "options": [
+    {
+     "text": "Blades",
+     "why": "Blades are panes in the Azure portal."
+    },
+    {
+     "text": "Initiatives",
+     "why": "Initiatives are groups of Azure Policy definitions."
+    },
+    {
+     "text": "Templates",
+     "why": "Templates are declarative files used by ARM, not PowerShell commands."
+    },
+    {
+     "text": "Cmdlets",
+     "why": "Correct. PowerShell commands are called cmdlets (command-lets)."
+    }
+   ],
+   "answer": 3,
+   "explain": "Azure PowerShell runs cmdlets, which call the Azure REST API to perform management tasks.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-012",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin uses Bash every day on Linux and wants to script Azure tasks. Which tool fits their skills best?",
+   "options": [
+    {
+     "text": "Azure PowerShell",
+     "why": "Azure PowerShell would work too, but it uses PowerShell syntax rather than the Bash the admin already knows."
+    },
+    {
+     "text": "Azure CLI",
+     "why": "Correct. The Azure CLI uses Bash commands and installs on Linux, so it matches the admin's skills."
+    },
+    {
+     "text": "Azure portal",
+     "why": "The portal is a graphical tool, not a Bash scripting tool."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor gives recommendations. It doesn't run scripts."
+    }
+   ],
+   "answer": 1,
+   "explain": "Because both tools have the same capabilities, the choice mainly comes down to which language you're familiar with.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-013",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Copilot in Azure drafts a script to resize several production VMs. According to Microsoft Learn, what should the admin do next?",
+   "options": [
+    {
+     "text": "Validate the recommendation, confirm permissions and review the changes before applying them",
+     "why": "Correct. Treat Copilot as an operational assistant: validate, confirm permissions and review changes first."
+    },
+    {
+     "text": "Send the script to the Service Trust Portal for approval",
+     "why": "The Service Trust Portal doesn't approve scripts."
+    },
+    {
+     "text": "Run it in production straight away, because Copilot validates its own output",
+     "why": "Learn says you should still validate recommendations before applying them in production."
+    },
+    {
+     "text": "Convert it into a budget alert",
+     "why": "A budget alert is a cost notification, not a way to run or review scripts."
+    }
+   ],
+   "answer": 0,
+   "explain": "Copilot speeds up work, but you remain responsible for validating its recommendations, especially in production.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-014",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure PowerShell cmdlets call the Azure REST API to perform management tasks.",
+     "answer": true,
+     "why": "Learn says cmdlets call the Azure REST API to perform management tasks in Azure."
+    },
+    {
+     "text": "The Azure CLI can manage some Azure services that Azure PowerShell can't.",
+     "answer": false,
+     "why": "The Azure CLI is functionally equivalent to Azure PowerShell. The difference is syntax."
+    },
+    {
+     "text": "Capturing Azure CLI commands in a script makes a process repeatable and automatable.",
+     "answer": true,
+     "why": "Scripts turn one-off commands into a repeatable, automatable process."
+    },
+    {
+     "text": "Azure PowerShell can be installed on macOS.",
+     "answer": true,
+     "why": "Azure PowerShell can be installed on Windows, Linux and Mac."
+    }
+   ],
+   "hint": "Both tools call the same API, so their abilities are equivalent.",
+   "explain": "Both tools call the same API, have the same capabilities, are scriptable, and run on all major platforms.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-015",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each task to the tool that suits it best.",
+   "choices": [
+    "Azure PowerShell",
+    "Azure CLI",
+    "Copilot in Azure"
+   ],
+   "items": [
+    {
+     "text": "A Windows admin who knows PowerShell wants to automate nightly VM shutdowns",
+     "answer": 0,
+     "why": "They already know PowerShell, and cmdlets can be scripted for routine maintenance."
+    },
+    {
+     "text": "A Linux engineer wants to script resource creation using Bash",
+     "answer": 1,
+     "why": "The Azure CLI uses Bash commands."
+    },
+    {
+     "text": "A new team member asks in plain English what a storage account setting does, and wants a draft command",
+     "answer": 2,
+     "why": "Copilot gives contextual guidance in natural language and can draft commands."
+    }
+   ],
+   "hint": "Cmdlets, Bash-style commands or plain-language questions?",
+   "explain": "PowerShell for PowerShell users, the CLI for Bash users, and Copilot for natural-language help and drafts.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-016",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A team says: \"We'll use Copilot in Azure's agent-like workflow, so we can skip permission checks and change reviews.\" What's the problem?",
+   "options": [
+    {
+     "text": "Copilot in Azure works in the portal home page alone",
+     "why": "Learn doesn't describe any such limit on Copilot in Azure."
+    },
+    {
+     "text": "Nothing; Microsoft reviews agent-like workflows for you",
+     "why": "Microsoft doesn't review your changes for you. You remain responsible."
+    },
+    {
+     "text": "Copilot in Azure can't help with multi-step tasks",
+     "why": "Learn says some Copilot workflows can be agent-like and coordinate multi-step tasks."
+    },
+    {
+     "text": "You still validate, confirm permissions and review changes",
+     "why": "Correct. Even with agent-like help, you still validate, confirm permissions and review changes before applying them."
+    }
+   ],
+   "answer": 3,
+   "hint": "An assistant can propose changes. Who is accountable for them?",
+   "explain": "Copilot in Azure is an assistant. Reviews and permission checks are still your job.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-017",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin needs to make one quick change to one resource, once. Can they run a single Azure PowerShell cmdlet for this?",
+   "options": [
+    {
+     "text": "Yes, from the Service Trust Portal",
+     "why": "The Service Trust Portal doesn't run commands."
+    },
+    {
+     "text": "No, PowerShell creates resources but can't change them",
+     "why": "Cmdlets handle setup, maintenance and teardown too."
+    },
+    {
+     "text": "No, cmdlets run inside large scripts",
+     "why": "Scripts are optional; single cmdlets work."
+    },
+    {
+     "text": "Yes, cmdlets can run independently",
+     "why": "Correct. Learn: cmdlets can be run independently to handle one-off changes, or combined for complex actions."
+    }
+   ],
+   "answer": 3,
+   "hint": "Cmdlets are small building blocks. Do they need a script around them?",
+   "explain": "PowerShell: one-off cmdlets or combined scripts for repeatable automation.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-018",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team new to Azure asks how Copilot in Azure can help them. Which TWO uses does Learn describe? (Select two.)",
+   "options": [
+    {
+     "text": "Bypass Azure RBAC for faster changes",
+     "why": "Copilot doesn't bypass permissions; you still confirm them."
+    },
+    {
+     "text": "Replace Azure Resource Manager entirely",
+     "why": "All requests still go through Resource Manager."
+    },
+    {
+     "text": "Explore services in natural language",
+     "why": "Correct. Copilot gives contextual guidance in natural language to explore services and configuration options."
+    },
+    {
+     "text": "Draft commands or scripts for tasks",
+     "why": "Correct. Copilot can draft commands or scripts."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "hint": "Copilot helps you find out and prepare. It doesn't remove controls.",
+   "explain": "Copilot: explore, understand and draft. You still validate and review.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-019",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company wants Azure management, compliance and monitoring for servers in its own datacenter and in another cloud. Which service fits?",
+   "options": [
+    {
+     "text": "Azure Monitor",
+     "why": "Azure Monitor collects monitoring data, but Arc is the service that extends Azure management and compliance to outside resources."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor makes recommendations for Azure resources. It doesn't bring outside resources under Azure management."
+    },
+    {
+     "text": "Azure Policy",
+     "why": "Azure Policy enforces rules, but it reaches outside resources through Arc, not on its own."
+    },
+    {
+     "text": "Azure Arc",
+     "why": "Correct. Azure Arc extends Azure compliance and monitoring to hybrid and multicloud configurations."
+    }
+   ],
+   "answer": 3,
+   "hint": "The servers are outside Azure but should be managed as if they were inside.",
+   "explain": "Azure Arc works with Azure Resource Manager to give one management platform across Azure, on-premises and other clouds.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-020",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which TWO resource types hosted outside Azure can Azure Arc manage? (Select two.)",
+   "options": [
+    {
+     "text": "Servers",
+     "why": "Correct. Servers are on the list."
+    },
+    {
+     "text": "Kubernetes clusters",
+     "why": "Correct. Kubernetes clusters are on the list."
+    },
+    {
+     "text": "Printers in an office",
+     "why": "Office printers aren't something Arc manages."
+    },
+    {
+     "text": "Microsoft Teams channels",
+     "why": "Teams channels are Microsoft 365 content, not Arc resources."
+    }
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "hint": "Think of the infrastructure an IT team runs in its own datacenter or in another cloud.",
+   "explain": "Arc can manage servers, Kubernetes clusters, Azure data services, SQL Server and virtual machines (preview) outside Azure.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-021",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "What does Azure Arc do with a Linux server running in your own datacenter when you connect it?",
+   "options": [
+    {
+     "text": "It moves the server's licenses into a Reservation",
+     "why": "Arc has nothing to do with Reservations."
+    },
+    {
+     "text": "It shuts the server down and creates a matching Azure VM",
+     "why": "Arc doesn't shut down or replace servers."
+    },
+    {
+     "text": "It projects the server into ARM to manage it from Azure",
+     "why": "Correct. Arc projects non-Azure resources into Azure Resource Manager, so you can manage them with Azure tools."
+    },
+    {
+     "text": "It migrates the server's disks into Azure Storage",
+     "why": "Arc doesn't migrate data. The server keeps running where it is."
+    }
+   ],
+   "answer": 2,
+   "hint": "The server stays where it is. What changes is where you control it from.",
+   "explain": "Arc projects existing non-Azure resources into ARM, so they can be managed together with your Azure resources.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-022",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company runs workloads in Azure, its own datacenter and another public cloud. It wants one consistent way to apply policy and track inventory across all three. What should it use?",
+   "options": [
+    {
+     "text": "A ReadOnly resource lock",
+     "why": "Locks prevent deletion or changes of Azure resources. They don't extend management to other environments."
+    },
+    {
+     "text": "Azure Status",
+     "why": "Azure Status shows global Azure health. It can't manage resources."
+    },
+    {
+     "text": "Azure Arc",
+     "why": "Correct. This is Learn's practical scenario: Arc applies consistent governance, policy and inventory tracking across environments from Azure."
+    },
+    {
+     "text": "The Azure pricing calculator",
+     "why": "The pricing calculator estimates Azure costs only."
+    }
+   ],
+   "answer": 2,
+   "hint": "Three locations, one way to manage them. Which service extends Azure management beyond Azure?",
+   "explain": "Azure Arc replaces disconnected tools with one Azure-based way to govern hybrid and multicloud environments.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-023",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Arc works with Azure Resource Manager.",
+     "answer": true,
+     "why": "Learn says Azure Arc works with ARM to extend compliance and monitoring."
+    },
+    {
+     "text": "Azure Arc can manage SQL Server instances running outside Azure.",
+     "answer": true,
+     "why": "SQL Server is on the list of resource types Arc can manage outside Azure."
+    },
+    {
+     "text": "You need Azure Arc to manage virtual machines that already run in Azure.",
+     "answer": false,
+     "why": "Azure VMs are already managed by ARM. Arc is for resources outside Azure."
+    },
+    {
+     "text": "Connecting a server to Azure Arc moves its workload into an Azure region.",
+     "answer": false,
+     "why": "Arc doesn't migrate anything. The server keeps running where it is."
+    }
+   ],
+   "explain": "Arc works with ARM to manage non-Azure resources, including SQL Server, without moving them.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-024",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each scenario to the right service.",
+   "choices": [
+    "Azure Arc",
+    "Azure Migrate",
+    "Azure Policy"
+   ],
+   "items": [
+    {
+     "text": "Manage on-premises Kubernetes clusters from the Azure portal, where they keep running",
+     "answer": 0,
+     "why": "Arc projects existing non-Azure resources into Azure for management, without moving them."
+    },
+    {
+     "text": "Move on-premises servers so they run in Azure from now on",
+     "answer": 1,
+     "why": "Moving workloads into Azure is a migration, which is Azure Migrate's job (path 2)."
+    },
+    {
+     "text": "Enforce a tagging rule on resources in Azure and on Arc-enabled servers",
+     "answer": 2,
+     "why": "Azure Policy enforces rules. Arc makes it possible to apply Azure Policy to non-Azure resources too."
+    }
+   ],
+   "explain": "Arc manages where things already are, Migrate moves things into Azure, and Policy enforces rules (on Azure and Arc-enabled resources).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-025",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An engineer says: \"We'll use Azure Arc so we can stop paying for our AWS VMs. Arc will move them to Azure.\" What's wrong with this?",
+   "options": [
+    {
+     "text": "Arc supports Windows servers but not Linux",
+     "why": "Arc isn't limited to Windows. It manages servers and Kubernetes clusters regardless of platform."
+    },
+    {
+     "text": "Arc manages resources where they run; it doesn't migrate them",
+     "why": "Correct. Arc lets you manage multicloud resources as if they were in Azure, but they stay where they are. A migration tool would move them."
+    },
+    {
+     "text": "Arc can manage AWS storage but not VMs",
+     "why": "Learn lists servers and virtual machines (preview) among the types Arc manages."
+    },
+    {
+     "text": "Arc needs every resource to sit in the same Azure region",
+     "why": "Arc manages resources outside Azure, so 'the same Azure region' doesn't apply."
+    }
+   ],
+   "answer": 1,
+   "explain": "Arc projects resources into ARM for management. It doesn't change where they run, so it won't reduce what you pay the other provider.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-026",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Besides servers and Kubernetes clusters, which resource type does Learn list that Azure Arc can manage outside Azure?",
+   "options": [
+    {
+     "text": "Azure DNS zones",
+     "why": "DNS zones are Azure resources, not something Arc brings in from outside."
+    },
+    {
+     "text": "Azure data services",
+     "why": "Correct. Learn lists servers, Kubernetes clusters, Azure data services, SQL Server and virtual machines (preview)."
+    },
+    {
+     "text": "Azure Advisor recommendations",
+     "why": "Advisor recommendations aren't Arc-managed resources."
+    },
+    {
+     "text": "Service Trust Portal documents",
+     "why": "Compliance documents aren't resources."
+    }
+   ],
+   "answer": 1,
+   "hint": "Learn's list also includes databases that run on your own infrastructure. Which option fits that description?",
+   "explain": "Arc outside Azure: servers, Kubernetes, Azure data services, SQL Server, VMs (preview).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-027",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An ops team runs traditional ITOps processes on-premises but wants to start introducing DevOps practices without abandoning what works. How does Learn say Azure Arc helps?",
+   "options": [
+    {
+     "text": "Move every workload to Azure before using Arc",
+     "why": "Arc manages resources where they are; no move is needed."
+    },
+    {
+     "text": "Keep ITOps while adding DevOps practices",
+     "why": "Correct. Learn lists continuing traditional ITOps while introducing DevOps practices as an Arc capability."
+    },
+    {
+     "text": "Replace all ITOps tools with Azure DNS",
+     "why": "DNS is unrelated to ITOps or DevOps tooling."
+    },
+    {
+     "text": "Use Arc after the team has fully adopted DevOps",
+     "why": "Learn presents Arc as a bridge for teams introducing DevOps."
+    }
+   ],
+   "answer": 1,
+   "hint": "The team doesn't want to drop what works. Does Arc force a choice between the two?",
+   "explain": "Arc: one management platform across Azure, on-premises and other clouds, for ITOps and DevOps.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-028",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What is Azure Resource Manager?",
+   "options": [
+    {
+     "text": "A browser-based shell",
+     "why": "The browser-based shell is Azure Cloud Shell."
+    },
+    {
+     "text": "The deployment and management service for Azure",
+     "why": "Correct. ARM is the deployment and management service and provides the management layer for creating, updating and deleting resources."
+    },
+    {
+     "text": "A service that monitors web application performance",
+     "why": "Monitoring web app performance is Application Insights."
+    },
+    {
+     "text": "A tool for estimating Azure costs",
+     "why": "Cost estimation is the pricing calculator."
+    }
+   ],
+   "answer": 1,
+   "hint": "It's the layer that receives every create, update and delete request.",
+   "explain": "Anytime you do anything with your Azure resources, Azure Resource Manager is involved.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-029",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Why do you get consistent results whether you use the Azure portal, Azure PowerShell or the Azure CLI?",
+   "options": [
+    {
+     "text": "The tools synchronize with each other every hour",
+     "why": "There's no hourly synchronization. Every request goes to ARM directly."
+    },
+    {
+     "text": "Every tool's request goes through the same ARM API",
+     "why": "Correct. All requests go through the same ARM API, so capabilities and results are consistent."
+    },
+    {
+     "text": "Microsoft support approves each request by hand",
+     "why": "Requests are processed automatically by ARM, not approved by support."
+    },
+    {
+     "text": "Each tool has its own copy of every resource",
+     "why": "Tools don't keep their own copies of resources."
+    }
+   ],
+   "answer": 1,
+   "hint": "Different front doors, the same place behind them. What do all the tools send their requests to?",
+   "explain": "ARM receives every request from tools, APIs and SDKs, which is why the different tools behave consistently.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-030",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "order",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Put these steps in order for what happens when you create a VM with the Azure CLI.",
+   "steps": [
+    "The Azure CLI sends the request",
+    "Azure Resource Manager receives the request",
+    "Azure Resource Manager authenticates and authorizes the request",
+    "Azure Resource Manager sends the request to the Azure service",
+    "The Azure service creates the VM"
+   ],
+   "hint": "The request is sent, checked, and only then carried out by the service.",
+   "explain": "Every tool sends its request to ARM. ARM authenticates and authorizes it, then hands it to the Azure service that performs the action.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-031",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Which TWO are benefits of Azure Resource Manager listed in Microsoft Learn? (Select two.)",
+   "options": [
+    {
+     "text": "Guarantee every resource costs the same in every region",
+     "why": "Prices vary by region (geography). ARM doesn't change that."
+    },
+    {
+     "text": "Manage a solution's resources as a group",
+     "why": "Correct. ARM lets you handle all the resources for a solution as a group."
+    },
+    {
+     "text": "Define dependencies so resources deploy in order",
+     "why": "Correct. ARM lets you define dependencies so resources deploy in the right order."
+    },
+    {
+     "text": "Automatically migrate on-premises servers into Azure",
+     "why": "Migration is done by Azure Migrate, not by ARM itself."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explain": "ARM benefits include declarative templates, group management, consistent redeployment, dependencies, built-in RBAC and tags.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-032",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Resource Manager authenticates and authorizes a request before the Azure service carries it out.",
+     "answer": true,
+     "why": "ARM authenticates and authorizes every request, then sends it to the service."
+    },
+    {
+     "text": "Requests made in the Azure portal bypass Azure Resource Manager.",
+     "answer": false,
+     "why": "Every tool, including the portal, goes through ARM."
+    },
+    {
+     "text": "RBAC is natively integrated into the Azure Resource Manager platform.",
+     "answer": true,
+     "why": "Learn lists access control through natively integrated RBAC as an ARM benefit."
+    }
+   ],
+   "hint": "Is there any tool that can go around the management layer?",
+   "explain": "ARM sits behind every tool, checks identity and permissions, and provides RBAC across all services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-033",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A user without permission tries to delete a VM, first in the portal and then with Azure PowerShell. Both attempts fail with the same authorization error. What explains this?",
+   "options": [
+    {
+     "text": "PowerShell copies the portal's error message",
+     "why": "PowerShell doesn't copy portal errors. It gets its own response from ARM."
+    },
+    {
+     "text": "The portal and PowerShell share a local cache of permissions",
+     "why": "There's no shared local cache. Permissions are checked centrally."
+    },
+    {
+     "text": "The VM has a Delete lock that was set in the portal",
+     "why": "Locks apply through ARM to every tool, not just the portal. Here the error is about authorization anyway."
+    },
+    {
+     "text": "Both requests are authorized by Azure Resource Manager in the same way",
+     "why": "Correct. ARM authorizes every request, whatever tool sends it, so the result is the same."
+    }
+   ],
+   "answer": 3,
+   "hint": "Two tools, the same error. Where is the permission actually checked?",
+   "explain": "Because ARM handles authentication and authorization for every request, permissions behave the same in every tool.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-034",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each Azure Resource Manager benefit to an example.",
+   "choices": [
+    "Manage resources as a group",
+    "Define dependencies",
+    "Built-in access control",
+    "Tags for cost reporting"
+   ],
+   "items": [
+    {
+     "text": "Delete the whole test environment, all resources together, after a project ends",
+     "answer": 0,
+     "why": "ARM lets you deploy, manage and monitor all the resources for a solution as a group."
+    },
+    {
+     "text": "Make sure the virtual network exists before the VM that uses it is created",
+     "answer": 1,
+     "why": "Dependencies make ARM deploy resources in the correct order."
+    },
+    {
+     "text": "Give the support team Reader access across all services in one consistent way",
+     "answer": 2,
+     "why": "RBAC is natively integrated into ARM, so access control works the same for all services."
+    },
+    {
+     "text": "Report costs per project across the subscription",
+     "answer": 3,
+     "why": "ARM supports tags to organize resources and support cost reporting."
+    }
+   ],
+   "hint": "Match each example to grouping, ordering, permissions or billing labels.",
+   "explain": "ARM manages groups of resources, orders deployments by dependency, enforces RBAC everywhere, and supports tags.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-035",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team redeploys its solution many times during development and wants confidence that resources end up the same each time. Which Azure Resource Manager benefit is this?",
+   "options": [
+    {
+     "text": "Region pairs for each deployment",
+     "why": "Region pairs are physical infrastructure for resilience."
+    },
+    {
+     "text": "Cost alerts for each deployment",
+     "why": "Cost alerts are part of Cost Management."
+    },
+    {
+     "text": "Consistent redeployment across the lifecycle",
+     "why": "Correct. Learn: re-deploy your solution throughout the development lifecycle with confidence resources are in a consistent state."
+    },
+    {
+     "text": "Built-in DDoS protection for templates",
+     "why": "DDoS protection isn't an ARM benefit."
+    }
+   ],
+   "answer": 2,
+   "explain": "ARM: consistent redeployment, group management, dependencies, RBAC, tags.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-036",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team manages Azure infrastructure with long step-by-step scripts and wants to describe WHAT to deploy instead. What does Learn say ARM lets them use?",
+   "options": [
+    {
+     "text": "The Azure pricing calculator",
+     "why": "The calculator estimates costs."
+    },
+    {
+     "text": "Azure Advisor recommendations",
+     "why": "Advisor recommends improvements."
+    },
+    {
+     "text": "Declarative JSON templates",
+     "why": "Correct. ARM lets you manage infrastructure through declarative templates rather than scripts; a template is a JSON file."
+    },
+    {
+     "text": "Resource locks on each resource",
+     "why": "Locks protect resources; they don't deploy them."
+    }
+   ],
+   "answer": 2,
+   "explain": "Declarative templates rather than scripts.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-037",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A trainee opens an Azure Resource Manager template for the first time. What format should they expect the file to be in?",
+   "options": [
+    {
+     "text": "CSV",
+     "why": "CSV is a data format, not a template format."
+    },
+    {
+     "text": "JSON",
+     "why": "Correct. ARM templates describe resources in declarative JSON."
+    },
+    {
+     "text": "YAML",
+     "why": "YAML is used by many other tools, but ARM templates aren't YAML."
+    },
+    {
+     "text": "XML",
+     "why": "ARM templates aren't XML."
+    }
+   ],
+   "answer": 1,
+   "hint": "It uses curly braces and name-value pairs.",
+   "explain": "A Resource Manager template is a JSON file that defines what you want to deploy.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-038",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A new engineer joins a team that practices infrastructure as code (IaC). How should they expect the team to work?",
+   "options": [
+    {
+     "text": "Defining infrastructure in code and templates, not by hand",
+     "why": "Correct. IaC means defining and managing infrastructure with code and templates."
+    },
+    {
+     "text": "Storing source code in Azure Storage",
+     "why": "Where you store code is unrelated to IaC."
+    },
+    {
+     "text": "Writing application code that runs on virtual machines",
+     "why": "That's application development, not infrastructure as code."
+    },
+    {
+     "text": "Letting Microsoft configure your infrastructure for you",
+     "why": "With IaC you define the infrastructure yourself, in code."
+    }
+   ],
+   "answer": 0,
+   "hint": "The setup is written in files that can be reviewed and reused.",
+   "explain": "IaC replaces manual clicking with code, from scripts up to ARM templates and Bicep.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-039",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "What does it mean that ARM templates use declarative syntax?",
+   "options": [
+    {
+     "text": "You write every step and the exact order to create each resource",
+     "why": "That describes imperative scripting, where you control each step."
+    },
+    {
+     "text": "You deploy each resource one at a time, by hand",
+     "why": "ARM deploys in parallel when possible, not strictly one at a time."
+    },
+    {
+     "text": "You declare a budget before each deployment",
+     "why": "Templates aren't related to budgets."
+    },
+    {
+     "text": "You describe the desired end state, and ARM works out how to deploy it",
+     "why": "Correct. You define what you want; ARM handles the order and execution."
+    }
+   ],
+   "answer": 3,
+   "explain": "Declarative syntax means defining what to deploy rather than writing step-by-step commands.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-040",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team finds JSON templates hard to read and wants a simpler, more concise way to deploy Azure resources declaratively through ARM. What should they use?",
+   "options": [
+    {
+     "text": "Azure Arc",
+     "why": "Arc extends management to non-Azure resources. It isn't a template language."
+    },
+    {
+     "text": "Bicep",
+     "why": "Correct. Bicep is a declarative language that deploys through ARM and is generally simpler and more concise than JSON templates."
+    },
+    {
+     "text": "Azure DNS",
+     "why": "Azure DNS hosts domain names. It isn't a deployment language."
+    },
+    {
+     "text": "AzCopy",
+     "why": "AzCopy copies files and blobs. It doesn't deploy resources."
+    }
+   ],
+   "answer": 1,
+   "hint": "Simpler than JSON, declarative, and still deployed through Resource Manager.",
+   "explain": "Bicep gives the same declarative, ARM-based deployment with simpler syntax.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-041",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure validates an ARM template before deploying it.",
+     "answer": true,
+     "why": "Learn says Azure validates the template before deployment."
+    },
+    {
+     "text": "Bicep files deploy resources without using Azure Resource Manager.",
+     "answer": false,
+     "why": "Bicep deploys Azure resources through ARM."
+    },
+    {
+     "text": "Deploying the same Bicep file twice is designed to give the same result.",
+     "answer": true,
+     "why": "Bicep files are idempotent, which gives consistent lifecycle deployments."
+    },
+    {
+     "text": "ARM templates always create resources one at a time, in the order they appear in the file.",
+     "answer": false,
+     "why": "ARM orchestrates by dependency and deploys in parallel when possible."
+    }
+   ],
+   "hint": "Bicep is converted to what Resource Manager understands. Resources without dependencies can be created in parallel.",
+   "explain": "Templates are validated first, Bicep runs through ARM, deployments are idempotent, and ARM parallelizes where it can.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-042",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each ARM template benefit to its description.",
+   "choices": [
+    "Repeatable results",
+    "Orchestration",
+    "Modularity",
+    "Extensibility"
+   ],
+   "items": [
+    {
+     "text": "Use the same template for dev, test and production for consistent outcomes",
+     "answer": 0,
+     "why": "Reusing one template across environments gives repeatable results."
+    },
+    {
+     "text": "ARM handles dependency order and parallel deployment automatically",
+     "answer": 1,
+     "why": "That's orchestration."
+    },
+    {
+     "text": "Split a large template into reusable components and nested templates",
+     "answer": 2,
+     "why": "That's modularity."
+    },
+    {
+     "text": "Add a deployment script to run setup steps after resources are created",
+     "answer": 3,
+     "why": "Deployment scripts extend what a template can do. That's extensibility."
+    }
+   ],
+   "hint": "Same outcome each time, correct order, smaller pieces, or added scripts?",
+   "explain": "ARM template benefits: declarative syntax, repeatable results, orchestration, modularity and extensibility.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-043",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A team deploys a template that creates a virtual network, a subnet and two VMs. They run the same deployment again the next day without changing the file. What should they expect?",
+   "options": [
+    {
+     "text": "The resources are deleted and rebuilt from scratch",
+     "why": "Redeploying doesn't tear down resources that already match the template."
+    },
+    {
+     "text": "The deployment fails because the resources already exist",
+     "why": "Redeploying an unchanged template is expected and supported. It doesn't fail because resources exist."
+    },
+    {
+     "text": "Two more VMs are created, giving four in total",
+     "why": "Declarative templates describe an end state, so redeploying doesn't add duplicates."
+    },
+    {
+     "text": "The environment stays in the same desired state, without duplicates",
+     "why": "Correct. Redeploying gives a consistent state; Learn calls Bicep files idempotent and ARM redeployments consistent."
+    }
+   ],
+   "answer": 3,
+   "hint": "A template describes the end result, not a list of actions. What if that result already exists?",
+   "explain": "Declarative, idempotent deployments mean running the same file again keeps the environment in the same state.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-044",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team is new to infrastructure as code. According to Learn, where can it start?",
+   "options": [
+    {
+     "text": "With Azure CLI or PowerShell scripts",
+     "why": "Correct. Learn: IaC can start with Azure CLI or PowerShell and grow into repeatable deployments with ARM templates and Bicep."
+    },
+    {
+     "text": "With Service Trust Portal documents",
+     "why": "The Service Trust Portal holds compliance documents."
+    },
+    {
+     "text": "By configuring resources by hand",
+     "why": "Manual configuration is what IaC replaces."
+    },
+    {
+     "text": "With Bicep, since scripts aren't IaC",
+     "why": "Learn includes CLI and PowerShell as a starting point."
+    }
+   ],
+   "answer": 0,
+   "explain": "IaC path: scripts → ARM templates → Bicep.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m3-045",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team wants to reuse the same networking logic across many Bicep deployments. Which Bicep benefit fits?",
+   "options": [
+    {
+     "text": "Credit alerts on each deployment",
+     "why": "Credit alerts are about EA Prepayment."
+    },
+    {
+     "text": "Region pairs for the networking logic",
+     "why": "Region pairs are physical infrastructure."
+    },
+    {
+     "text": "Modularity through Bicep modules",
+     "why": "Correct. Learn: reuse logic by organizing deployments into Bicep modules."
+    },
+    {
+     "text": "The archive access tier for templates",
+     "why": "Archive is a storage tier."
+    }
+   ],
+   "answer": 2,
+   "hint": "You want to write the networking part once and use it as a building block.",
+   "explain": "Bicep benefits: current resource support, simple syntax, idempotent, built-in orchestration, modules.",
+   "origin": "lab500"
+  }
+ ]
+}

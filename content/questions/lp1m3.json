@@ -1,0 +1,957 @@
+{
+ "module": "lp1m3",
+ "title": "Describe cloud service types",
+ "questions": [
+  {
+   "id": "lp1m3-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which cloud service type is described in Learn as the most flexible and gives the maximum control over cloud resources?",
+   "options": [
+    {
+     "text": "IaaS",
+     "why": "Correct. IaaS is the most flexible category and provides the maximum amount of control."
+    },
+    {
+     "text": "SaaS",
+     "why": "SaaS is the least flexible service type."
+    },
+    {
+     "text": "Serverless",
+     "why": "Serverless isn't one of the three service types in this module."
+    },
+    {
+     "text": "PaaS",
+     "why": "PaaS is a middle ground with less control than IaaS."
+    }
+   ],
+   "answer": 0,
+   "hint": "More control means more of the stack is yours to manage. Which type gives you the most layers?",
+   "explain": "IaaS: most flexible, maximum control.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company wants to move its existing on-premises servers to the cloud with as few changes as possible. Which IaaS scenario is this?",
+   "options": [
+    {
+     "text": "Development framework",
+     "why": "A development framework is a PaaS scenario."
+    },
+    {
+     "text": "Analytics or business intelligence",
+     "why": "Analytics or BI is a PaaS scenario."
+    },
+    {
+     "text": "Lift-and-shift migration",
+     "why": "Correct. Lift-and-shift: set up cloud resources similar to your datacenter and move workloads to IaaS."
+    },
+    {
+     "text": "Email and messaging",
+     "why": "Email and messaging is a SaaS scenario."
+    }
+   ],
+   "answer": 2,
+   "hint": "\"As few changes as possible\" is the phrase to match. The servers move as they are.",
+   "explain": "Lift-and-shift is the classic IaaS migration scenario.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-003",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In IaaS, the cloud provider is responsible for physical security.",
+     "answer": true,
+     "why": "The provider maintains hardware, internet connectivity and physical security."
+    },
+    {
+     "text": "In IaaS, the cloud provider installs and maintains your operating system.",
+     "answer": false,
+     "why": "OS installation, configuration and maintenance are your responsibility in IaaS."
+    },
+    {
+     "text": "With IaaS, you're essentially renting hardware in a cloud datacenter.",
+     "answer": true,
+     "why": "That's how Learn describes IaaS."
+    }
+   ],
+   "explain": "Provider: hardware, connectivity, physical security. You: OS, network config, database/storage config.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-004",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company runs a VM in Azure (IaaS). A new security patch is released for its Windows Server OS. Who should install it?",
+   "options": [
+    {
+     "text": "Nobody, IaaS VMs need no patches",
+     "why": "IaaS VMs run a full OS that needs patching, just like on-premises."
+    },
+    {
+     "text": "Microsoft, automatically",
+     "why": "In IaaS, the OS isn't maintained by the provider."
+    },
+    {
+     "text": "The company that runs the VM",
+     "why": "Correct. In IaaS you manage operating systems, patching and configuration."
+    },
+    {
+     "text": "The VM's paired region",
+     "why": "A region pair is a reliability concept, not someone who patches VMs."
+    }
+   ],
+   "answer": 2,
+   "explain": "IaaS: you manage the OS, including patches.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-005",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A test team needs to copy an established configuration many times, start and stop environments quickly, and keep complete control. Which service type and scenario fits?",
+   "options": [
+    {
+     "text": "SaaS: productivity applications",
+     "why": "Productivity apps are ready-made SaaS. They don't give control of environments."
+    },
+    {
+     "text": "SaaS: finance and expense tracking",
+     "why": "Finance tracking is a SaaS scenario."
+    },
+    {
+     "text": "PaaS: analytics or business intelligence",
+     "why": "Analytics/BI is a PaaS scenario for finding insights in data."
+    },
+    {
+     "text": "IaaS: testing and development",
+     "why": "Correct. Learn lists testing and development as an IaaS scenario: replicate configurations quickly with complete control."
+    }
+   ],
+   "answer": 3,
+   "hint": "\"Complete control\" narrows the service type. Then match quick start and stop to a scenario.",
+   "explain": "Dev/test with complete control → IaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-006",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin moves a database server to an Azure VM. Which TWO tasks are the admin's responsibility under IaaS? (Select two.)",
+   "options": [
+    {
+     "text": "Physical security of the datacenter",
+     "why": "Physical security is maintained by the provider."
+    },
+    {
+     "text": "Replacing failed hardware",
+     "why": "Hardware is maintained by the provider."
+    },
+    {
+     "text": "Network configuration",
+     "why": "Correct. Network configuration is the customer's job in IaaS."
+    },
+    {
+     "text": "Database and storage configuration",
+     "why": "Correct. Learn lists database and storage configuration as the customer's job in IaaS."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "In IaaS you configure the OS, network, and database/storage. The provider handles hardware and physical security.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-007",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A CTO says, “We want the most control possible, and we accept the largest operational responsibility.” Which statement about IaaS matches this?",
+   "options": [
+    {
+     "text": "It has maximum flexibility and the most responsibility",
+     "why": "Correct. Learn: IaaS gives maximum flexibility and the largest operational responsibility."
+    },
+    {
+     "text": "It removes the need to manage security controls",
+     "why": "In IaaS you manage many security controls yourself."
+    },
+    {
+     "text": "It's the most complete model from a product view",
+     "why": "The most complete model from a product perspective is SaaS."
+    },
+    {
+     "text": "It has the least flexibility but the easiest setup",
+     "why": "Least flexible and easiest setup describes SaaS."
+    }
+   ],
+   "answer": 0,
+   "hint": "Control and responsibility rise together. Which statement shows both at their highest?",
+   "explain": "Control and responsibility go together: IaaS has the most of both.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-008",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In IaaS, the provider maintains network connectivity to the internet.",
+     "answer": true,
+     "why": "Internet connectivity is listed as the provider's responsibility."
+    },
+    {
+     "text": "In IaaS, the customer manages many security controls.",
+     "answer": true,
+     "why": "Learn: you manage OS, patching, configuration and many security controls."
+    },
+    {
+     "text": "Lift-and-shift migration is a common PaaS scenario.",
+     "answer": false,
+     "why": "Lift-and-shift is listed as an IaaS scenario."
+    },
+    {
+     "text": "IaaS gives the customer the smallest operational responsibility.",
+     "answer": false,
+     "why": "IaaS gives the largest operational responsibility."
+    }
+   ],
+   "hint": "The provider covers hardware and internet connectivity. Moving servers unchanged suits the type with the most control.",
+   "explain": "IaaS: provider runs physical and connectivity; you run the rest, with the most responsibility.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-009",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each IaaS task to who is responsible for it.",
+   "choices": [
+    "Cloud provider",
+    "Customer"
+   ],
+   "items": [
+    {
+     "text": "Configuring the database and storage for the app",
+     "answer": 1,
+     "why": "Database and storage configuration is the customer's in IaaS."
+    },
+    {
+     "text": "Keeping the datacenter hardware running",
+     "answer": 0,
+     "why": "Hardware is maintained by the provider."
+    },
+    {
+     "text": "Installing and configuring the operating system",
+     "answer": 1,
+     "why": "OS installation, configuration and maintenance are the customer's."
+    },
+    {
+     "text": "Providing the connection to the internet",
+     "answer": 0,
+     "why": "Network connectivity to the internet is the provider's."
+    }
+   ],
+   "hint": "Hardware and the building belong to one side. The operating system and everything above it belong to the other.",
+   "explain": "IaaS split: provider = hardware, internet connectivity, physical security; customer = everything else.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-010",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A retailer wants to move 40 on-premises servers before its datacenter lease ends in two months. There's no time to rewrite the apps. Which choice fits best?",
+   "options": [
+    {
+     "text": "Rewrite the apps for a PaaS development framework first",
+     "why": "Rewriting 40 apps in two months isn't realistic, and the company has no time to rewrite."
+    },
+    {
+     "text": "Keep the servers and extend the datacenter lease",
+     "why": "Extending the lease doesn't move anything to the cloud."
+    },
+    {
+     "text": "Lift-and-shift the servers to IaaS",
+     "why": "Correct. Lift-and-shift sets up cloud resources similar to on-premises and moves workloads as they are."
+    },
+    {
+     "text": "Replace every app with SaaS products",
+     "why": "Replacing every app may not be possible, and it isn't a migration of the existing servers."
+    }
+   ],
+   "answer": 2,
+   "hint": "Two months and no time to rewrite. Which option moves the servers as they are?",
+   "explain": "Tight deadline + no rewrite = lift-and-shift to IaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-011",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An architect wants something between renting datacenter space and paying for a complete, deployed solution. Which service type does Learn describe as this middle ground?",
+   "options": [
+    {
+     "text": "PaaS",
+     "why": "Correct. PaaS sits between IaaS and SaaS."
+    },
+    {
+     "text": "IaaS",
+     "why": "IaaS is renting datacenter space, one end of the comparison."
+    },
+    {
+     "text": "SaaS",
+     "why": "SaaS is the complete deployed solution, the other end."
+    },
+    {
+     "text": "On-premises",
+     "why": "On-premises isn't a cloud service type."
+    }
+   ],
+   "answer": 0,
+   "hint": "It's the middle ground: more done for you than renting infrastructure, less finished than a ready-made app.",
+   "explain": "PaaS = middle ground between IaaS and SaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-012",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A development team wants a complete development environment without maintaining any of the development infrastructure. Which service type fits?",
+   "options": [
+    {
+     "text": "An on-premises datacenter",
+     "why": "On-premises means maintaining everything."
+    },
+    {
+     "text": "IaaS",
+     "why": "IaaS means maintaining the OS and much of the stack yourself."
+    },
+    {
+     "text": "A private hardware lease",
+     "why": "Leasing hardware still means maintaining infrastructure."
+    },
+    {
+     "text": "PaaS",
+     "why": "Correct. PaaS is well suited to a complete development environment without the infrastructure headache."
+    }
+   ],
+   "answer": 3,
+   "hint": "They want to write code, with the tools and platform looked after by someone else.",
+   "explain": "Complete dev environment, no infrastructure to maintain → PaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-013",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In PaaS, the provider maintains the operating systems and middleware.",
+     "answer": true,
+     "why": "Learn lists OS, middleware, development tools and analytics services as the provider's."
+    },
+    {
+     "text": "In PaaS, you handle licensing and patching for the database engine.",
+     "answer": false,
+     "why": "Learn: you don't have to worry about licensing or patching for OSs and databases."
+    },
+    {
+     "text": "In PaaS, you focus on your application code, data and access controls.",
+     "answer": true,
+     "why": "That's Learn's description of the customer's focus."
+    }
+   ],
+   "hint": "The platform includes the OS, middleware and database licensing. Who maintains a platform service?",
+   "explain": "PaaS: provider runs the platform; you bring code, data and access controls.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-014",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A business team wants hosted tools to mine sales data, find patterns and predict outcomes. Which PaaS scenario is this?",
+   "options": [
+    {
+     "text": "Email and messaging",
+     "why": "Email and messaging is a SaaS scenario."
+    },
+    {
+     "text": "Testing and development with complete control",
+     "why": "Dev/test with complete control is an IaaS scenario."
+    },
+    {
+     "text": "Lift-and-shift migration",
+     "why": "Lift-and-shift is an IaaS scenario."
+    },
+    {
+     "text": "Analytics or business intelligence",
+     "why": "Correct. PaaS analytics/BI tools let teams analyze and mine data, find insights and predict outcomes."
+    }
+   ],
+   "answer": 3,
+   "hint": "Mining data and predicting outcomes: what kind of work is that?",
+   "explain": "Analytics or BI is one of the two PaaS scenarios in Learn.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-015",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Developers build an app on PaaS. The app gets scalability, high availability and multitenant capability without the team writing code for them. Why?",
+   "options": [
+    {
+     "text": "The provider writes the team's business logic for it",
+     "why": "The team still owns its application code and logic."
+    },
+    {
+     "text": "The team scaled its VMs vertically for the launch",
+     "why": "There are no VMs for the team to scale in this scenario. The platform provides it."
+    },
+    {
+     "text": "PaaS apps are built without application code",
+     "why": "You still write your application code in PaaS."
+    },
+    {
+     "text": "The PaaS framework includes these features",
+     "why": "Correct. Learn: in a PaaS development framework, scalability, HA and multitenancy are included, which reduces coding."
+    }
+   ],
+   "answer": 3,
+   "explain": "PaaS frameworks include built-in cloud features, so developers write less code.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-016",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company moves its web app from IaaS VMs to a PaaS service. Which TWO tasks does it STOP doing? (Select two.)",
+   "options": [
+    {
+     "text": "Licensing and patching the database engine",
+     "why": "Correct. Learn: in PaaS you don't worry about licensing or patching for OSs and databases."
+    },
+    {
+     "text": "Writing the application code",
+     "why": "Application code stays with the customer."
+    },
+    {
+     "text": "Patching the operating system",
+     "why": "Correct. The provider maintains the OS in PaaS."
+    },
+    {
+     "text": "Managing access to the app's data",
+     "why": "Access controls stay with the customer in PaaS."
+    }
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Moving to PaaS drops OS and database licensing/patching; code, data and access stay with you.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-017",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "In a PaaS deployment, a security review finds that some networking and application security settings are configured by both the provider and the customer. Is that expected?",
+   "options": [
+    {
+     "text": "Yes, but just in a private cloud",
+     "why": "Learn doesn't tie shared settings to a private cloud."
+    },
+    {
+     "text": "No, the customer controls all networking",
+     "why": "The provider handles infrastructure and connectivity, so the customer doesn't control all networking."
+    },
+    {
+     "text": "No, the provider controls all security",
+     "why": "Learn says some settings are shared, so the provider doesn't control all security."
+    },
+    {
+     "text": "Yes, some settings can be shared",
+     "why": "Correct. Learn: depending on service configuration, some networking and application security settings are shared."
+    }
+   ],
+   "answer": 3,
+   "hint": "In the responsibility model, PaaS has rows that belong to both sides.",
+   "explain": "PaaS: some networking and app security settings are shared, depending on configuration.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-018",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each scenario to the service type Learn associates it with.",
+   "choices": [
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "items": [
+    {
+     "text": "Developers customize cloud apps using built-in software components",
+     "answer": 1,
+     "why": "A development framework is a PaaS scenario."
+    },
+    {
+     "text": "Move workloads as-is from an on-premises datacenter",
+     "answer": 0,
+     "why": "Lift-and-shift is an IaaS scenario."
+    },
+    {
+     "text": "Mine data to find patterns and predict outcomes",
+     "answer": 1,
+     "why": "Analytics or BI is a PaaS scenario."
+    },
+    {
+     "text": "Use a ready-made email service",
+     "answer": 2,
+     "why": "Email and messaging is a SaaS scenario."
+    },
+    {
+     "text": "Replicate test environments quickly with complete control",
+     "answer": 0,
+     "why": "Testing and development is an IaaS scenario."
+    }
+   ],
+   "hint": "Full control of servers, a place to build, or a finished app? Sort each scenario into one of the three.",
+   "explain": "IaaS: lift-and-shift, dev/test. PaaS: dev framework, analytics/BI. SaaS: email, productivity, finance.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-019",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "PaaS includes development tools and analytics services maintained by the provider.",
+     "answer": true,
+     "why": "Learn lists development tools and analytics services as provider-maintained."
+    },
+    {
+     "text": "In PaaS, customers manage the middleware.",
+     "answer": false,
+     "why": "Middleware is maintained by the provider in PaaS."
+    },
+    {
+     "text": "Moving from IaaS to PaaS reduces the coding developers must do for scalability.",
+     "answer": true,
+     "why": "Built-in scalability, HA and multitenancy reduce coding."
+    },
+    {
+     "text": "PaaS is the most complete cloud service model from a product perspective.",
+     "answer": false,
+     "why": "That's SaaS."
+    }
+   ],
+   "explain": "Provider runs the platform (OS, middleware, tools); SaaS is the most complete product.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-020",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A startup's three developers spend half their time patching servers and renewing database licenses instead of building features. Which change from this module addresses this?",
+   "options": [
+    {
+     "text": "Add another region",
+     "why": "More regions add reliability, not less maintenance."
+    },
+    {
+     "text": "Move from IaaS to PaaS",
+     "why": "Correct. In PaaS the provider handles OS and database licensing and patching, so developers focus on code."
+    },
+    {
+     "text": "Move from PaaS to IaaS",
+     "why": "Moving to IaaS adds more patching and maintenance work."
+    },
+    {
+     "text": "Buy larger VMs",
+     "why": "VM size doesn't change who patches and licenses."
+    }
+   ],
+   "answer": 1,
+   "hint": "The pain is patching and licensing. Which service type moves those jobs to the provider?",
+   "explain": "PaaS frees developers from infrastructure maintenance and licensing.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-021",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company signs up for a ready-made online email service for its staff. Which cloud service type is this?",
+   "options": [
+    {
+     "text": "Private cloud",
+     "why": "Private cloud is a deployment model, not a service type."
+    },
+    {
+     "text": "IaaS",
+     "why": "IaaS would mean renting VMs and building the email system yourself."
+    },
+    {
+     "text": "PaaS",
+     "why": "PaaS would mean building your own email app on a platform."
+    },
+    {
+     "text": "SaaS",
+     "why": "Correct. Email is a classic SaaS example: you use a fully developed application."
+    }
+   ],
+   "answer": 3,
+   "explain": "Email, messaging, productivity and finance apps are typical SaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-022",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A non-technical small business wants the easiest cloud option to get running, with the least technical knowledge needed. Which service type fits?",
+   "options": [
+    {
+     "text": "IaaS",
+     "why": "IaaS needs the most technical work."
+    },
+    {
+     "text": "SaaS",
+     "why": "Correct. SaaS is the easiest to get up and running and needs the least technical expertise."
+    },
+    {
+     "text": "Hybrid",
+     "why": "Hybrid is a deployment model, not a service type."
+    },
+    {
+     "text": "PaaS",
+     "why": "PaaS still needs developers to build apps."
+    }
+   ],
+   "answer": 1,
+   "hint": "Least technical knowledge means the most finished product.",
+   "explain": "SaaS: least flexible, but easiest and least expertise needed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-023",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "SaaS is the most complete cloud service model from a product perspective.",
+     "answer": true,
+     "why": "Learn describes SaaS this way."
+    },
+    {
+     "text": "SaaS is the most flexible cloud service type.",
+     "answer": false,
+     "why": "SaaS may be the least flexible. IaaS is the most flexible."
+    },
+    {
+     "text": "Finance and expense tracking is a common SaaS scenario.",
+     "answer": true,
+     "why": "Learn lists finance and expense tracking as a SaaS scenario."
+    }
+   ],
+   "hint": "Complete and flexible are opposites here. The most finished product is the hardest to reshape.",
+   "explain": "SaaS = complete product, least flexible, common for email, productivity and finance.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-024",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team uses a SaaS collaboration platform. Which task stays with the team rather than the provider?",
+   "options": [
+    {
+     "text": "User onboarding and access controls",
+     "why": "Correct. Learn's example: the team focuses on user onboarding, access controls and data governance."
+    },
+    {
+     "text": "Patching the infrastructure",
+     "why": "Infrastructure patching is handled by the provider."
+    },
+    {
+     "text": "Applying application updates",
+     "why": "Application updates are handled by the provider in SaaS."
+    },
+    {
+     "text": "Keeping the service available",
+     "why": "Availability is the provider's responsibility in SaaS."
+    }
+   ],
+   "answer": 0,
+   "hint": "The provider keeps the app updated and running. Who decides which colleagues get in?",
+   "explain": "In SaaS you manage data, identity and access, and device access. The provider runs the rest.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-025",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "In SaaS, which THREE areas does Learn say the customer primarily manages? (Select three.)",
+   "options": [
+    {
+     "text": "Identity and access settings",
+     "why": "Correct. Identity and access settings are the customer's."
+    },
+    {
+     "text": "Device access posture",
+     "why": "Correct. Device access posture is the customer's."
+    },
+    {
+     "text": "Their data",
+     "why": "Correct. Data is always the customer's."
+    },
+    {
+     "text": "Infrastructure patching",
+     "why": "Infrastructure patching is the provider's job."
+    },
+    {
+     "text": "Application maintenance",
+     "why": "Application maintenance is the provider's job in SaaS."
+    }
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "hint": "The provider runs the app and its infrastructure. The three answers are about your information, people and equipment.",
+   "explain": "SaaS customer focus: data, identity and access, device access posture.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-026",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A CIO wants the lowest operational overhead possible for a new expense-tracking system and doesn't need customization. Which service type fits?",
+   "options": [
+    {
+     "text": "SaaS",
+     "why": "Correct. SaaS has the lowest operational overhead, and finance/expense tracking is a SaaS scenario."
+    },
+    {
+     "text": "PaaS",
+     "why": "PaaS still means building and running your own app."
+    },
+    {
+     "text": "Lift-and-shift",
+     "why": "Lift-and-shift is an IaaS migration scenario."
+    },
+    {
+     "text": "IaaS",
+     "why": "IaaS has the largest operational responsibility."
+    }
+   ],
+   "answer": 0,
+   "explain": "Lowest overhead + standard app → SaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-027",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each SaaS responsibility to who owns it.",
+   "choices": [
+    "Provider",
+    "Customer"
+   ],
+   "items": [
+    {
+     "text": "Rolling out a new version of the application",
+     "answer": 0,
+     "why": "Application updates are the provider's in SaaS."
+    },
+    {
+     "text": "Deciding which employees can access the app",
+     "answer": 1,
+     "why": "Identity and access settings are the customer's."
+    },
+    {
+     "text": "Keeping the service highly available",
+     "answer": 0,
+     "why": "Availability is handled by the provider."
+    },
+    {
+     "text": "Governing the data stored in the app",
+     "answer": 1,
+     "why": "Data governance is the customer's."
+    }
+   ],
+   "explain": "SaaS: provider = infrastructure, platform, app updates, availability; customer = data, identity, devices.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-028",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants a messaging app that matches its unusual internal workflow exactly, including changes to the app's code. What's the trade-off if it chooses SaaS?",
+   "options": [
+    {
+     "text": "Deep customization may not be possible",
+     "why": "Correct. SaaS may be the least flexible model. You use the app as developed."
+    },
+    {
+     "text": "The company would have to patch the SaaS servers",
+     "why": "In SaaS the provider handles infrastructure patching."
+    },
+    {
+     "text": "SaaS has the highest operational overhead of the three",
+     "why": "SaaS has the lowest operational overhead."
+    },
+    {
+     "text": "SaaS needs the most technical expertise of any type",
+     "why": "SaaS needs the least technical expertise."
+    }
+   ],
+   "answer": 0,
+   "hint": "You're using someone else's finished product. Can you change how it was built?",
+   "explain": "SaaS trades flexibility for ease and low overhead.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-029",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "order",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Order the service types from LEAST flexible to MOST flexible.",
+   "steps": [
+    "SaaS",
+    "PaaS",
+    "IaaS"
+   ],
+   "hint": "Flexibility follows control: start with the finished app and end with the one where you manage the OS.",
+   "explain": "SaaS may be the least flexible, PaaS sits in the middle, and IaaS is the most flexible.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m3-030",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In SaaS, the provider handles application updates and availability.",
+     "answer": true,
+     "why": "Learn's example lists these as provider tasks."
+    },
+    {
+     "text": "Choosing SaaS removes the customer's responsibility for data governance.",
+     "answer": false,
+     "why": "The customer still manages data and data governance."
+    },
+    {
+     "text": "SaaS requires more technical expertise to use fully than IaaS.",
+     "answer": false,
+     "why": "SaaS requires the least technical knowledge."
+    },
+    {
+     "text": "Connectivity software is listed as a common SaaS example.",
+     "answer": true,
+     "why": "Learn lists email, financial software, messaging and connectivity software."
+    }
+   ],
+   "hint": "Your information stays your responsibility in every type. Finished apps need the least expertise.",
+   "explain": "Provider runs the app; you keep data and access; SaaS is the easiest to use.",
+   "origin": "lab500"
+  }
+ ]
+}

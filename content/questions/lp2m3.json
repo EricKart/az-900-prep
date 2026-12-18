@@ -1,0 +1,961 @@
+{
+ "module": "lp2m3",
+ "title": "Describe Azure networking services",
+ "questions": [
+  {
+   "id": "lp2m3-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin wants to allow traffic to a subnet on port 443 and block everything else, based on source IP, port and protocol. Which Azure feature fits?",
+   "options": [
+    {
+     "text": "Service endpoint",
+     "why": "Service endpoints connect Azure services such as SQL and Storage to a VNet."
+    },
+    {
+     "text": "Virtual network peering",
+     "why": "Peering connects networks. It doesn't filter by port."
+    },
+    {
+     "text": "Network security group (NSG)",
+     "why": "Correct. NSGs contain inbound and outbound rules that allow or block traffic by source and destination IP, port and protocol."
+    },
+    {
+     "text": "Azure DNS alias record",
+     "why": "Alias records are DNS records."
+    }
+   ],
+   "answer": 2,
+   "hint": "You need rules that allow or deny by source, port and protocol. It works like a small built-in firewall.",
+   "explain": "Filter traffic by IP, port and protocol → NSG.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company has a VNet in West Europe and one in East US. It wants them to communicate privately without traffic touching the public internet. Which feature fits?",
+   "options": [
+    {
+     "text": "Virtual network peering",
+     "why": "Correct. Peering connects VNets directly; traffic is private on the Microsoft backbone, and the VNets can be in separate regions."
+    },
+    {
+     "text": "A public load balancer",
+     "why": "A public load balancer accepts traffic from the internet."
+    },
+    {
+     "text": "A public IP address on each VM",
+     "why": "Public IPs expose resources to the internet."
+    },
+    {
+     "text": "A network security group",
+     "why": "An NSG filters traffic; it doesn't connect two networks."
+    }
+   ],
+   "answer": 0,
+   "hint": "Two virtual networks, private traffic over Microsoft's backbone. Which feature joins VNets directly?",
+   "explain": "Connect VNets privately, even across regions → peering.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-003",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A private endpoint has a private IP address from the virtual network's address space.",
+     "answer": true,
+     "why": "That's Learn's definition."
+    },
+    {
+     "text": "A virtual network's private IP range is routable on the internet.",
+     "answer": false,
+     "why": "The IP range only exists within the virtual network and isn't internet routable."
+    },
+    {
+     "text": "You can enable incoming internet connections by putting a resource behind a public load balancer.",
+     "answer": true,
+     "why": "Learn lists a public IP or a public load balancer."
+    }
+   ],
+   "explain": "Private endpoints use VNet addresses; VNet ranges aren't internet routable; public IPs or public load balancers allow inbound.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-004",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A security team needs a firewall appliance that inspects traffic between subnets. Which Azure option from this unit fits?",
+   "options": [
+    {
+     "text": "Azure DNS private zone",
+     "why": "A private DNS zone resolves names."
+    },
+    {
+     "text": "A public endpoint",
+     "why": "A public endpoint is an address reachable from the internet."
+    },
+    {
+     "text": "A network virtual appliance",
+     "why": "Correct. A network virtual appliance is a specialized VM that performs a network function such as a firewall or WAN optimization."
+    },
+    {
+     "text": "A route table with no rules",
+     "why": "A route table directs traffic, but by itself it doesn't inspect it."
+    }
+   ],
+   "answer": 2,
+   "explain": "Firewall or WAN optimization in a VNet → network virtual appliance.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-005",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A remote employee needs an encrypted connection from their laptop to an Azure virtual network. Which option fits?",
+   "options": [
+    {
+     "text": "Point-to-site VPN",
+     "why": "Correct. In point-to-site, the client computer initiates an encrypted VPN connection to the VNet."
+    },
+    {
+     "text": "Site-to-site VPN",
+     "why": "Site-to-site connects a whole on-premises VPN device or network."
+    },
+    {
+     "text": "ExpressRoute",
+     "why": "ExpressRoute is a dedicated private connection for sites, not single laptops."
+    },
+    {
+     "text": "Virtual network peering",
+     "why": "Peering connects two virtual networks."
+    }
+   ],
+   "answer": 0,
+   "hint": "One person on one laptop connects to the network. Count what is at each end of the tunnel.",
+   "explain": "One device → point-to-site. A whole site → site-to-site.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-006",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin wants an Azure SQL database and a storage account to connect to a VNet with better security and optimal routing. Which TWO statements from Learn apply? (Select two.)",
+   "options": [
+    {
+     "text": "Service endpoints link Azure resources to VNets to improve security and routing",
+     "why": "Correct. Learn says service endpoints improve security and provide optimal routing between resources."
+    },
+    {
+     "text": "Use a point-to-site VPN for each database",
+     "why": "Point-to-site connects individual client computers."
+    },
+    {
+     "text": "Deploy a separate VPN gateway for each storage account",
+     "why": "Each VNet can have only one VPN gateway, and VPN gateways aren't how Azure services connect to VNets."
+    },
+    {
+     "text": "Use service endpoints",
+     "why": "Correct. Service endpoints connect resource types such as Azure SQL databases and storage accounts."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "The two statements go together: the first names a feature, and the second explains what it does.",
+   "explain": "Azure SQL / Storage to a VNet → service endpoints.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-007",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each routing or filtering need to the feature Learn describes.",
+   "choices": [
+    "User-defined routes",
+    "Border Gateway Protocol (BGP)",
+    "Network security group",
+    "Network virtual appliance"
+   ],
+   "items": [
+    {
+     "text": "Override Azure's default routing between subnets",
+     "answer": 0,
+     "why": "UDRs control routing tables between subnets or VNets."
+    },
+    {
+     "text": "Propagate on-premises routes to Azure through a VPN gateway or ExpressRoute",
+     "answer": 1,
+     "why": "BGP propagates on-premises routes to Azure VNets."
+    },
+    {
+     "text": "Block inbound traffic on port 3389",
+     "answer": 2,
+     "why": "NSG rules allow or block by port and protocol."
+    },
+    {
+     "text": "Run WAN optimization inside the VNet",
+     "answer": 3,
+     "why": "A network virtual appliance performs network functions such as WAN optimization."
+    }
+   ],
+   "hint": "Custom paths, routes shared with on-premises, allow/deny rules, or a specialized VM. Match each need to one.",
+   "explain": "Routing: route tables, UDR, BGP. Filtering: NSGs, network virtual appliances.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-008",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "By default, Azure routes traffic between subnets, connected virtual networks, on-premises networks and the internet.",
+     "answer": true,
+     "why": "Learn says Azure does this by default, and you can override it."
+    },
+    {
+     "text": "Traffic between peered virtual networks travels over the public internet.",
+     "answer": false,
+     "why": "Peered traffic is private and travels on the Microsoft backbone."
+    },
+    {
+     "text": "A site-to-site VPN connection is encrypted and works over the internet.",
+     "answer": true,
+     "why": "Learn says so."
+    },
+    {
+     "text": "ExpressRoute connectivity travels over the public internet.",
+     "answer": false,
+     "why": "ExpressRoute provides dedicated private connectivity that doesn't travel over the internet."
+    }
+   ],
+   "hint": "Peered networks use Microsoft's backbone, and ExpressRoute is private. Which connection does use the internet?",
+   "explain": "Default routing, private peering, encrypted S2S over the internet, ExpressRoute bypasses it.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-009",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants Azure VMs to appear as if they're on its local office network, connected through its on-premises VPN device over the internet. Which option fits?",
+   "options": [
+    {
+     "text": "Site-to-site VPN",
+     "why": "Correct. Site-to-site links your on-premises VPN device to the Azure VPN gateway, so Azure devices can appear to be on the local network."
+    },
+    {
+     "text": "Point-to-site VPN",
+     "why": "Point-to-site connects individual computers, not the whole office network."
+    },
+    {
+     "text": "A public endpoint",
+     "why": "A public endpoint exposes a resource to the internet."
+    },
+    {
+     "text": "Virtual network peering",
+     "why": "Peering connects Azure VNets to each other."
+    }
+   ],
+   "answer": 0,
+   "explain": "On-premises VPN device ↔ Azure VPN gateway over the internet → site-to-site.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-010",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin wants to add a second VPN gateway to the same virtual network. What does Learn say?",
+   "options": [
+    {
+     "text": "VPN gateways are deployed per region, not per VNet",
+     "why": "Learn ties the limit to the virtual network."
+    },
+    {
+     "text": "You can deploy only one VPN gateway in each virtual network",
+     "why": "Correct. One VPN gateway per VNet, though one gateway can connect to multiple locations."
+    },
+    {
+     "text": "You can deploy up to ten per virtual network",
+     "why": "Learn says one, not ten."
+    },
+    {
+     "text": "Each subnet gets its own VPN gateway",
+     "why": "The gateway lives in one dedicated subnet. Subnets don't each get one."
+    }
+   ],
+   "answer": 1,
+   "hint": "There's a fixed limit per virtual network. One gateway can still serve many locations.",
+   "explain": "One gateway per VNet; it can still connect many locations.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-011",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team is setting up a VPN gateway. Which authentication method does Azure use, regardless of VPN type?",
+   "options": [
+    {
+     "text": "An SMS code",
+     "why": "SMS codes are used in MFA, not VPN gateway authentication."
+    },
+    {
+     "text": "A username and password per packet",
+     "why": "Packets aren't authenticated with usernames."
+    },
+    {
+     "text": "A smart card",
+     "why": "Smart cards aren't the VPN gateway authentication method in Learn."
+    },
+    {
+     "text": "A preshared key",
+     "why": "Correct. In Azure, regardless of VPN type, the authentication method is a preshared key."
+    }
+   ],
+   "answer": 3,
+   "hint": "Both ends must know the same secret before the tunnel starts.",
+   "explain": "Azure VPN gateways authenticate with a preshared key.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-012",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A VPN encrypts traffic while it travels over an untrusted network such as the internet.",
+     "answer": true,
+     "why": "This is the purpose of a VPN."
+    },
+    {
+     "text": "A VPN gateway is deployed in a dedicated subnet of the virtual network.",
+     "answer": true,
+     "why": "Learn says so."
+    },
+    {
+     "text": "A point-to-site connection links two virtual networks.",
+     "answer": false,
+     "why": "Point-to-site connects individual devices. Network-to-network links VNets."
+    }
+   ],
+   "explain": "Encrypted tunnel over the internet; dedicated gateway subnet; P2S = devices.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-013",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company needs point-to-site connections for remote staff AND a connection that coexists with its ExpressRoute gateway. Which VPN type must it choose?",
+   "options": [
+    {
+     "text": "Policy-based",
+     "why": "Policy-based doesn't support these connection types in Learn's list."
+    },
+    {
+     "text": "Route-based",
+     "why": "Correct. Use route-based for point-to-site, VNet-to-VNet, multisite and coexistence with ExpressRoute."
+    },
+    {
+     "text": "Neither type supports this",
+     "why": "Route-based supports them."
+    },
+    {
+     "text": "Either type works",
+     "why": "Learn says to use route-based for these needs."
+    }
+   ],
+   "answer": 1,
+   "hint": "Policy-based gateways are static and limited. Remote users and coexistence need the more dynamic type.",
+   "explain": "P2S, multisite, VNet-to-VNet, ExpressRoute coexistence → route-based.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-014",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "The active instance of a VPN gateway fails unexpectedly. What happens with the default configuration?",
+   "options": [
+    {
+     "text": "Connections stay down until an admin rebuilds the gateway",
+     "why": "No admin action is needed. The standby takes over automatically."
+    },
+    {
+     "text": "The standby instance takes over automatically, usually within 90 seconds",
+     "why": "Correct. Default is active/standby. For unplanned disruptions, connections are typically restored within 90 seconds, with no user intervention."
+    },
+    {
+     "text": "Traffic switches over to an ExpressRoute circuit",
+     "why": "ExpressRoute failover is a separate configuration, not the default."
+    },
+    {
+     "text": "The gateway moves to the paired region",
+     "why": "The gateway doesn't move to another region."
+    }
+   ],
+   "answer": 1,
+   "hint": "By default, a gateway is deployed as two instances. Is the switch between them automatic or manual?",
+   "explain": "Active/standby: seconds for planned maintenance, within 90 seconds for unplanned.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-015",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A bank uses ExpressRoute but worries a cut cable could take the whole circuit down. What backup does Learn suggest?",
+   "options": [
+    {
+     "text": "Virtual network peering to the on-premises site",
+     "why": "Peering connects Azure VNets, not on-premises sites."
+    },
+    {
+     "text": "Azure DNS alias records",
+     "why": "Alias records are DNS features."
+    },
+    {
+     "text": "A second subnet in the same VNet",
+     "why": "An extra subnet doesn't give an alternative path to on-premises."
+    },
+    {
+     "text": "A VPN gateway over the internet as a secure failover path",
+     "why": "Correct. You can provision a VPN gateway that uses the internet as an alternative path, so there's always a connection."
+    }
+   ],
+   "answer": 3,
+   "explain": "ExpressRoute failover: VPN gateway over the internet.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-016",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An architect wants a VPN gateway that survives a zone failure in a zone-enabled region. Which TWO requirements does Learn mention for zone-redundant gateways? (Select two.)",
+   "options": [
+    {
+     "text": "Different gateway SKUs",
+     "why": "Correct. Zone-redundant gateways require different gateway SKUs."
+    },
+    {
+     "text": "Standard public IP addresses instead of Basic",
+     "why": "Correct. They use Standard public IP addresses instead of Basic."
+    },
+    {
+     "text": "A policy-based VPN type",
+     "why": "Learn doesn't require policy-based for zone redundancy."
+    },
+    {
+     "text": "A second VPN gateway in the same VNet",
+     "why": "There's only one VPN gateway per VNet."
+    }
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "hint": "Zone redundancy changes two things you pick at deployment: the gateway size and the kind of IP address.",
+   "explain": "Zone-redundant gateways: different SKUs, Standard public IPs.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-017",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Active/active VPN gateway configurations use BGP and a unique public IP per instance.",
+     "answer": true,
+     "why": "Learn describes active/active this way."
+    },
+    {
+     "text": "Policy-based VPNs use IP routing to choose a tunnel interface for each packet.",
+     "answer": false,
+     "why": "That's route-based. Policy-based statically specifies IP addresses per tunnel."
+    },
+    {
+     "text": "Route-based VPNs are more resilient to topology changes such as new subnets.",
+     "answer": true,
+     "why": "Learn says this, and that route-based is preferred for on-premises devices."
+    },
+    {
+     "text": "One VPN gateway can connect to only one location.",
+     "answer": false,
+     "why": "One gateway can connect to multiple locations."
+    }
+   ],
+   "hint": "One type uses fixed address combinations, the other uses routing tables. Which one adapts when subnets change?",
+   "explain": "Active/active = BGP + unique IPs; route-based uses routing and handles change better.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-018",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A hospital needs a private connection from its datacenter to Azure that doesn't travel over the public internet. Which service fits?",
+   "options": [
+    {
+     "text": "Point-to-site VPN",
+     "why": "Point-to-site is for individual devices and uses the internet."
+    },
+    {
+     "text": "Site-to-site VPN",
+     "why": "Site-to-site VPN is encrypted but travels over the internet."
+    },
+    {
+     "text": "Azure ExpressRoute",
+     "why": "Correct. ExpressRoute connections don't go over the public internet."
+    },
+    {
+     "text": "A public load balancer",
+     "why": "A public load balancer accepts internet traffic."
+    }
+   ],
+   "answer": 2,
+   "hint": "\"Doesn't travel over the public internet\" rules out every VPN.",
+   "explain": "Private, no public internet → ExpressRoute.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-019",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "An ExpressRoute connection is called an ExpressRoute circuit.",
+     "answer": true,
+     "why": "Learn uses this term."
+    },
+    {
+     "text": "ExpressRoute connects on-premises networks to the Microsoft cloud with the help of a connectivity provider.",
+     "answer": true,
+     "why": "Learn: you extend on-premises networks over a private connection, with the help of a connectivity provider."
+    },
+    {
+     "text": "ExpressRoute can't connect to Microsoft 365.",
+     "answer": false,
+     "why": "ExpressRoute can connect to Microsoft cloud services such as Azure and Microsoft 365."
+    }
+   ],
+   "hint": "A connectivity provider helps you reach Microsoft's cloud services, and that means more than Azure alone.",
+   "explain": "Circuit, provider, and access to Azure and Microsoft 365.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-020",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company has an office in Asia and a datacenter in Europe, each with its own ExpressRoute circuit. It wants them to exchange data without the public internet. Which feature fits?",
+   "options": [
+    {
+     "text": "Azure DNS private zones",
+     "why": "Private DNS zones resolve names."
+    },
+    {
+     "text": "Virtual network peering",
+     "why": "Peering connects Azure VNets, not on-premises sites."
+    },
+    {
+     "text": "ExpressRoute Global Reach",
+     "why": "Correct. Global Reach connects your ExpressRoute circuits so your on-premises sites can communicate without the public internet."
+    },
+    {
+     "text": "A point-to-site VPN",
+     "why": "Point-to-site is for individual devices over the internet."
+    }
+   ],
+   "answer": 2,
+   "hint": "Both sites already have their own circuits. Which add-on lets the sites exchange data through Microsoft's network?",
+   "explain": "Connect your own sites through Microsoft's network → Global Reach.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-021",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company has ExpressRoute. A network engineer is surprised to see some traffic still using the internet. Which traffic does Learn say goes over the internet anyway?",
+   "options": [
+    {
+     "text": "Traffic sent to Azure virtual machines",
+     "why": "Azure VMs are reachable over ExpressRoute."
+    },
+    {
+     "text": "DNS queries, CRL checks and CDN requests",
+     "why": "Correct. Learn: even with ExpressRoute, these are still sent over the public internet."
+    },
+    {
+     "text": "None, because ExpressRoute carries every request",
+     "why": "Learn lists exceptions that still use the internet."
+    },
+    {
+     "text": "Traffic sent to Azure Storage accounts",
+     "why": "Azure Storage is listed among services ExpressRoute can reach directly."
+    }
+   ],
+   "answer": 1,
+   "explain": "DNS, CRL checks and CDN requests still go over the internet.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-022",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A trading firm is choosing between VPN and ExpressRoute. Which TWO reasons from Learn favor ExpressRoute? (Select two.)",
+   "options": [
+    {
+     "text": "Strict compliance or data-transfer requirements",
+     "why": "Correct. Learn: choose it when you have strict compliance or data-transfer requirements."
+    },
+    {
+     "text": "It's set up in minutes over any home internet connection",
+     "why": "ExpressRoute needs a connectivity provider and circuit, not a home connection."
+    },
+    {
+     "text": "It uses the public internet, so it's cheapest",
+     "why": "ExpressRoute bypasses the public internet."
+    },
+    {
+     "text": "Predictable latency and high-throughput network performance",
+     "why": "Correct. Learn: choose ExpressRoute when you need predictable latency and high throughput."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "ExpressRoute takes more effort and money. What do you get back in speed, consistency and regulation?",
+   "explain": "Choose ExpressRoute for private, consistent, compliant, predictable connectivity.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-023",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each ExpressRoute feature to what it gives you.",
+   "choices": [
+    "Global Reach",
+    "Dynamic routing (BGP)",
+    "Built-in redundancy"
+   ],
+   "items": [
+    {
+     "text": "Exchange routes between on-premises networks and Azure automatically",
+     "answer": 1,
+     "why": "BGP enables dynamic routing between your network and Microsoft."
+    },
+    {
+     "text": "Connect your own offices to each other through their circuits",
+     "answer": 0,
+     "why": "Global Reach links your circuits."
+    },
+    {
+     "text": "Redundant devices in every peering location for high availability",
+     "answer": 2,
+     "why": "Each provider uses redundant devices; you can add circuits too."
+    }
+   ],
+   "explain": "Global Reach, BGP dynamic routing, and built-in redundancy.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-024",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "ExpressRoute provides connectivity to Microsoft cloud services across all regions in the geopolitical region.",
+     "answer": true,
+     "why": "This is a listed benefit."
+    },
+    {
+     "text": "Each office that connects with ExpressRoute shares one circuit with every other office automatically.",
+     "answer": false,
+     "why": "Each location has its own ExpressRoute circuit."
+    },
+    {
+     "text": "Compared with typical internet connections, ExpressRoute offers more consistent latency.",
+     "answer": true,
+     "why": "Bypassing the internet gives more reliability, speed, consistent latency and security."
+    },
+    {
+     "text": "A site-to-site VPN and ExpressRoute both avoid the public internet.",
+     "answer": false,
+     "why": "Site-to-site VPN travels over the internet (encrypted). ExpressRoute doesn't."
+    }
+   ],
+   "hint": "Each location gets its own circuit. Site-to-site VPN is encrypted, but what does it travel over?",
+   "explain": "Geopolitical-region reach, one circuit per location, consistent latency, private path.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-025",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A startup wants to buy a new domain name directly in Azure DNS. What does Learn say?",
+   "options": [
+    {
+     "text": "Azure DNS sells domain names for a monthly fee",
+     "why": "Azure DNS doesn't sell domain names."
+    },
+    {
+     "text": "Domain names are bought through an ExpressRoute circuit",
+     "why": "ExpressRoute is a network connection, not a domain shop."
+    },
+    {
+     "text": "Domain names come free with any Azure subscription",
+     "why": "Domains aren't included free with subscriptions."
+    },
+    {
+     "text": "Buy it elsewhere, then host it in Azure DNS",
+     "why": "Correct. Azure DNS hosts domains. You buy them through App Service domains or a third-party registrar, then host them in Azure DNS."
+    }
+   ],
+   "answer": 3,
+   "hint": "Azure DNS hosts the records. Does it also sell the name?",
+   "explain": "Buy elsewhere (App Service domains or a registrar), host in Azure DNS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-026",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure DNS uses anycast networking so the closest available DNS server answers each query.",
+     "answer": true,
+     "why": "Learn says so."
+    },
+    {
+     "text": "Azure DNS records can be protected with resource locks.",
+     "answer": true,
+     "why": "Azure DNS is based on Resource Manager, which provides RBAC, activity logs and locks."
+    },
+    {
+     "text": "Azure DNS can be managed only through the Azure portal.",
+     "answer": false,
+     "why": "You can also use PowerShell, the CLI, the REST API and SDKs."
+    }
+   ],
+   "hint": "Azure DNS is a normal Azure resource, so several tools can manage it.",
+   "explain": "Anycast, Resource Manager security, many management tools.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-027",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A website's DNS record points to an Azure public IP address. The team worries the record will break if the IP changes. Which Azure DNS feature handles this?",
+   "options": [
+    {
+     "text": "A preshared key",
+     "why": "A preshared key is VPN authentication."
+    },
+    {
+     "text": "A private DNS zone",
+     "why": "Private DNS zones are for custom names inside virtual networks."
+    },
+    {
+     "text": "An alias record set",
+     "why": "Correct. An alias record set points to the Azure resource and updates itself during resolution if the IP changes."
+    },
+    {
+     "text": "Anycast networking",
+     "why": "Anycast picks the closest DNS server. It doesn't track IP changes."
+    }
+   ],
+   "answer": 2,
+   "hint": "The record should point to the Azure resource itself, so that it follows any change of address.",
+   "explain": "Alias records track the underlying Azure resource's IP.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-028",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company wants VMs in its private virtual network to use custom names like db01.corp.contoso.com instead of Azure-provided names. Which Azure DNS feature fits?",
+   "options": [
+    {
+     "text": "Private DNS domains",
+     "why": "Correct. Private DNS domains let you use custom domain names in private virtual networks."
+    },
+    {
+     "text": "Public anycast name servers",
+     "why": "Public name servers serve public domains, not private VNet names."
+    },
+    {
+     "text": "ExpressRoute Global Reach",
+     "why": "Global Reach connects ExpressRoute circuits."
+    },
+    {
+     "text": "Alias records for CDN endpoints",
+     "why": "Alias records point to Azure resources such as CDN endpoints. They aren't what provides private names."
+    }
+   ],
+   "answer": 0,
+   "hint": "These names only need to work inside the virtual network, not on the internet.",
+   "explain": "Custom names inside VNets → Azure DNS private domains.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-029",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A security auditor asks how Azure DNS records are protected from unauthorized changes. Which TWO features does Learn mention? (Select two.)",
+   "options": [
+    {
+     "text": "Resource locks",
+     "why": "Correct. Resource locks help protect DNS resources and records."
+    },
+    {
+     "text": "Azure RBAC",
+     "why": "Correct. Azure DNS uses Resource Manager features, including Azure RBAC."
+    },
+    {
+     "text": "Anycast networking",
+     "why": "Anycast is about performance and availability, not access control."
+    },
+    {
+     "text": "Alias record sets",
+     "why": "Alias records track Azure resource IPs. They aren't a protection feature."
+    }
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explain": "Azure DNS security: RBAC, activity logs, resource locks.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m3-030",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each Azure DNS benefit to the feature behind it.",
+   "choices": [
+    "Reliability and performance",
+    "Security",
+    "Ease of use",
+    "Alias records"
+   ],
+   "items": [
+    {
+     "text": "The closest DNS server answers each query through anycast",
+     "answer": 0,
+     "why": "Global name servers and anycast give reliability and performance."
+    },
+    {
+     "text": "Activity logs show who changed a record",
+     "answer": 1,
+     "why": "Resource Manager features such as activity logs support security."
+    },
+    {
+     "text": "Same credentials, support contract and billing as other Azure services",
+     "answer": 2,
+     "why": "Learn lists this under ease of use."
+    },
+    {
+     "text": "A record automatically follows a Traffic Manager profile",
+     "answer": 3,
+     "why": "Alias record sets refer to Azure resources such as Traffic Manager profiles."
+    }
+   ],
+   "explain": "Benefits: reliability/performance, security, ease of use, private domains, alias records.",
+   "origin": "lab500"
+  }
+ ]
+}

@@ -1,0 +1,1699 @@
+{
+ "module": "lp3m1",
+ "title": "Describe cost management in Azure",
+ "questions": [
+  {
+   "id": "lp3m1-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Your team creates the same storage account, with identical settings, in two different Azure regions. The prices are different. Which cost factor explains this?",
+   "options": [
+    {
+     "text": "Geography",
+     "why": "Correct. Power, labor, taxes and fees differ by location, so the same resource can cost different amounts in different regions."
+    },
+    {
+     "text": "Subscription type",
+     "why": "Subscription type is about allowances such as free-trial credit. It doesn't change the price between two regions."
+    },
+    {
+     "text": "Azure Marketplace",
+     "why": "Marketplace charges apply to third-party solutions. A plain Azure storage account isn't a Marketplace purchase."
+    },
+    {
+     "text": "Maintenance",
+     "why": "Maintenance is about leftover or unused resources. Both accounts are in use, so this doesn't explain a price difference."
+    }
+   ],
+   "answer": 0,
+   "hint": "Same resource, same settings. What's the single difference between the two?",
+   "explain": "Geography affects price because the cost of running a datacenter (power, labor, taxes and fees) varies by location.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Microsoft Learn lists several things that affect the price of a virtual machine. Which TWO of the following are among them? (Select two.)",
+   "options": [
+    {
+     "text": "The name you give the VM",
+     "why": "A resource name is just a label. Renaming a VM doesn't change what it costs."
+    },
+    {
+     "text": "Licensing for the operating system or other software",
+     "why": "Correct. OS and software licensing is part of the VM price, for example Windows Server licensing."
+    },
+    {
+     "text": "The number of processor cores",
+     "why": "Correct. More cores means more compute, which costs more."
+    },
+    {
+     "text": "The color theme you choose in the Azure portal",
+     "why": "Portal settings are personal display preferences. They have nothing to do with billing."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "hint": "Think of what you choose when you size a VM, and the software that runs on it.",
+   "explain": "For a VM, Learn lists OS/software licensing, the processor and number of cores, the attached storage and the network interface. The region also matters.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-003",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A developer deletes a test VM, but next month the bill still shows charges related to it. What is the most likely reason?",
+   "options": [
+    {
+     "text": "The subscription moved to a Reservation automatically",
+     "why": "Reservations are something you buy on purpose. Azure doesn't switch you to one automatically."
+    },
+    {
+     "text": "Azure charges a fee for every resource that is deleted",
+     "why": "Azure doesn't charge a deletion fee. The leftover charges come from resources that still exist."
+    },
+    {
+     "text": "Deleted VMs are billed for one extra month by default",
+     "why": "There's no 'extra month' rule. A deleted VM stops incurring compute charges."
+    },
+    {
+     "text": "The VM's disk and network resources weren't deleted with it",
+     "why": "Correct. Creating a VM also creates disks and networking. These can stay behind after the VM is deleted and keep costing money."
+    }
+   ],
+   "answer": 3,
+   "hint": "Creating a VM also creates other resources. Were they all removed?",
+   "explain": "This is the maintenance factor. Extra resources created with a VM may not be removed when the VM is, so keep an eye on what's still running.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-004",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A storage account's monthly estimate went up after a change. Which change would most likely raise the price?",
+   "options": [
+    {
+     "text": "Renaming the storage account",
+     "why": "A name is a label only. It has no effect on price."
+    },
+    {
+     "text": "Adding a tag called Owner to the storage account",
+     "why": "Tags are free metadata. They help you report on costs but don't add to them."
+    },
+    {
+     "text": "Moving the storage account into a different resource group",
+     "why": "A resource group is a logical folder. Moving a resource between groups doesn't change its price."
+    },
+    {
+     "text": "Keeping more copies of the data in another region",
+     "why": "Correct. Redundancy (how many copies you keep, and where) is one of the settings that changes a storage account's price."
+    }
+   ],
+   "answer": 3,
+   "explain": "For storage, the price depends on the data type, how fast you need to access it, how many copies you keep (redundancy) and the region.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-005",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Two VMs with the same size and settings always cost the same, whatever region they run in.",
+     "answer": false,
+     "why": "Geography matters. Costs of power, labor, taxes and fees vary by location, so the same VM can cost different amounts in different regions."
+    },
+    {
+     "text": "When you delete a VM, the disks and network resources created with it may still exist and still cost money.",
+     "answer": true,
+     "why": "This is the maintenance factor. Extra resources can stay behind, intentionally or by mistake, after the VM is gone."
+    },
+    {
+     "text": "In Azure, costs scale with your actual usage of resources.",
+     "answer": true,
+     "why": "Azure is consumption-based. You pay for what you use during the billing cycle, so using more costs more and using less costs less."
+    }
+   ],
+   "explain": "Region changes price, leftover resources keep costing money, and Azure billing follows your actual usage.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-006",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each situation to the cost factor it shows.",
+   "choices": [
+    "Resource type",
+    "Maintenance",
+    "Geography"
+   ],
+   "items": [
+    {
+     "text": "Switching a VM from 4 cores to 16 cores raises its price",
+     "answer": 0,
+     "why": "The VM's size (cores) is one of its settings, which is part of the resource type factor."
+    },
+    {
+     "text": "Old disks from deleted VMs are still on the bill",
+     "answer": 1,
+     "why": "Forgotten or orphaned resources are the maintenance factor. Cleaning them up lowers cost."
+    },
+    {
+     "text": "The same database is cheaper in one region than another",
+     "answer": 2,
+     "why": "Local power, labor, taxes and fees make prices differ between regions. That is geography."
+    }
+   ],
+   "hint": "What you deploy, whether you clean it up, or where you deploy it?",
+   "explain": "Resource type covers what you deploy and how it's configured, maintenance covers cleaning up what you no longer need, and geography covers where it runs.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-007",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A finance manager asks why the cloud bill can go down in a quiet month without anyone renegotiating a contract. Which explanation is correct?",
+   "options": [
+    {
+     "text": "Azure bills for the resources you actually use during the billing cycle",
+     "why": "Correct. Azure is consumption-based, so a month with less usage produces a smaller bill."
+    },
+    {
+     "text": "Azure applies an automatic loyalty discount after a few quiet months",
+     "why": "There's no automatic loyalty discount. Discounts such as Reservations are something you choose and commit to."
+    },
+    {
+     "text": "Azure moves quiet workloads into a cheaper region automatically",
+     "why": "Azure doesn't move your resources between regions. You choose the region when you create them."
+    },
+    {
+     "text": "Azure lowers its list prices whenever a customer's usage drops",
+     "why": "List prices aren't adjusted per customer based on usage. Your bill changes because your usage changes."
+    }
+   ],
+   "answer": 0,
+   "explain": "With consumption-based pricing, costs scale with your actual usage. Less usage in a billing cycle means you pay less.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-008",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Learn lists six factors that affect Azure costs. Which TWO are on that list? (Select two.)",
+   "options": [
+    {
+     "text": "Subscription type",
+     "why": "Correct. Some subscription types include usage allowances that affect cost."
+    },
+    {
+     "text": "The Azure portal theme",
+     "why": "Portal display settings have nothing to do with billing."
+    },
+    {
+     "text": "Azure Marketplace",
+     "why": "Correct. Marketplace purchases can add the vendor's charges."
+    },
+    {
+     "text": "The number of tags on a resource",
+     "why": "Tags are free metadata and don't change price."
+    }
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "hint": "Two of these change what you're charged. Tags and themes are only labels or looks.",
+   "explain": "Resource type, consumption, maintenance, geography, subscription type, Azure Marketplace.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-009",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A storage account's estimate changes after the team picks a different option, with the same region and number of copies. Which choice from Learn's storage example could explain this?",
+   "options": [
+    {
+     "text": "The storage account's display name",
+     "why": "Names don't affect price."
+    },
+    {
+     "text": "The tags on the resource group",
+     "why": "Tags don't change price, and resources don't inherit them anyway."
+    },
+    {
+     "text": "Who created the storage account",
+     "why": "The creator's identity doesn't affect price."
+    },
+    {
+     "text": "How fast the data needs to be accessed",
+     "why": "Correct. Learn's storage example lists the type of data, how fast you need to access it, how many copies you keep and the region."
+    }
+   ],
+   "answer": 3,
+   "hint": "Names, owners and tags don't affect price. What about storage performance?",
+   "explain": "Storage price: data type, access speed (tier), number of copies (redundancy), region.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-010",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company's app sends and receives a lot of data. Its finance team asks which direction of data transfer is priced by billing zone. What's the answer?",
+   "options": [
+    {
+     "text": "Data leaving Azure datacenters",
+     "why": "Correct. Outbound data transfer pricing is based on billing zones."
+    },
+    {
+     "text": "Data uploaded into Azure datacenters",
+     "why": "Some inbound transfers into Azure are free. Inbound isn't the direction described as priced by zone."
+    },
+    {
+     "text": "Data stored at rest in a storage account",
+     "why": "Data at rest is billed as storage capacity. Bandwidth pricing is about data moving in or out."
+    },
+    {
+     "text": "Data moving between two VMs on the same host",
+     "why": "Learn's bandwidth pricing is about data moving in and out of Azure datacenters, not between VMs on one host."
+    }
+   ],
+   "answer": 0,
+   "hint": "One direction is usually free. Think about traffic your users download.",
+   "explain": "Bandwidth is data moving in and out of Azure datacenters. Some inbound transfers are free; outbound transfers are priced by zone.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-011",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "When you buy a solution from a third-party vendor in Azure Marketplace, who sets its billing structure?",
+   "options": [
+    {
+     "text": "The Azure region you deploy to",
+     "why": "The region can affect the price of the Azure resources underneath, but it doesn't define the vendor's billing structure."
+    },
+    {
+     "text": "Your subscription's account admin",
+     "why": "An admin manages your subscription. They don't set prices for Marketplace products."
+    },
+    {
+     "text": "Microsoft, using the Azure list price",
+     "why": "Microsoft sets prices for its own Azure services. Third-party Marketplace products are priced by the vendor."
+    },
+    {
+     "text": "The third-party vendor itself",
+     "why": "Correct. Learn says billing structures for Marketplace products are set by the vendor."
+    }
+   ],
+   "answer": 3,
+   "hint": "Microsoft hosts the store. Who makes the product?",
+   "explain": "Through Marketplace you may pay for the Azure services you use plus the vendor's services or expertise, and the vendor sets that billing structure.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-012",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "What is a billing zone in Azure?",
+   "options": [
+    {
+     "text": "A pair of regions used for disaster recovery",
+     "why": "That describes region pairs, which are used for disaster recovery."
+    },
+    {
+     "text": "A geographical grouping of Azure regions used for data transfer pricing",
+     "why": "Correct. A billing zone groups Azure regions for data transfer pricing."
+    },
+    {
+     "text": "A subscription that groups billing for several departments",
+     "why": "Grouping billing for departments is done with subscriptions and billing accounts, not billing zones."
+    },
+    {
+     "text": "A physically separate datacenter inside an Azure region",
+     "why": "That describes an availability zone, which is for resiliency, not pricing."
+    }
+   ],
+   "answer": 1,
+   "hint": "It only matters when traffic leaves Azure. It is not a building or a subscription.",
+   "explain": "Billing zones and availability zones are different. Billing zones group regions for data transfer pricing; availability zones are separate datacenters inside a region.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-013",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "According to Microsoft Learn, which TWO statements about the Azure free trial subscription are true? (Select two.)",
+   "options": [
+    {
+     "text": "It provides access to some Azure products free for 12 months",
+     "why": "Correct. A number of Azure products are free for 12 months."
+    },
+    {
+     "text": "It includes unlimited free outbound data transfer",
+     "why": "Learn doesn't describe unlimited free egress. Data transfer pricing still applies."
+    },
+    {
+     "text": "It includes credit that can be spent within the first 30 days",
+     "why": "Correct. The free trial includes credit to spend within your first 30 days."
+    },
+    {
+     "text": "It makes every Azure service free for the first year",
+     "why": "Only some products are free for 12 months, plus 25+ always-free products. Not every service is free."
+    }
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "The free trial gives 12 months of selected free products, credit for the first 30 days and more than 25 always-free products.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-014",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A billing zone is the same thing as an availability zone.",
+     "answer": false,
+     "why": "They're different. A billing zone groups regions for data transfer pricing; an availability zone is a separate datacenter in a region for resiliency."
+    },
+    {
+     "text": "Moving data within Europe usually costs less than moving data from Europe to Asia.",
+     "answer": true,
+     "why": "Learn gives this example: data moving within Europe is cheaper than from Europe to Asia or South America."
+    },
+    {
+     "text": "Solutions in Azure Marketplace are certified and compliant with Azure policies and standards.",
+     "answer": true,
+     "why": "Learn says all Marketplace solutions are certified and compliant with Azure policies and standards."
+    }
+   ],
+   "hint": "The two \"zones\" share only a word. One is for pricing, the other for resilience.",
+   "explain": "Billing zones are for pricing, traffic within a geography is cheaper than across continents, and Marketplace solutions are certified.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-015",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company runs a video site on Azure VMs in a European region. Most viewers are in Europe, but a new campaign brings large numbers of viewers from South America. Which cost is most likely to rise because of this traffic?",
+   "options": [
+    {
+     "text": "Outbound data transfer charges for the videos sent to viewers",
+     "why": "Correct. Videos streamed to viewers are outbound data. Moving data from Europe to more distant destinations costs more than within Europe."
+    },
+    {
+     "text": "The price of tags on the video resources",
+     "why": "Tags are free metadata and don't change in price."
+    },
+    {
+     "text": "Charges for data uploaded into the storage account",
+     "why": "The viewers are downloading, not uploading. Inbound transfers are also often free."
+    },
+    {
+     "text": "The Azure free trial's 30-day credit allowance",
+     "why": "The free trial credit is a fixed allowance and isn't affected by viewer location."
+    }
+   ],
+   "answer": 0,
+   "hint": "Viewers far away are downloading more. Which direction is that traffic, seen from Azure?",
+   "explain": "Outbound data is priced by zone, and moving data from Europe to places such as Asia or South America costs more than moving it within Europe.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-016",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each situation to the cost factor it describes.",
+   "choices": [
+    "Network traffic",
+    "Subscription type",
+    "Azure Marketplace"
+   ],
+   "items": [
+    {
+     "text": "Your bill includes a license fee from the company that built a firewall appliance you deployed",
+     "answer": 2,
+     "why": "Third-party solutions from Marketplace can include the vendor's own charges, set by the vendor."
+    },
+    {
+     "text": "A student's first year includes several Azure products at no charge",
+     "answer": 1,
+     "why": "Some subscription types, such as the free trial, include usage allowances."
+    },
+    {
+     "text": "Your bill rises after users in another continent start downloading large files",
+     "answer": 0,
+     "why": "Data leaving Azure (outbound) is priced by billing zone, and long-distance transfer costs more."
+    }
+   ],
+   "explain": "Vendor fees are Marketplace, free allowances are subscription type, and data leaving Azure is network traffic.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-017",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company wants a VM that already has specialized third-party software installed, bought and billed through Azure. Where should it look?",
+   "options": [
+    {
+     "text": "The pricing calculator",
+     "why": "The calculator estimates costs; it doesn't sell solutions."
+    },
+    {
+     "text": "The Service Trust Portal",
+     "why": "The Service Trust Portal shares Microsoft compliance documents."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor gives recommendations on your resources."
+    },
+    {
+     "text": "Azure Marketplace",
+     "why": "Correct. Learn: Azure Marketplace sells Azure-based solutions from third-party vendors, such as a VM with specialized software already installed."
+    }
+   ],
+   "answer": 3,
+   "hint": "Third-party software, already installed, billed through Azure: where is it sold?",
+   "explain": "Preconfigured web servers, specialized VMs, managed backup → Azure Marketplace.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-018",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Before building anything, a project manager needs an estimate of what the planned Azure services will cost. Which tool fits?",
+   "options": [
+    {
+     "text": "Azure Service Health",
+     "why": "Service Health reports on outages and maintenance. It isn't a cost tool."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor makes recommendations about resources you already have. It doesn't estimate a planned deployment."
+    },
+    {
+     "text": "Azure pricing calculator",
+     "why": "Correct. The pricing calculator estimates costs for resources before you provision them."
+    },
+    {
+     "text": "Cost analysis in Microsoft Cost Management",
+     "why": "Cost analysis shows costs for resources you've already deployed, not a plan."
+    }
+   ],
+   "answer": 2,
+   "hint": "Nothing is deployed yet, so tools that look at actual spending can't help.",
+   "explain": "The pricing calculator is the planning tool: it estimates the cost of a configuration before anything is deployed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-019",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "You add three VMs and a database to the pricing calculator. What happens in your Azure subscription?",
+   "options": [
+    {
+     "text": "The resources are created in a stopped state",
+     "why": "The calculator doesn't create resources in any state."
+    },
+    {
+     "text": "Nothing is provisioned and you aren't charged",
+     "why": "Correct. The calculator is for information only. Nothing is provisioned and you aren't charged."
+    },
+    {
+     "text": "You're charged a small fee for each estimate",
+     "why": "Estimates are free. You aren't charged for anything you add."
+    },
+    {
+     "text": "A budget is created automatically",
+     "why": "Budgets are created in Cost Management. The calculator doesn't create them."
+    }
+   ],
+   "answer": 1,
+   "explain": "The pricing calculator only produces estimates. It doesn't touch your subscription.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-020",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Which TWO can you estimate or compare with the pricing calculator? (Select two.)",
+   "options": [
+    {
+     "text": "Which of your existing VMs Microsoft recommends resizing",
+     "why": "Resize recommendations come from Azure Advisor, based on your real usage."
+    },
+    {
+     "text": "Storage costs for different access tiers and redundancy options",
+     "why": "Correct. The calculator accounts for storage type, access tier and redundancy."
+    },
+    {
+     "text": "Monthly estimates for the same solution in different regions",
+     "why": "Correct. You can compare monthly estimates across regions, service tiers and redundancy options."
+    },
+    {
+     "text": "Actual spend on resources you deployed last month",
+     "why": "Actual past spend is shown in Cost Management, not in the calculator."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explain": "The calculator estimates planned costs and lets you compare options. Actual spend lives in Cost Management, and recommendations come from Advisor.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-021",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team builds an estimate in the pricing calculator and uses it to get budget approval. Three months later, they redesign the architecture. What should they do with the estimate?",
+   "options": [
+    {
+     "text": "Nothing, because the calculator updates itself from the live subscription",
+     "why": "The calculator isn't connected to your live resources. It only knows what you put into it."
+    },
+    {
+     "text": "Revisit it so the planned spend stays aligned with the new design",
+     "why": "Correct. Learn recommends revisiting the estimate when architecture decisions change."
+    },
+    {
+     "text": "Delete it, because estimates expire after one use",
+     "why": "Estimates aren't single-use. Learn says teams revisit them when architecture decisions change."
+    },
+    {
+     "text": "Convert it into a Reservation so the price is locked",
+     "why": "A Reservation is a purchase commitment. An estimate can't be converted into one."
+    }
+   ],
+   "answer": 1,
+   "hint": "The architecture has changed. Does the old figure still describe what will be built?",
+   "explain": "Teams use the estimate as a budget baseline and revisit it when the design changes, so planned spend stays aligned with what's built.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-022",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "The pricing calculator shows what you actually spent on Azure last month.",
+     "answer": false,
+     "why": "The calculator produces estimates for planned resources. Actual spending is shown in Cost Management (cost analysis)."
+    },
+    {
+     "text": "You can start a pricing calculator estimate from an example scenario.",
+     "answer": true,
+     "why": "Learn says you can estimate individual resources, build out a solution, or use an example scenario."
+    },
+    {
+     "text": "According to the current Microsoft Learn unit, the TCO calculator has been retired.",
+     "answer": true,
+     "why": "The current unit states that the Total Cost of Ownership calculator has been retired."
+    },
+    {
+     "text": "Prices in the pricing calculator are guaranteed final prices.",
+     "answer": false,
+     "why": "Learn notes that the prices are only an estimate, for information purposes."
+    }
+   ],
+   "hint": "The calculator looks forward and gives estimates. Actual spending is shown by another tool.",
+   "explain": "The calculator estimates future cost from your configuration or an example scenario. Its prices are estimates, and the TCO calculator is retired.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-023",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each question to the tool that answers it.",
+   "choices": [
+    "Pricing calculator",
+    "Cost analysis (Microsoft Cost Management)",
+    "Azure Advisor"
+   ],
+   "items": [
+    {
+     "text": "\"What will a new web app with a database cost per month if we deploy it in two regions?\"",
+     "answer": 0,
+     "why": "A planned, not-yet-deployed design is estimated in the pricing calculator."
+    },
+    {
+     "text": "\"Which resource group made our spending jump last week?\"",
+     "answer": 1,
+     "why": "Cost analysis breaks down actual costs by subscription, resource group, service and more."
+    },
+    {
+     "text": "\"Are any of our running VMs underused, so we could save money?\"",
+     "answer": 2,
+     "why": "Advisor's Cost category looks at your existing resources and recommends ways to reduce spending."
+    }
+   ],
+   "explain": "Before deployment → pricing calculator. Actual spend → cost analysis. Recommendations on running resources → Advisor.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-024",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An architect says: \"I'll put the production design into the pricing calculator so Azure starts reserving the capacity for us.\" What's wrong with this plan?",
+   "options": [
+    {
+     "text": "Reserving capacity through the calculator needs an EA",
+     "why": "The calculator doesn't reserve capacity under any agreement type."
+    },
+    {
+     "text": "It estimates cost; it doesn't provision or reserve anything",
+     "why": "Correct. Nothing is provisioned when you add resources to the calculator. To lower cost through commitment, you'd buy a Reservation separately."
+    },
+    {
+     "text": "Reserved capacity from the calculator lasts one billing cycle",
+     "why": "The calculator doesn't reserve capacity at all, for any period."
+    },
+    {
+     "text": "The calculator estimates storage costs but not compute costs",
+     "why": "The calculator estimates compute, storage and network costs, so compute is included."
+    }
+   ],
+   "answer": 1,
+   "hint": "Think about what the tool produces: a number, or real resources?",
+   "explain": "The pricing calculator is for information only. To actually commit and save, you'd purchase a Reservation or savings plan.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-025",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An architect wants the estimate for a design to include the network costs that go with its VMs and storage. Can the pricing calculator do this?",
+   "options": [
+    {
+     "text": "No, network costs appear after deployment",
+     "why": "Network costs can be estimated before deployment."
+    },
+    {
+     "text": "Yes, but just for free account users",
+     "why": "Any user can use the calculator; it isn't tied to an account type."
+    },
+    {
+     "text": "Yes, associated network costs are included",
+     "why": "Correct. Learn: you can estimate compute, storage and associated network costs."
+    },
+    {
+     "text": "No, it estimates VM prices and nothing else",
+     "why": "It covers more than VMs, including storage options and network costs."
+    }
+   ],
+   "answer": 2,
+   "hint": "Learn says the calculator covers compute, storage and one more related cost.",
+   "explain": "The calculator covers compute, storage and associated network costs, plus storage type, tier and redundancy.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-026",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An older study guide tells students to use the Total Cost of Ownership (TCO) calculator. What does the current Learn unit say?",
+   "options": [
+    {
+     "text": "Both calculators provision resources",
+     "why": "Neither provisions anything; the pricing calculator is for information only."
+    },
+    {
+     "text": "TCO is now part of Azure Advisor",
+     "why": "Advisor is a recommendations service, not a calculator."
+    },
+    {
+     "text": "The TCO calculator has now been retired",
+     "why": "Correct. Learn: the Total Cost of Ownership (TCO) calculator has been retired."
+    },
+    {
+     "text": "The TCO calculator replaced the pricing one",
+     "why": "It's the other way round: TCO is retired and the pricing calculator remains."
+    }
+   ],
+   "answer": 2,
+   "hint": "Microsoft's tools change. Does this one still exist?",
+   "explain": "Current Learn: TCO calculator retired. Older material still mentions it.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-027",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which THREE types of alerts can appear in Cost Management cost alerts? (Select three.)",
+   "options": [
+    {
+     "text": "Credit alerts",
+     "why": "Correct. Credit alerts fire as your Azure Prepayment is consumed."
+    },
+    {
+     "text": "Service Health alerts",
+     "why": "Service Health alerts are about outages and maintenance. They're configured in Service Health, not cost alerts."
+    },
+    {
+     "text": "Advisor score alerts",
+     "why": "Advisor isn't one of the three cost alert types listed in Learn."
+    },
+    {
+     "text": "Budget alerts",
+     "why": "Correct. Budget alerts fire when spending reaches a threshold you set."
+    },
+    {
+     "text": "Department spending quota alerts",
+     "why": "Correct. Department spending quota alerts are for EA departments."
+    }
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "hint": "All three are about money: a limit you set, prepaid funds, and a limit for one team.",
+   "explain": "Cost alerts bring together budget alerts, credit alerts and department spending quota alerts.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-028",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A finance analyst wants a quick visual of Azure costs broken down by billing cycle, region or resource. Which Cost Management feature fits?",
+   "options": [
+    {
+     "text": "Cost analysis",
+     "why": "Correct. Cost analysis visualizes costs in many ways, such as by billing cycle, region and resource."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor makes recommendations, including cost ones, but the cost breakdown view is cost analysis."
+    },
+    {
+     "text": "Azure pricing calculator",
+     "why": "The pricing calculator estimates planned costs. It isn't part of Cost Management and doesn't show actual spending."
+    },
+    {
+     "text": "Resource Health",
+     "why": "Resource Health reports whether a single resource is working. It doesn't show costs."
+    }
+   ],
+   "answer": 0,
+   "hint": "They want to see actual spending by category in a visual way. Estimating or alerting isn't the goal.",
+   "explain": "Cost analysis is the part of Cost Management for exploring where costs accrue and spotting trends.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-029",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Your monthly dev/test budget is ₹50,000. You want the team to be told when spending reaches ₹40,000 so they can investigate before going over. What should you set up?",
+   "options": [
+    {
+     "text": "A resource lock on the dev/test resource group",
+     "why": "A lock prevents deleting or changing resources. It doesn't notify anyone about spending."
+    },
+    {
+     "text": "A credit alert at 90%",
+     "why": "Credit alerts track Azure Prepayment for EA customers and are fixed at 90% and 100%. They aren't for your own budget thresholds."
+    },
+    {
+     "text": "A budget with an alert at 80%",
+     "why": "Correct. ₹40,000 is 80% of ₹50,000. A budget alert at 80% emails the recipients when spending reaches that level."
+    },
+    {
+     "text": "A department spending quota in Azure Advisor",
+     "why": "Department quotas are for EA departments and aren't configured in Advisor."
+    }
+   ],
+   "answer": 2,
+   "explain": "Learn's example: set an alert at 80% of a monthly dev/test budget so the team can right-size resources before costs exceed the target.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-030",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An Enterprise Agreement customer wants to know when its Azure Prepayment is nearly used up. Which alert does this, and at what levels?",
+   "options": [
+    {
+     "text": "Service Health alert, at 80%",
+     "why": "Service Health alerts are about Azure service problems, not credit."
+    },
+    {
+     "text": "Credit alert, at 90% and 100%",
+     "why": "Correct. Credit alerts are generated automatically at 90% and 100% of the Azure credit balance and emailed to account owners."
+    },
+    {
+     "text": "Budget alert, at 50% and 75%",
+     "why": "Budget alerts use thresholds you choose and track a budget, not the Prepayment balance."
+    },
+    {
+     "text": "Department spending quota alert, at 100%",
+     "why": "Department quota alerts track a department's spending against its quota, not the Prepayment."
+    }
+   ],
+   "answer": 1,
+   "hint": "Azure Prepayment is money already committed. Which alert type tracks it? The thresholds are close to the end.",
+   "explain": "Credit alerts notify you when your Azure Prepayment (formerly monetary commitment) is consumed, at 90% and at 100%.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-031",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A budget in Cost Management automatically shuts down resources when it is exceeded, even if nothing else is configured.",
+     "answer": false,
+     "why": "A budget raises alerts. It suspends or modifies resources only if you configure automation for it."
+    },
+    {
+     "text": "You can create a budget with the Azure Consumption API and define it by usage instead of cost.",
+     "answer": true,
+     "why": "In the portal, budgets are defined by cost. With the Consumption API you can also define them by consumption usage."
+    },
+    {
+     "text": "Department spending quota alerts are specific to Enterprise Agreement customers.",
+     "answer": true,
+     "why": "Learn says department spending quota alerts are specific to EA customers."
+    },
+    {
+     "text": "Credit alerts are emailed to the budget's alert recipients list.",
+     "answer": false,
+     "why": "Credit alerts are emailed to the account owners. Budget alerts go to the budget's recipients."
+    }
+   ],
+   "explain": "Budgets alert unless automation is configured; the API supports usage-based budgets; department quotas are EA-only; and credit alerts go to account owners.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-032",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each requirement to the Cost Management feature that meets it.",
+   "choices": [
+    "Cost analysis",
+    "Budget alert",
+    "Budget with automation",
+    "Department spending quota alert"
+   ],
+   "items": [
+    {
+     "text": "See which services made last month's costs higher than the month before",
+     "answer": 0,
+     "why": "Cost analysis shows costs aggregated by service, resource group and more, over time."
+    },
+    {
+     "text": "Email the team lead when a project's spending reaches 75% of its monthly limit",
+     "answer": 1,
+     "why": "A budget alert fires when spending reaches a threshold you define and emails the recipients."
+    },
+    {
+     "text": "Stop non-production VMs once a budget threshold is reached",
+     "answer": 2,
+     "why": "Budgets can trigger automation that suspends or modifies resources."
+    },
+    {
+     "text": "Tell an EA department owner when the department has used 50% of its quota",
+     "answer": 3,
+     "why": "Department spending quota alerts are for EA customers and notify department owners at fixed thresholds."
+    }
+   ],
+   "explain": "Analysis answers \"where did the money go\", budget alerts notify, budgets with automation act, and department quotas serve EA departments.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-033",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A cloud lead wants spending on the non-production subscription to be controlled automatically: at 100% of the monthly budget, all dev VMs should be shut down. What's the correct approach?",
+   "options": [
+    {
+     "text": "Cap the monthly cost with the pricing calculator",
+     "why": "The pricing calculator only produces estimates. It can't cap or control real spending."
+    },
+    {
+     "text": "Create a budget that triggers shutdown automation at 100%",
+     "why": "Correct. Budgets can trigger automation that suspends or modifies resources when a threshold is reached."
+    },
+    {
+     "text": "Ask Azure Advisor to stop the VMs when the bill is too high",
+     "why": "Advisor recommends actions. It doesn't stop resources based on your bill."
+    },
+    {
+     "text": "Put a ReadOnly lock on the non-production subscription",
+     "why": "A ReadOnly lock blocks changes to resources. It doesn't respond to spending, and running VMs would keep running."
+    }
+   ],
+   "answer": 1,
+   "hint": "You need a spending limit that can start an action by itself when it is reached.",
+   "explain": "Budgets can be wired to automation, for example to shut down non-production resources when a threshold is reached.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-034",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A cloud lead suspects there are idle VMs in the non-production subscriptions that nobody uses. Which Azure tool set does Learn list for this common task?",
+   "options": [
+    {
+     "text": "Microsoft Purview",
+     "why": "Purview governs data, not spending."
+    },
+    {
+     "text": "Microsoft Cost Management",
+     "why": "Correct. Learn lists identifying idle resources in nonproduction subscriptions as a common Cost Management task."
+    },
+    {
+     "text": "Azure DNS",
+     "why": "DNS resolves names."
+    },
+    {
+     "text": "Azure Service Health",
+     "why": "Service Health reports Azure outages and maintenance."
+    }
+   ],
+   "answer": 1,
+   "hint": "Idle VMs are a spending problem. Which tool set deals with cost?",
+   "explain": "Cost Management tasks: spot spend jumps, find idle non-prod resources, check tags and budgets work.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-035",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A finance manager wants to see accumulated costs over time to judge whether the quarterly trend will stay within budget. Which feature fits?",
+   "options": [
+    {
+     "text": "Cost analysis",
+     "why": "Correct. Cost analysis shows accumulated costs over time to estimate monthly, quarterly or yearly trends against a budget."
+    },
+    {
+     "text": "A credit alert",
+     "why": "Credit alerts fire at 90% and 100% of EA Prepayment; they don't show trends."
+    },
+    {
+     "text": "A resource lock",
+     "why": "Locks prevent deletion or changes."
+    },
+    {
+     "text": "The pricing calculator",
+     "why": "The calculator estimates planned designs, not actual accumulated spend."
+    }
+   ],
+   "answer": 0,
+   "hint": "They want to look at accumulated spending over time. Alerts only fire at a threshold.",
+   "explain": "Trends of actual spend against a budget → cost analysis.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-036",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What Azure feature can help you stay organized and track usage based on metadata associated with resources?",
+   "options": [
+    {
+     "text": "Azure Arc",
+     "why": "Azure Arc extends Azure management to resources outside Azure. It isn't a metadata feature."
+    },
+    {
+     "text": "Resource locks",
+     "why": "Locks stop resources being deleted or changed. They don't add metadata for tracking."
+    },
+    {
+     "text": "Region pairs",
+     "why": "Region pairs are about disaster recovery between regions, not metadata."
+    },
+    {
+     "text": "Resource tags",
+     "why": "Correct. Tags are name/value metadata you attach to resources to organize them and report on usage and cost."
+    }
+   ],
+   "answer": 3,
+   "hint": "You want to attach your own metadata to resources.",
+   "explain": "Tags provide metadata about resources, which you use to organize them and to track and report on usage and cost.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-037",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What does a single Azure resource tag consist of?",
+   "options": [
+    {
+     "text": "A policy definition and a scope",
+     "why": "Policy definitions and scopes belong to Azure Policy, not tags."
+    },
+    {
+     "text": "A region and a resource group",
+     "why": "Region and resource group are properties of a resource, not parts of a tag."
+    },
+    {
+     "text": "A name and a value",
+     "why": "Correct. A tag is a name and a value, such as CostCenter = 4410."
+    },
+    {
+     "text": "A lock type and an owner",
+     "why": "Lock types (Delete, ReadOnly) belong to resource locks."
+    }
+   ],
+   "answer": 2,
+   "hint": "Think of \"Environment: Production\". How many parts does it have?",
+   "explain": "Each tag is a name/value pair, and you can assign one or more tags to each resource.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-038",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "You add the tag CostCenter = 4410 to a resource group. What happens to the resources inside that resource group?",
+   "options": [
+    {
+     "text": "They don't receive the tag automatically",
+     "why": "Correct. Tags aren't inherited, so each resource needs the tag added directly (or by an Azure Policy)."
+    },
+    {
+     "text": "They are blocked from being moved",
+     "why": "Tags don't block any operation. They're metadata."
+    },
+    {
+     "text": "They receive the tag automatically",
+     "why": "Resources don't inherit tags from resource groups or subscriptions."
+    },
+    {
+     "text": "They are deleted if they don't have the tag",
+     "why": "Tags never delete resources. Even Azure Policy doesn't delete resources for missing tags."
+    }
+   ],
+   "answer": 0,
+   "explain": "Resources don't inherit tags from subscriptions and resource groups, which lets you use different tagging schemes at each level.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-039",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Your organization requires every new resource to have an Owner tag, and wants the tag added back if someone removes it. Which service should you use?",
+   "options": [
+    {
+     "text": "Azure Policy",
+     "why": "Correct. Azure Policy can require tags on new resources and reapply tags that have been removed."
+    },
+    {
+     "text": "Microsoft Purview",
+     "why": "Purview governs data (discovery, classification, lineage). It doesn't enforce resource tags."
+    },
+    {
+     "text": "Resource locks",
+     "why": "Locks prevent deletion or changes, but they can't require or reapply tags."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor recommends improvements but doesn't enforce tagging."
+    }
+   ],
+   "answer": 0,
+   "hint": "The tag must be enforced and put back automatically. Which service checks resources against rules?",
+   "explain": "Azure Policy enforces tagging rules and conventions, including requiring tags and reapplying removed ones.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-040",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each tag to the purpose it mainly supports.",
+   "choices": [
+    "Cost management",
+    "Operations management",
+    "Security",
+    "Governance and compliance"
+   ],
+   "items": [
+    {
+     "text": "CostCenter = 4410",
+     "answer": 0,
+     "why": "Grouping resources by cost center lets you report on costs and allocate them internally."
+    },
+    {
+     "text": "Impact = Mission-critical",
+     "answer": 1,
+     "why": "Grouping by criticality helps operations teams formulate SLAs."
+    },
+    {
+     "text": "DataClass = Confidential",
+     "answer": 2,
+     "why": "Classifying data by security level (public or confidential) is a security use of tags."
+    },
+    {
+     "text": "Compliance = ISO27001",
+     "answer": 3,
+     "why": "Identifying resources that must meet a regulatory standard is a governance use of tags."
+    }
+   ],
+   "hint": "Ask who would use each tag: finance, operations, the security team or an auditor.",
+   "explain": "Learn lists tag uses for resource management, cost, operations, security, governance and compliance, and automation.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-041",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "You can add, change or delete tags with ARM templates and the REST API, not just the Azure portal.",
+     "answer": true,
+     "why": "Tags can be managed through the portal, PowerShell, the Azure CLI, ARM templates or the REST API."
+    },
+    {
+     "text": "Every resource must have exactly the same set of tags.",
+     "answer": false,
+     "why": "You don't need every tag on every resource. For example, only mission-critical resources might have an Impact tag."
+    },
+    {
+     "text": "A tag can stop a user from deleting a resource.",
+     "answer": false,
+     "why": "Tags are metadata only. To prevent deletion you'd use a resource lock."
+    },
+    {
+     "text": "Tags can help tools such as Azure DevOps run automated tasks on the right resources.",
+     "answer": true,
+     "why": "Learn lists workload optimization and automation, including Azure DevOps, as a tag use."
+    }
+   ],
+   "explain": "Tags can be managed many ways, don't have to be on every resource, never block actions, and help with automation.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-042",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A finance team wants a monthly report of Azure costs per department, but departments share subscriptions and even resource groups. What is the most practical approach?",
+   "options": [
+    {
+     "text": "Use the pricing calculator to split last month's bill",
+     "why": "The calculator estimates future costs. It can't split actual past spending."
+    },
+    {
+     "text": "Put a Delete lock on each department's resources",
+     "why": "Locks prevent deletion. They don't label resources for reporting."
+    },
+    {
+     "text": "Tag resources by cost center, then group costs by tag",
+     "why": "Correct. Tags let you group resources across subscriptions and resource groups, so you can report costs and allocate cost centers."
+    },
+    {
+     "text": "Create a separate Azure region for each department",
+     "why": "Regions are physical locations. You can't create one, and region doesn't represent a department."
+    }
+   ],
+   "answer": 2,
+   "explain": "Tags support cost management: grouping resources by cost center or department lets you report on and allocate costs even when they share subscriptions or resource groups.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-043",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team is starting a tagging strategy. Which TWO tags are part of the practical starter set Learn suggests? (Select two.)",
+   "options": [
+    {
+     "text": "VMSizeNumber",
+     "why": "Not a tag Learn suggests."
+    },
+    {
+     "text": "Owner",
+     "why": "Correct. Owner is in the starter set."
+    },
+    {
+     "text": "Environment",
+     "why": "Correct. The starter set is Environment, Owner, CostCenter and Workload."
+    },
+    {
+     "text": "FavoriteColor",
+     "why": "Not a tag Learn suggests."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "hint": "A useful starter tag tells you who to ask about a resource, or what stage it belongs to.",
+   "explain": "Starter set: Environment, Owner, CostCenter, Workload.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-044",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company decides that only mission-critical resources get an Impact tag. An auditor says every resource must carry it. What does Learn say?",
+   "options": [
+    {
+     "text": "Tags are inherited, so the subscription covers it",
+     "why": "Resources don't inherit tags from subscriptions or resource groups."
+    },
+    {
+     "text": "Impact tags are blocked by Azure Policy by default",
+     "why": "Policy can enforce tags, but it doesn't block Impact tags."
+    },
+    {
+     "text": "Every resource is required to carry every tag",
+     "why": "Learn says the opposite."
+    },
+    {
+     "text": "Not every resource needs every tag",
+     "why": "Correct. Learn: you don't need to enforce a specific tag on all resources; non-tagged resources would not be considered mission-critical."
+    }
+   ],
+   "answer": 3,
+   "hint": "Is tagging all-or-nothing? Think about whether a tag makes sense on every resource.",
+   "explain": "Tag where it's useful; the absence of a tag can carry meaning too.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-045",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "You have a workload that can tolerate interruptions and should run at the lowest possible compute cost. Which option is typically the best fit?",
+   "options": [
+    {
+     "text": "Azure savings plan for compute",
+     "why": "A savings plan discounts steady compute spend over 1 or 3 years. It doesn't use spare capacity, so Spot is cheaper for interruptible work."
+    },
+    {
+     "text": "Spot Virtual Machines",
+     "why": "Correct. Spot VMs run on unused Azure capacity at lower prices. They can be evicted, which is fine for a workload that tolerates interruptions."
+    },
+    {
+     "text": "Reservations",
+     "why": "Reservations lower cost for steady workloads, but they need a 1- or 3-year commitment and aren't the lowest-cost choice for interruptible jobs."
+    },
+    {
+     "text": "Pay-as-you-go",
+     "why": "Pay-as-you-go is the most flexible but not the cheapest. It's the standard rate."
+    }
+   ],
+   "answer": 1,
+   "hint": "\"Can tolerate interruptions\" and \"lowest cost\" appear together for one option.",
+   "explain": "Spot pricing uses spare Azure capacity at a lower price. The trade-off is eviction when Azure needs the capacity back, so it suits interruptible workloads.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-046",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What do you commit to when you buy a Reservation in Azure?",
+   "options": [
+    {
+     "text": "A fixed number of support tickets each month",
+     "why": "Support plans are separate from Reservations. A Reservation is about resource pricing."
+    },
+    {
+     "text": "Running your resources in a single Azure region forever",
+     "why": "A Reservation has a term of one or three years, not a permanent region lock-in."
+    },
+    {
+     "text": "Specific resources for a one- or three-year term",
+     "why": "Correct. A Reservation is a commitment to specific resources, such as a VM size, for one or three years, in exchange for a lower price."
+    },
+    {
+     "text": "An hourly spend amount on any eligible compute service",
+     "why": "This describes the Azure savings plan for compute, which commits to spend rather than to specific resources."
+    }
+   ],
+   "answer": 2,
+   "explain": "Reservations reduce cost when you commit to specific resources (such as VMs, databases or storage) for one or three years.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-047",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company spends a steady amount on compute every hour, but its teams often switch between VM sizes and compute services. Which option lowers cost while keeping that flexibility?",
+   "options": [
+    {
+     "text": "Azure Spot Virtual Machines",
+     "why": "Spot VMs can be evicted at any time, which doesn't suit a steady production workload."
+    },
+    {
+     "text": "Azure savings plan for compute",
+     "why": "Correct. You commit to an hourly spend on eligible compute services, and Azure applies the best available price to whatever compute you use."
+    },
+    {
+     "text": "Pay-as-you-go with no commitment",
+     "why": "Pay-as-you-go keeps flexibility but gives no discount for the steady spend."
+    },
+    {
+     "text": "A Reservation for one specific VM size",
+     "why": "A Reservation commits to specific resources. If teams keep changing VM sizes, the reservation may stop matching their usage."
+    }
+   ],
+   "answer": 1,
+   "explain": "A savings plan commits you to an hourly spend amount rather than a specific VM type, so it suits steady spend with changing compute choices.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-048",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A nightly batch job processes log files. If it's stopped halfway, it can restart from its last checkpoint. The team wants to reduce cost. Which option should they consider first?",
+   "options": [
+    {
+     "text": "Pay-as-you-go with no commitment",
+     "why": "Pay-as-you-go is the standard rate, so it gives no extra saving."
+    },
+    {
+     "text": "Spot Virtual Machines",
+     "why": "Correct. The job can handle interruptions, which is exactly the case Spot VMs are designed for. They use spare capacity at lower prices."
+    },
+    {
+     "text": "A three-year Reservation",
+     "why": "A three-year commitment is meant for steady, always-on workloads. A nightly job that can be interrupted gets a bigger saving from Spot."
+    },
+    {
+     "text": "Moving the job to the most expensive region for better uptime",
+     "why": "Region choice affects price, but paying more isn't the way to cut cost, and Learn doesn't link price to uptime this way."
+    }
+   ],
+   "answer": 1,
+   "hint": "The job can restart from a checkpoint, so being stopped isn't a problem.",
+   "explain": "Learn's example for Spot is batch data processing: a workload that can handle being evicted when Azure needs the capacity back.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-049",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each workload to the most suitable pricing option.",
+   "choices": [
+    "Reservation",
+    "Azure savings plan for compute",
+    "Spot Virtual Machines",
+    "Pay-as-you-go"
+   ],
+   "items": [
+    {
+     "text": "A database server that will run unchanged, 24×7, for the next three years",
+     "answer": 0,
+     "why": "Steady and known for years: commit to the specific resource with a Reservation."
+    },
+    {
+     "text": "Steady compute spend, but the team keeps changing VM families and services",
+     "answer": 1,
+     "why": "Commit to an hourly spend and let Azure apply the best price to whatever eligible compute is used."
+    },
+    {
+     "text": "A rendering job that can be stopped and resumed at any time",
+     "answer": 2,
+     "why": "Interruptible work fits Spot, which uses spare capacity at a lower price."
+    },
+    {
+     "text": "A two-week proof of concept with unpredictable usage",
+     "answer": 3,
+     "why": "Short and unpredictable: no commitment, pay only for what you use."
+    }
+   ],
+   "hint": "Steady, flexible but committed, interruptible, or unpredictable? Match the pattern first.",
+   "explain": "Pick by commitment: specific resources for years → Reservation; steady spend with flexibility → savings plan; interruptible → Spot; unknown or short → pay-as-you-go.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-050",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Reservations can apply to services such as virtual machines, databases and storage.",
+     "answer": true,
+     "why": "Learn says Reservations can apply to services such as VMs, databases and storage."
+    },
+    {
+     "text": "Azure Spot Virtual Machines are guaranteed to keep running until you stop them.",
+     "answer": false,
+     "why": "Spot VMs can be evicted when Azure needs the capacity back. That's why they're cheaper."
+    },
+    {
+     "text": "Reservations and the Azure savings plan for compute both use one- or three-year terms.",
+     "answer": true,
+     "why": "Both are commitments for one or three years. They differ in what you commit to: specific resources or an hourly spend."
+    },
+    {
+     "text": "With an Azure savings plan for compute, you choose which discount to apply to each VM by hand.",
+     "answer": false,
+     "why": "Azure automatically applies the best available price as usage occurs. You don't assign it by hand."
+    }
+   ],
+   "hint": "One of these options can be evicted at any time. Another applies its discount automatically.",
+   "explain": "Reservations cover VMs, databases and storage; Spot can be evicted; both commitment options use 1- or 3-year terms; and savings plan discounts are applied automatically.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-051",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A customer-facing payment API must stay online at all times and will run for the next three years at a steady size. Which choice is the WORST fit?",
+   "options": [
+    {
+     "text": "A three-year Reservation for the VMs",
+     "why": "A Reservation is a good fit for a steady, long-running workload. It lowers cost without risking availability."
+    },
+    {
+     "text": "Azure Spot Virtual Machines",
+     "why": "Correct (worst fit). Spot VMs can be evicted when Azure needs the capacity, which would take a payment API offline."
+    },
+    {
+     "text": "Pay-as-you-go, while the team measures usage",
+     "why": "Pay-as-you-go costs more, but it's a sensible way to start while you learn the usage pattern. It doesn't risk availability."
+    },
+    {
+     "text": "Azure savings plan for compute",
+     "why": "A savings plan is also a reasonable fit for steady compute spend over one or three years."
+    }
+   ],
+   "answer": 1,
+   "explain": "Spot is for workloads that can tolerate interruptions. A payment API that must always be available should use regular VMs, ideally with a Reservation or savings plan.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-052",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team has estimated its Azure costs and set up cost monitoring. According to the cost optimization unit, what is the next step?",
+   "options": [
+    {
+     "text": "Delete every resource group and start again",
+     "why": "Nothing in the unit suggests deleting resources to optimize pricing."
+    },
+    {
+     "text": "Move all workloads to Spot VMs",
+     "why": "Spot only suits interruptible workloads, not every workload."
+    },
+    {
+     "text": "Stop monitoring costs, because estimates are enough",
+     "why": "Monitoring continues. Learn says to review pricing choices regularly as usage changes."
+    },
+    {
+     "text": "Choose the right pricing option for each workload profile",
+     "why": "Correct. Learn: after estimating and monitoring costs, the next step is choosing the right pricing option for each workload profile."
+    }
+   ],
+   "answer": 3,
+   "hint": "Estimating and monitoring are done. What decision about how you pay comes next?",
+   "explain": "Estimate → monitor → pick the right pricing model per workload.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m1-053",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A batch job started on Spot VMs because it could be interrupted. It has now become business-critical and must not be evicted. What does Learn advise?",
+   "options": [
+    {
+     "text": "Move it to a more predictable model",
+     "why": "Correct. Learn: review choices as usage changes; a workload that becomes business-critical may need to move from Spot to a more predictable model."
+    },
+    {
+     "text": "Delete the job's resource group to reset it",
+     "why": "Deleting the resource group removes the workload; it doesn't change the pricing."
+    },
+    {
+     "text": "Keep Spot, because pricing choices are permanent",
+     "why": "Learn says to review pricing choices regularly, so they aren't permanent."
+    },
+    {
+     "text": "Move the job to the archive storage tier",
+     "why": "Archive is a blob storage tier, not a compute pricing model."
+    }
+   ],
+   "answer": 0,
+   "hint": "The workload's needs have changed. Is an option that can be evicted still suitable?",
+   "explain": "Re-evaluate pricing as workloads change: Spot → Reservation or savings plan when interruptions aren't acceptable.",
+   "origin": "lab500"
+  }
+ ]
+}

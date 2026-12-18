@@ -1,0 +1,1134 @@
+{
+ "module": "lp3m2",
+ "title": "Describe features and tools in Azure for governance and compliance",
+ "questions": [
+  {
+   "id": "lp3m2-001",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What is Microsoft Purview?",
+   "options": [
+    {
+     "text": "A tool that estimates the cost of Azure resources before deployment",
+     "why": "That's the pricing calculator."
+    },
+    {
+     "text": "A family of data governance, risk and compliance solutions",
+     "why": "Correct. Purview is a family of data governance, risk and compliance solutions that gives a unified view of your data."
+    },
+    {
+     "text": "A browser-based shell for managing Azure resources",
+     "why": "That describes Azure Cloud Shell."
+    },
+    {
+     "text": "A service that prevents resources from being deleted",
+     "why": "That describes resource locks."
+    }
+   ],
+   "answer": 1,
+   "explain": "Microsoft Purview helps you get a single, unified view of your data across on-premises, multicloud and SaaS sources.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Microsoft Learn says Purview keeps you up to date on your data landscape through which THREE capabilities? (Select three.)",
+   "options": [
+    {
+     "text": "Spending budget alerts by email",
+     "why": "Budget alerts are part of Cost Management."
+    },
+    {
+     "text": "Automated data discovery",
+     "why": "Correct. Purview discovers data automatically."
+    },
+    {
+     "text": "Sensitive data classification",
+     "why": "Correct. Purview classifies sensitive data."
+    },
+    {
+     "text": "End-to-end data lineage",
+     "why": "Correct. Purview tracks data lineage from end to end."
+    },
+    {
+     "text": "Automatic VM right-sizing",
+     "why": "Right-sizing recommendations come from Azure Advisor."
+    }
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "hint": "Purview is about knowing your data: finding it, labelling it and tracing it.",
+   "explain": "Automated data discovery, sensitive data classification and end-to-end data lineage are the three highlights Learn lists for Purview.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-003",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Your company stores customer files in Azure Storage, an on-premises SQL Server and Amazon S3. Compliance wants one place that shows where sensitive data lives across all of them. Which service fits best?",
+   "options": [
+    {
+     "text": "Azure Policy",
+     "why": "Azure Policy enforces rules on Azure resource configuration. It doesn't map and classify data across S3 and on-premises databases."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor gives best-practice recommendations for Azure resources, not a data map."
+    },
+    {
+     "text": "Azure Service Health",
+     "why": "Service Health reports Azure outages and maintenance."
+    },
+    {
+     "text": "Microsoft Purview",
+     "why": "Correct. Purview's unified data governance covers Azure, on-premises databases and other clouds such as Amazon S3, and identifies where sensitive data is stored."
+    }
+   ],
+   "answer": 3,
+   "explain": "Purview creates a map of your whole data estate, including other clouds, and identifies where sensitive data is stored.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-004",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Which Microsoft product is described as a core component of the Microsoft Purview risk and compliance solutions?",
+   "options": [
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "Azure Virtual Desktop delivers desktops from the cloud. It isn't part of Purview."
+    },
+    {
+     "text": "Azure Kubernetes Service",
+     "why": "AKS runs containers. It isn't part of Purview."
+    },
+    {
+     "text": "Microsoft 365",
+     "why": "Correct. Learn says Microsoft 365 is a core component, with services such as Teams, OneDrive and Exchange."
+    },
+    {
+     "text": "Azure Arc",
+     "why": "Azure Arc extends Azure management to non-Azure resources. It isn't named as the core of Purview's risk and compliance area."
+    }
+   ],
+   "answer": 2,
+   "hint": "Think of the product that holds a company's email, documents and Teams chats.",
+   "explain": "Microsoft 365 services such as Teams, OneDrive and Exchange are used by Purview's risk and compliance solutions to manage and monitor data.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-005",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each goal to the Microsoft Purview solution area it belongs to.",
+   "choices": [
+    "Risk and compliance",
+    "Unified data governance"
+   ],
+   "items": [
+    {
+     "text": "Protect sensitive information shared in Teams and OneDrive",
+     "answer": 0,
+     "why": "Risk and compliance uses Microsoft 365 services such as Teams, OneDrive and Exchange to protect sensitive data."
+    },
+    {
+     "text": "Build a map of the data estate, with classification and lineage",
+     "answer": 1,
+     "why": "Creating an up-to-date map of the data estate is part of unified data governance."
+    },
+    {
+     "text": "Help data consumers find valuable data in a secure environment",
+     "answer": 1,
+     "why": "Unified data governance creates a secure environment for data consumers to find valuable data."
+    },
+    {
+     "text": "Identify data risks and manage regulatory compliance requirements",
+     "answer": 0,
+     "why": "Identifying data risks and managing regulatory requirements is part of risk and compliance."
+    }
+   ],
+   "hint": "Protecting information and meeting rules, or finding and understanding information across systems?",
+   "explain": "Risk and compliance protects data and handles regulation (with Microsoft 365 at its core). Unified data governance maps, classifies and helps people find data.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-006",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Microsoft Purview can only govern data stored in Azure.",
+     "answer": false,
+     "why": "Purview covers on-premises, multicloud (such as Amazon S3) and SaaS data as well as Azure."
+    },
+    {
+     "text": "Data lineage shows where data came from and how it moves.",
+     "answer": true,
+     "why": "End-to-end data lineage tracks data from its source through the systems it flows into."
+    },
+    {
+     "text": "Microsoft Purview enforces which VM sizes can be deployed in a subscription.",
+     "answer": false,
+     "why": "Restricting VM sizes is an Azure Policy job. Purview governs data, not resource configuration."
+    }
+   ],
+   "hint": "Purview reaches beyond Azure, and it governs data rather than infrastructure.",
+   "explain": "Purview spans many data sources, provides lineage, and governs data rather than resource settings.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-007",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A data team's question is: \"This report shows a wrong customer total. Which source tables fed it, and which jobs transformed the data on the way?\" Which Purview capability answers it?",
+   "options": [
+    {
+     "text": "Azure Monitor alerts",
+     "why": "Alerts notify you about conditions in monitoring data. They don't trace data flow."
+    },
+    {
+     "text": "Automated data discovery",
+     "why": "Discovery finds and catalogs data sources, but it doesn't show how data flowed into a particular report."
+    },
+    {
+     "text": "Sensitive data classification",
+     "why": "Classification labels data as sensitive. It doesn't show where the data came from."
+    },
+    {
+     "text": "End-to-end data lineage",
+     "why": "Correct. Lineage shows where data came from and how it was transformed on the way to the report."
+    }
+   ],
+   "answer": 3,
+   "hint": "They need to follow the data backwards from the report to its origin.",
+   "explain": "End-to-end lineage traces data from its source through every step it passes through, which is what you need to debug a wrong report.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-008",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Some of a company's data sits in Hive databases on its own servers. Can Microsoft Purview's unified data governance include it?",
+   "options": [
+    {
+     "text": "No, Purview works with Azure Storage",
+     "why": "Purview covers on-premises, multicloud and SaaS data."
+    },
+    {
+     "text": "Yes, after the data is moved to Amazon S3",
+     "why": "No move is needed."
+    },
+    {
+     "text": "Yes, Hive databases are covered",
+     "why": "Correct. Learn lists data stored in Azure, SQL and Hive databases, locally, and in other clouds such as Amazon S3."
+    },
+    {
+     "text": "No, Purview governs Microsoft 365 data",
+     "why": "Microsoft 365 is part of risk and compliance, but data governance covers much more."
+    }
+   ],
+   "answer": 2,
+   "hint": "Purview's governance covers on-premises and multicloud sources too.",
+   "explain": "Unified data governance covers Azure, SQL, Hive, on-premises and other clouds.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-009",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A data team wants to manage who can access data across its whole estate, securely and at scale, and to generate insights about how data is stored and used. Which Purview solution area fits?",
+   "options": [
+    {
+     "text": "Azure Policy initiatives",
+     "why": "Policy initiatives group policies for Azure resource configuration."
+    },
+    {
+     "text": "Risk and compliance",
+     "why": "Risk and compliance focuses on protecting sensitive data and regulatory requirements using Microsoft 365 services."
+    },
+    {
+     "text": "Unified data governance",
+     "why": "Correct. Unified data governance helps manage access to data at scale and generate insights about storage and use."
+    },
+    {
+     "text": "Resource locks",
+     "why": "Locks stop resources being deleted or changed."
+    }
+   ],
+   "answer": 2,
+   "explain": "Map, find, share, get insights and manage access to data → unified data governance.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-010",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Your company wants to stop anyone creating resources that break its rules, without someone manually checking each resource. What should it use?",
+   "options": [
+    {
+     "text": "Microsoft Purview",
+     "why": "Purview governs data (discovery, classification, lineage). It doesn't block resource deployments."
+    },
+    {
+     "text": "Azure resource locks",
+     "why": "Locks stop existing resources from being deleted or changed. They don't check new resources against rules."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor recommends improvements but doesn't block deployments."
+    },
+    {
+     "text": "Azure Policy",
+     "why": "Correct. Azure Policy evaluates resources against your rules and can prevent non-compliant resources from being created."
+    }
+   ],
+   "answer": 3,
+   "explain": "Azure Policy can deny non-compliant deployments automatically, so nobody has to review each resource by hand.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-011",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What is an Azure Policy initiative?",
+   "options": [
+    {
+     "text": "A group of related policy definitions",
+     "why": "Correct. An initiative groups related policies to track compliance for a larger goal."
+    },
+    {
+     "text": "A script that creates resource groups",
+     "why": "Scripts are written with Azure PowerShell or the Azure CLI. They aren't initiatives."
+    },
+    {
+     "text": "A report of last month's Azure spending",
+     "why": "That's cost analysis in Cost Management."
+    },
+    {
+     "text": "A lock that prevents a resource from being deleted",
+     "why": "That's a resource lock (Delete type)."
+    }
+   ],
+   "answer": 0,
+   "explain": "An initiative definition contains a set of policy definitions, such as the 100+ in Enable Monitoring in Azure Security Center.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-012",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "You assign a policy that allows only certain VM sizes. Ten VMs that use a disallowed size already existed before the assignment. What does Azure Policy do with them?",
+   "options": [
+    {
+     "text": "It deletes them",
+     "why": "Azure Policy doesn't delete existing resources."
+    },
+    {
+     "text": "It ignores them because they were created earlier",
+     "why": "Azure Policy evaluates all current VMs, including ones created before the policy."
+    },
+    {
+     "text": "It evaluates them and reports them as non-compliant",
+     "why": "Correct. Existing VMs are evaluated and highlighted as non-compliant. The policy is also checked when VMs are created or resized."
+    },
+    {
+     "text": "It moves them to a different subscription",
+     "why": "Azure Policy doesn't move resources between subscriptions."
+    }
+   ],
+   "answer": 2,
+   "explain": "Learn says Azure Policy evaluates and monitors all current VMs, including those created before the policy existed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-013",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "You assign an Azure Policy to a resource group. Which resources does it apply to?",
+   "options": [
+    {
+     "text": "All resources within that resource group",
+     "why": "Correct. Policies are inherited, so everything inside the resource group gets the policy."
+    },
+    {
+     "text": "Resources created by the person who assigned it",
+     "why": "Policies apply by scope, not by who created a resource."
+    },
+    {
+     "text": "Every resource in the subscription",
+     "why": "A policy on a resource group doesn't reach other resource groups in the subscription."
+    },
+    {
+     "text": "The resource group object itself, not the resources in it",
+     "why": "Policies flow down from the scope where they're assigned, so the resources inside are included."
+    }
+   ],
+   "answer": 0,
+   "hint": "A policy applied at one level is inherited by what's below it. What sits below a resource group?",
+   "explain": "Azure Policies are inherited: a policy set at a high level applies to everything that falls within it.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-014",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Policy can automatically add a missing tag, such as AppName, to a resource.",
+     "answer": true,
+     "why": "Learn gives this as an example of automatic remediation."
+    },
+    {
+     "text": "Changes suggested by Copilot in Azure skip Azure Policy checks.",
+     "answer": false,
+     "why": "Azure Policy enforces your standards however a change was proposed, including by Copilot or agent-like automation."
+    },
+    {
+     "text": "Azure Policy comes with built-in definitions for areas such as Storage, Networking and Compute.",
+     "answer": true,
+     "why": "Built-in policy and initiative definitions exist for Storage, Networking, Compute, Security Center and Monitoring."
+    },
+    {
+     "text": "Resources can't be excluded from an Azure Policy once it's assigned.",
+     "answer": false,
+     "why": "You keep full control because resources can be marked as exceptions."
+    }
+   ],
+   "hint": "Policies can fix some problems, can have exceptions, and apply to every request however it's made.",
+   "explain": "Policy can remediate, applies to AI-assisted changes too, has built-in definitions, and allows exceptions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-015",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each requirement to the right tool.",
+   "choices": [
+    "Azure Policy",
+    "Resource lock",
+    "Azure RBAC"
+   ],
+   "items": [
+    {
+     "text": "Block deployments to any region other than Central India",
+     "answer": 0,
+     "why": "Allowed-locations rules control resource properties, which is Azure Policy."
+    },
+    {
+     "text": "Make sure nobody deletes the production database by mistake, even an Owner",
+     "answer": 1,
+     "why": "A Delete lock prevents deletion regardless of RBAC permissions, including for Owners."
+    },
+    {
+     "text": "Let the support team view resources but not change them",
+     "answer": 2,
+     "why": "Who can do what is controlled by role assignments (for example the Reader role) in Azure RBAC."
+    },
+    {
+     "text": "Require every new resource to have a CostCenter tag",
+     "answer": 0,
+     "why": "Requiring tags on new resources is an Azure Policy rule."
+    }
+   ],
+   "hint": "Rules about resource settings, protection from accidents, or control over people?",
+   "explain": "Policy controls what a resource may look like, locks guard against accidental delete or change, and RBAC controls who can do what.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-016",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An AI agent proposes deploying a premium VM SKU in a region your company doesn't allow. Your subscription has a Deny policy for allowed locations. What happens if someone approves the change?",
+   "options": [
+    {
+     "text": "It succeeds because AI-proposed changes are trusted",
+     "why": "Azure Policy applies regardless of how a change was proposed. AI suggestions aren't exempt."
+    },
+    {
+     "text": "It succeeds, and Advisor raises a recommendation",
+     "why": "Advisor makes recommendations, but here the deny policy stops the deployment before it happens."
+    },
+    {
+     "text": "It's held until the Service Trust Portal approves it",
+     "why": "The Service Trust Portal publishes Microsoft compliance documents. It doesn't approve deployments."
+    },
+    {
+     "text": "It's blocked by the Deny policy for allowed locations",
+     "why": "Correct. Azure Policy enforces allowed locations no matter whether a person, a script or an AI agent proposed the change."
+    }
+   ],
+   "answer": 3,
+   "hint": "It doesn't matter who or what suggested the change. Does every request go through the same checks?",
+   "explain": "Learn's AI guardrails section says Azure Policy still enforces allowed locations, tags, SKUs and baselines regardless of how a change was proposed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-017",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company requires an AppName tag on every resource and wants it added automatically when it's missing. Is this possible with Azure Policy?",
+   "options": [
+    {
+     "text": "No, Policy reports but doesn't fix",
+     "why": "Policy can also prevent and, in some cases, remediate."
+    },
+    {
+     "text": "Yes, after a ReadOnly lock is added",
+     "why": "Locks don't add tags; a ReadOnly lock would block changes."
+    },
+    {
+     "text": "Yes, Policy can add the missing tag",
+     "why": "Correct. Learn's example: require an AppName tag and have Azure Policy add it when missing."
+    },
+    {
+     "text": "No, tags are added by hand",
+     "why": "Tags can be added by Policy, templates, CLI, PowerShell, the REST API or the portal."
+    }
+   ],
+   "answer": 2,
+   "hint": "Policy can do more than report. Some effects correct the resource.",
+   "explain": "Azure Policy can auto-remediate some issues, and resources can be marked as exceptions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-018",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A DevOps team wants Azure Policy checks in its CI/CD pipeline before and after deployment. What does Learn say?",
+   "options": [
+    {
+     "text": "Azure Policy can't be used with pipelines at all",
+     "why": "Learn says Policy does integrate with pipelines."
+    },
+    {
+     "text": "Pipelines use resource locks instead of policies",
+     "why": "Locks prevent deletion; they don't check compliance."
+    },
+    {
+     "text": "Policy integrates with Azure DevOps pipelines",
+     "why": "Correct. Learn: Azure Policy integrates with Azure DevOps, applying policies in pre-deployment and post-deployment phases."
+    },
+    {
+     "text": "Policy checks run after resources are deleted",
+     "why": "Policy evaluates resources that exist and those being created."
+    }
+   ],
+   "answer": 2,
+   "hint": "Policy can work as part of a pipeline. Which answer allows checks at both stages?",
+   "explain": "Azure Policy + Azure DevOps = compliance checks in CI/CD.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-019",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin is worried that someone will accidentally delete a production database. What's the best way to prevent this?",
+   "options": [
+    {
+     "text": "Microsoft Purview",
+     "why": "Purview governs data, not the deletion of Azure resources."
+    },
+    {
+     "text": "Azure resource locks",
+     "why": "Correct. A Delete or ReadOnly lock prevents a resource from being deleted."
+    },
+    {
+     "text": "Azure Policy",
+     "why": "Azure Policy controls resource properties and compliance. A lock is the tool designed to stop deletion."
+    },
+    {
+     "text": "Tags",
+     "why": "Tags are metadata. They can't prevent anything."
+    }
+   ],
+   "answer": 1,
+   "explain": "Resource locks exist to prevent resources from being accidentally deleted or changed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-020",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which lock type lets authorized users read and modify a resource but not delete it?",
+   "options": [
+    {
+     "text": "Reader",
+     "why": "Reader is an RBAC role, not a lock type."
+    },
+    {
+     "text": "Delete",
+     "why": "Correct. A Delete lock allows reading and modifying, but blocks deletion."
+    },
+    {
+     "text": "ReadOnly",
+     "why": "ReadOnly blocks updates as well as deletes."
+    },
+    {
+     "text": "Audit",
+     "why": "Audit is a type of Azure Policy effect, not a lock type."
+    }
+   ],
+   "answer": 1,
+   "explain": "There are two lock types: Delete (no delete) and ReadOnly (no update or delete).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-021",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "You put a ReadOnly lock on a resource group. Which statement describes the effect on a VM inside that group?",
+   "options": [
+    {
+     "text": "The VM can be read but can't be updated or deleted",
+     "why": "Correct. The lock is inherited, and ReadOnly allows reading but blocks updates and deletes."
+    },
+    {
+     "text": "The VM can be resized but not deleted",
+     "why": "Resizing is an update, and ReadOnly blocks updates. This describes a Delete lock instead."
+    },
+    {
+     "text": "The VM isn't affected, because the lock sits on the resource group object",
+     "why": "Locks are inherited, so resources inside the group get the lock too."
+    },
+    {
+     "text": "The VM is deleted at the end of the day",
+     "why": "Locks never delete resources. They protect them."
+    }
+   ],
+   "answer": 0,
+   "hint": "The lock's name tells you what's still possible. Remember that locks are inherited.",
+   "explain": "Locks are inherited from the resource group, and ReadOnly works like restricting everyone to Reader permissions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-022",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "You are the Owner of a subscription and need to delete a storage account that has a Delete lock. What must you do?",
+   "options": [
+    {
+     "text": "Remove the lock first, then delete the storage account",
+     "why": "Correct. It's a two-step process: remove the lock, then perform the action."
+    },
+    {
+     "text": "Ask Microsoft support to delete it for you",
+     "why": "Support isn't needed. You can remove the lock yourself if you have permission."
+    },
+    {
+     "text": "Nothing extra; Owners can delete locked resources directly",
+     "why": "Locks apply regardless of RBAC permissions, so even an Owner is blocked."
+    },
+    {
+     "text": "Move the storage account to another region first",
+     "why": "Moving regions doesn't remove a lock, and isn't how you unlock a resource."
+    }
+   ],
+   "answer": 0,
+   "explain": "Even an Owner must remove the lock before performing the blocked action.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-023",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A lock placed on a subscription applies to the resource groups and resources in that subscription.",
+     "answer": true,
+     "why": "Locks are inherited by everything below the scope where they're applied."
+    },
+    {
+     "text": "Resource locks can be managed only through the Azure portal.",
+     "answer": false,
+     "why": "Locks can be managed in the portal, with PowerShell, the Azure CLI or an ARM template."
+    },
+    {
+     "text": "A user with the Owner role can update a resource that has a ReadOnly lock without removing the lock.",
+     "answer": false,
+     "why": "Locks apply regardless of RBAC. The Owner must remove the lock first."
+    },
+    {
+     "text": "A ReadOnly lock is similar to giving all authorized users the permissions of the Reader role.",
+     "answer": true,
+     "why": "Learn makes exactly this comparison."
+    }
+   ],
+   "hint": "Locks apply even to Owners, and more than one tool can manage them.",
+   "explain": "Locks are inherited, can be managed many ways, override RBAC, and ReadOnly behaves like Reader.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-024",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "order",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An Owner needs to change the settings of a VM that has a ReadOnly lock, and wants it protected again afterwards. Put the steps in order.",
+   "steps": [
+    "Remove the ReadOnly lock from the VM",
+    "Change the VM's settings",
+    "Apply the ReadOnly lock again"
+   ],
+   "hint": "The lock blocks the change, so it has to be dealt with first. Don't forget the last step.",
+   "explain": "Locks apply regardless of RBAC, so even an Owner first removes the lock, then makes the change, then reapplies the lock to keep the protection.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-025",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A resource group has a Delete lock. Match each action to its result.",
+   "choices": [
+    "Allowed",
+    "Blocked by the lock"
+   ],
+   "items": [
+    {
+     "text": "A Contributor changes a web app's settings in the group",
+     "answer": 0,
+     "why": "A Delete lock still allows authorized users to read and modify resources."
+    },
+    {
+     "text": "An Owner deletes a storage account in the group without removing the lock",
+     "answer": 1,
+     "why": "The lock is inherited and applies regardless of RBAC, so the delete is blocked."
+    },
+    {
+     "text": "A Reader views the list of resources in the group",
+     "answer": 0,
+     "why": "Reading is allowed under both lock types, and Reader has read access."
+    },
+    {
+     "text": "A Contributor deletes the whole resource group",
+     "answer": 1,
+     "why": "Deleting the locked resource group itself is blocked."
+    }
+   ],
+   "hint": "This lock type stops one kind of action. Reading and changing are still possible.",
+   "explain": "A Delete lock allows reads and changes but blocks every delete, for every role, until the lock is removed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-026",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin wants to see and add locks on a storage account in the Azure portal. Where should they go?",
+   "options": [
+    {
+     "text": "The Azure Advisor dashboard",
+     "why": "Advisor gives recommendations; it doesn't manage locks."
+    },
+    {
+     "text": "Cost analysis in Cost Management",
+     "why": "Cost analysis shows spending."
+    },
+    {
+     "text": "The resource's Settings > Locks",
+     "why": "Correct. Learn: in the portal, go to the Locks section of any resource's Settings pane."
+    },
+    {
+     "text": "The Service Trust Portal library",
+     "why": "The Service Trust Portal shares Microsoft compliance documents."
+    }
+   ],
+   "answer": 2,
+   "hint": "Look on the resource itself, in the section where its configuration lives.",
+   "explain": "Portal: resource → Settings → Locks. Also PowerShell, CLI or ARM templates.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-027",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company already uses Azure RBAC carefully. A manager asks why it should also add resource locks. What's Learn's answer?",
+   "options": [
+    {
+     "text": "Locks make the protected resources cheaper",
+     "why": "Locks have no effect on cost."
+    },
+    {
+     "text": "Authorized people could still delete things",
+     "why": "Correct. Learn: even with RBAC, people with the right level of access could delete critical resources. Locks add protection."
+    },
+    {
+     "text": "Locks replace RBAC and its role assignments",
+     "why": "Locks add to RBAC; they don't replace it."
+    },
+    {
+     "text": "RBAC doesn't work on storage accounts",
+     "why": "RBAC works on all Azure resources through Resource Manager."
+    }
+   ],
+   "answer": 1,
+   "hint": "RBAC decides who may act. What about a mistake made by someone who is allowed to act?",
+   "explain": "RBAC decides who; locks protect against mistakes by people who are allowed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-028",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What is the purpose of the Microsoft Service Trust Portal?",
+   "options": [
+    {
+     "text": "To estimate Azure costs before deployment",
+     "why": "That's the pricing calculator."
+    },
+    {
+     "text": "To share Microsoft's security and compliance practices",
+     "why": "Correct. The Service Trust Portal gives access to information about Microsoft's security, privacy and compliance practices."
+    },
+    {
+     "text": "To show the health of the Azure services you use",
+     "why": "That's Azure Service Health."
+    },
+    {
+     "text": "To enforce rules on Azure resource configurations",
+     "why": "That's Azure Policy."
+    }
+   ],
+   "answer": 1,
+   "explain": "The Service Trust Portal shares how Microsoft implements controls and processes to protect its cloud services and customer data.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-029",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "In the Service Trust Portal, which section collects the documents you've pinned and can notify you when they're updated?",
+   "options": [
+    {
+     "text": "Azure Status",
+     "why": "Azure Status is part of Azure Service Health, not the Service Trust Portal."
+    },
+    {
+     "text": "Cost alerts",
+     "why": "Cost alerts are part of Cost Management."
+    },
+    {
+     "text": "All Documents",
+     "why": "All Documents is where you browse every document and can pin them, but the pinned collection and update notifications are in My Library."
+    },
+    {
+     "text": "My Library",
+     "why": "Correct. My Library holds your saved documents and can notify you when they're updated."
+    }
+   ],
+   "answer": 3,
+   "hint": "You want your own saved collection with notifications, not the full list.",
+   "explain": "My Library stores pinned documents and can send notifications when they change. All Documents is the single landing place for every document.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-030",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An auditor wants to read a Microsoft compliance report that requires signing in. What does Microsoft Learn say is needed?",
+   "options": [
+    {
+     "text": "An Azure free account and a credit card",
+     "why": "A credit card isn't part of accessing the Service Trust Portal."
+    },
+    {
+     "text": "An Entra work or school account and accepting an NDA",
+     "why": "Correct. Sign in with a Microsoft cloud services account (Entra work or school) and accept the non-disclosure agreement for compliance materials."
+    },
+    {
+     "text": "An Enterprise Agreement with Azure Prepayment",
+     "why": "Learn doesn't tie access to an Enterprise Agreement."
+    },
+    {
+     "text": "A subscription that has a ReadOnly lock applied to it",
+     "why": "Locks protect resources. They have nothing to do with accessing compliance documents."
+    }
+   ],
+   "answer": 1,
+   "explain": "Some Service Trust Portal resources require an authenticated Microsoft Entra work or school account and acceptance of Microsoft's NDA.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-031",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For how long are Service Trust Portal reports and documents available to download?",
+   "options": [
+    {
+     "text": "For 30 days after publishing, then archived",
+     "why": "30 days is the free trial credit window, not the document availability period."
+    },
+    {
+     "text": "At least 12 months, or until a new version appears",
+     "why": "Correct. Learn says documents are available for at least 12 months after publishing or until a new version becomes available."
+    },
+    {
+     "text": "Until the end of the current billing cycle",
+     "why": "Billing cycles are unrelated to Service Trust Portal documents."
+    },
+    {
+     "text": "For the day they are published, then removed",
+     "why": "Documents stay available much longer than a single day."
+    }
+   ],
+   "answer": 1,
+   "hint": "Auditors need documents for a long time. Choose the longest period offered.",
+   "explain": "Reports stay downloadable for at least 12 months after publishing or until a newer version replaces them.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-032",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "The Service Trust Portal can block non-compliant resources from being deployed in your subscription.",
+     "answer": false,
+     "why": "Blocking non-compliant deployments is Azure Policy's job. The Service Trust Portal provides documents about Microsoft's practices."
+    },
+    {
+     "text": "The Service Trust Portal contains details about how Microsoft implements controls to protect its cloud services.",
+     "answer": true,
+     "why": "It contains details about Microsoft's implementation of controls and processes that protect its cloud services and customer data."
+    },
+    {
+     "text": "All Documents is a single landing place for documents in the Service Trust Portal.",
+     "answer": true,
+     "why": "Learn describes All Documents as the single landing place for documents."
+    }
+   ],
+   "hint": "The portal shares information. Does it control what you deploy?",
+   "explain": "The portal is for reading Microsoft's compliance information, not for enforcing rules in your environment.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-033",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each need to the right Microsoft service.",
+   "choices": [
+    "Service Trust Portal",
+    "Microsoft Purview",
+    "Azure Policy"
+   ],
+   "items": [
+    {
+     "text": "Download Microsoft's audit reports to show your regulator how the cloud provider protects data",
+     "answer": 0,
+     "why": "Microsoft's own compliance reports and controls are published in the Service Trust Portal."
+    },
+    {
+     "text": "Find out which of your company's databases contain sensitive customer data",
+     "answer": 1,
+     "why": "Purview discovers and classifies your own data across your estate."
+    },
+    {
+     "text": "Make sure your own storage accounts can't be created without encryption settings you require",
+     "answer": 2,
+     "why": "Enforcing configuration rules on your resources is Azure Policy."
+    }
+   ],
+   "explain": "Microsoft's compliance evidence → Service Trust Portal. Your data → Purview. Your resource configuration → Azure Policy.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-034",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A student says: \"The Service Trust Portal checks my Azure resources and tells me which ones break ISO 27001.\" What's the best correction?",
+   "options": [
+    {
+     "text": "Not quite: it's an outage history page, and Azure Status checks compliance",
+     "why": "Outage information is in Azure Service Health, and Azure Status doesn't check compliance either."
+    },
+    {
+     "text": "Not quite: it's a billing portal that EA customers use to track Prepayment",
+     "why": "Billing and Prepayment for EA customers are handled in Cost Management and billing, not the Service Trust Portal."
+    },
+    {
+     "text": "Not quite: it shares Microsoft's compliance docs; Azure Policy checks your resources",
+     "why": "Correct. It's a source of Microsoft's compliance documentation. Evaluating your own resources against standards is done with Azure Policy (for example compliance initiatives)."
+    },
+    {
+     "text": "Correct: it scans each customer subscription daily and lists ISO 27001 gaps",
+     "why": "The Service Trust Portal doesn't scan customer subscriptions."
+    }
+   ],
+   "answer": 2,
+   "hint": "The portal publishes documents about Microsoft's own compliance. Which service evaluates your resources?",
+   "explain": "The Service Trust Portal describes Microsoft's practices. Your own compliance posture is evaluated with tools like Azure Policy.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-035",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An auditor wants one single landing place to browse every document on the Service Trust Portal and pin the useful ones. Which section fits?",
+   "options": [
+    {
+     "text": "My Library",
+     "why": "My Library holds the documents you've already pinned."
+    },
+    {
+     "text": "All Documents",
+     "why": "Correct. All Documents is a single landing place for documents, and you can pin documents from there to My Library."
+    },
+    {
+     "text": "Cost alerts",
+     "why": "Cost alerts are part of Cost Management."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor isn't part of the Service Trust Portal."
+    }
+   ],
+   "answer": 1,
+   "hint": "They want to browse everything, not only what they've already saved.",
+   "explain": "All Documents = browse everything; My Library = your pinned documents with update notifications.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m2-036",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each Service Trust Portal main-menu item to what it does.",
+   "choices": [
+    "Service Trust Portal",
+    "My Library",
+    "All Documents"
+   ],
+   "items": [
+    {
+     "text": "Quick link back to the home page",
+     "answer": 0,
+     "why": "The Service Trust Portal menu item returns you to the home page."
+    },
+    {
+     "text": "Saved (pinned) documents, with notifications when they're updated",
+     "answer": 1,
+     "why": "My Library stores pinned documents and can notify you of updates."
+    },
+    {
+     "text": "A single landing place for every document, where you can pin them",
+     "answer": 2,
+     "why": "All Documents is the single landing place."
+    }
+   ],
+   "hint": "One is the home page, one is your saved items and one is the complete list.",
+   "explain": "Main menu: Service Trust Portal (home), My Library, All Documents.",
+   "origin": "lab500"
+  }
+ ]
+}

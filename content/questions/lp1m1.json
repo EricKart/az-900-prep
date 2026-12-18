@@ -1,0 +1,1604 @@
+{
+ "module": "lp1m1",
+ "title": "Describe cloud computing",
+ "questions": [
+  {
+   "id": "lp1m1-001",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which statement best describes cloud computing?",
+   "options": [
+    {
+     "text": "Running every server in a building that your company owns",
+     "why": "That describes a traditional on-premises datacenter. You own and run everything yourself."
+    },
+    {
+     "text": "Buying hardware in bulk to get a volume discount",
+     "why": "Buying hardware is a purchasing decision. Cloud computing means you rent services instead of buying the hardware."
+    },
+    {
+     "text": "Storing backups on tapes in an off-site vault",
+     "why": "Off-site tape storage is a backup practice. It has nothing to do with services delivered over the internet."
+    },
+    {
+     "text": "The delivery of computing services over the internet",
+     "why": "Correct. This is how Learn defines cloud computing: computing services delivered over the internet."
+    }
+   ],
+   "answer": 3,
+   "hint": "Think about how the service reaches you. Who owns the building and the hardware?",
+   "explain": "Learn defines cloud computing as the delivery of computing services (such as VMs, storage, databases and networking) over the internet.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-002",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A new employee asks what common IT infrastructure a cloud provider delivers. Which TWO examples from Learn should you give? (Select two.)",
+   "options": [
+    {
+     "text": "Printer toner delivery",
+     "why": "Physical office supplies aren't computing services."
+    },
+    {
+     "text": "Virtual machines",
+     "why": "Correct. Virtual machines are listed as common IT infrastructure delivered by the cloud."
+    },
+    {
+     "text": "Databases",
+     "why": "Correct. Databases are listed alongside VMs, storage and networking."
+    },
+    {
+     "text": "Office furniture leasing",
+     "why": "Furniture isn't a computing service, so it isn't delivered by cloud computing."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explain": "Common IT infrastructure in the cloud includes virtual machines, storage, databases and networking.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-003",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A startup wants to add machine learning to its app but has no specialist hardware. According to Learn, how does cloud computing help?",
+   "options": [
+    {
+     "text": "The cloud offers ML and AI as services",
+     "why": "Correct. Learn says cloud services expand the traditional IT offerings to include IoT, machine learning and AI."
+    },
+    {
+     "text": "ML is sold as on-premises software",
+     "why": "ML is offered as a cloud service, so it isn't limited to on-premises software."
+    },
+    {
+     "text": "It needs a private datacenter for ML first",
+     "why": "No datacenter is needed. The point of the cloud is using services over the internet instead of building infrastructure."
+    },
+    {
+     "text": "The cloud covers storage, but not ML",
+     "why": "Learn explicitly names ML (with IoT and AI) as part of what the cloud offers."
+    }
+   ],
+   "answer": 0,
+   "hint": "The startup has no specialist hardware. Does the cloud catalogue stop at VMs and storage?",
+   "explain": "The cloud isn't only VMs and disks. It also delivers IoT, ML and AI as services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-004",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Cloud computing delivers services such as storage and networking over the internet.",
+     "answer": true,
+     "why": "This is the core of the Learn definition."
+    },
+    {
+     "text": "To grow quickly in the cloud, you first have to build a new datacenter.",
+     "answer": false,
+     "why": "The cloud removes that wait. You expand your IT footprint by provisioning cloud resources."
+    },
+    {
+     "text": "Cloud services can include Internet of Things (IoT) offerings.",
+     "answer": true,
+     "why": "Learn lists IoT, ML and AI as ways the cloud expands traditional IT."
+    }
+   ],
+   "hint": "Check each row against the definition: how services arrive, and whether you wait for a building before you can grow.",
+   "explain": "The cloud delivers services over the internet, lets you grow without building datacenters, and includes newer services such as IoT.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-005",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A retail company expects very high traffic for six weeks during a festival sale. What is the cloud approach Learn describes for this situation?",
+   "options": [
+    {
+     "text": "Move the website into the company's own office server room",
+     "why": "An office server room has fixed capacity. It doesn't give you on-demand extra capacity for a peak."
+    },
+    {
+     "text": "Ask customers to shop at quieter times",
+     "why": "Limiting customers isn't an IT capacity solution."
+    },
+    {
+     "text": "Buy extra servers now and keep them for future sales",
+     "why": "Buying servers months in advance is the traditional approach the example contrasts with. They would sit idle after the sale."
+    },
+    {
+     "text": "Deploy extra compute for the sale period, then scale down afterward",
+     "why": "Correct. This is Learn's seasonal-launch example. It improves agility and aligns spending to actual demand."
+    }
+   ],
+   "answer": 3,
+   "hint": "The peak lasts six weeks. What should happen to the capacity in week seven?",
+   "explain": "In the cloud you add capacity when demand rises and release it when demand falls, so you pay for what the demand actually needs.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-006",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company's datacenter is full, and building a new one would take 18 months. The business needs more capacity next month. Which cloud characteristic solves this?",
+   "options": [
+    {
+     "text": "Its capacity is reserved 18 months ahead",
+     "why": "There's no 18-month reservation requirement. Capacity is provisioned on demand."
+    },
+    {
+     "text": "It isn't limited by physical buildings",
+     "why": "Correct. Because services come over the internet, you don't wait to build a datacenter. You expand in the cloud right away."
+    },
+    {
+     "text": "It also needs a new building, built faster",
+     "why": "You don't build anything. The provider already runs the infrastructure."
+    },
+    {
+     "text": "It extends servers but adds no capacity",
+     "why": "The cloud provides new capacity on its own. It doesn't just extend your servers."
+    }
+   ],
+   "answer": 1,
+   "explain": "Learn: if you need to increase infrastructure rapidly, you don't have to wait to build a new datacenter. You use the cloud.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-007",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An IT manager says, “Every new project waits three months for hardware to arrive.” What change does cloud computing make to this planning process?",
+   "options": [
+    {
+     "text": "It shortens hardware shipping times from vendors",
+     "why": "The cloud doesn't speed up shipping. You stop buying the hardware yourself."
+    },
+    {
+     "text": "It lets the team skip testing for new projects",
+     "why": "The opposite is true. Learn says teams can test faster in the cloud, not skip testing."
+    },
+    {
+     "text": "It removes the need to plan any IT budgets at all",
+     "why": "You still plan and manage costs. The difference is what you pay for and when."
+    },
+    {
+     "text": "It replaces procurement with on-demand provisioning",
+     "why": "Correct. Learn says the cloud changes infrastructure planning from long procurement cycles to on-demand provisioning."
+    }
+   ],
+   "answer": 3,
+   "hint": "The delay comes from buying and shipping. What happens to that step when capacity is available in minutes?",
+   "explain": "On-demand provisioning means teams can test faster, recover faster and adapt capacity as requirements change.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-008",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "According to Learn, which TWO outcomes do teams get when they move from procurement cycles to on-demand provisioning? (Select two.)",
+   "options": [
+    {
+     "text": "Avoid paying for any services",
+     "why": "Cloud services aren't free. You pay for what you consume."
+    },
+    {
+     "text": "Test faster",
+     "why": "Correct. Learn says teams can test faster."
+    },
+    {
+     "text": "Remove all security responsibilities",
+     "why": "Security is shared. The customer always keeps responsibilities such as data and identities."
+    },
+    {
+     "text": "Recover faster",
+     "why": "Correct. Learn says teams can recover faster."
+    }
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "hint": "Waiting months for hardware slows two everyday activities. Which two speed up? Cost and security duties do not vanish.",
+   "explain": "Learn: teams can test faster, recover faster, and adapt capacity as requirements change.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-009",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A media company in Mumbai gets new viewers in Europe who complain about slow loading. The company doesn't want to build or rent datacenters abroad. Which cloud benefit from this unit fits best?",
+   "options": [
+    {
+     "text": "Moving every viewer onto a private corporate network",
+     "why": "Users on the public internet can't simply be moved onto a private network, and it doesn't fix the distance."
+    },
+    {
+     "text": "Buying local hardware and shipping it to Europe",
+     "why": "Buying and installing hardware abroad is exactly what the company wants to avoid."
+    },
+    {
+     "text": "Global reach, placing the app closer to its users",
+     "why": "Correct. Learn says cloud platforms let teams place services closer to users without building multiple physical datacenters."
+    },
+    {
+     "text": "Running the app on more powerful servers in Mumbai",
+     "why": "Bigger servers in Mumbai don't remove the distance to Europe, which causes the delay."
+    }
+   ],
+   "answer": 2,
+   "explain": "Global reach lets you deploy near users and design for regional resilience using the provider's datacenters.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-010",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "With cloud computing, a team can design for regional resilience without building multiple physical datacenters.",
+     "answer": true,
+     "why": "Learn says cloud platforms offer global reach, including regional resilience, without building datacenters."
+    },
+    {
+     "text": "The seasonal-launch example in Learn recommends buying servers months in advance.",
+     "answer": false,
+     "why": "It's the opposite. The example contrasts buying servers in advance with deploying cloud capacity for the launch period only."
+    },
+    {
+     "text": "Scaling down after a peak raises costs, because the resources have to be bought again later.",
+     "answer": false,
+     "why": "Cloud resources are rented, not bought. Scaling down after a peak aligns spending with actual demand."
+    },
+    {
+     "text": "Cloud computing is limited to the same services a traditional datacenter offers.",
+     "answer": false,
+     "why": "Learn says the cloud expands traditional offerings with IoT, ML and AI."
+    }
+   ],
+   "hint": "Compare each row with how the cloud grows and shrinks. Do you buy hardware months ahead, and what happens to cost when you release it?",
+   "explain": "Global reach, scaling with demand and the wider service catalog are core ideas in this unit.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-011",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each situation to the cloud idea from this unit that it shows.",
+   "choices": [
+    "On-demand provisioning",
+    "Global reach",
+    "Scaling down after demand",
+    "Expanded services (IoT, ML, AI)"
+   ],
+   "items": [
+    {
+     "text": "A developer gets a test server in minutes instead of raising a purchase order",
+     "answer": 0,
+     "why": "On-demand provisioning replaces the long procurement cycle."
+    },
+    {
+     "text": "An app is deployed near customers in another continent",
+     "answer": 1,
+     "why": "Global reach means placing services closer to users."
+    },
+    {
+     "text": "Extra servers added for a launch are removed after the launch week",
+     "answer": 2,
+     "why": "Releasing capacity after a peak aligns spending to actual demand."
+    },
+    {
+     "text": "A factory streams sensor data to a cloud service for analysis",
+     "answer": 3,
+     "why": "IoT is one of the services Learn says the cloud adds to traditional IT."
+    }
+   ],
+   "explain": "Each match shows one idea from the unit: provisioning speed, reach, elasticity of spending, and a wider service catalog.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-012",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Your company moves its apps to Azure virtual machines. Under the shared responsibility model, which item is ALWAYS Microsoft's responsibility?",
+   "options": [
+    {
+     "text": "The information and data you store",
+     "why": "Your data is always your responsibility, in every service type."
+    },
+    {
+     "text": "Your users' accounts and identities",
+     "why": "Accounts and identities always stay with the customer."
+    },
+    {
+     "text": "The physical hosts in the datacenter",
+     "why": "Correct. The physical datacenter, physical network and physical hosts are always the provider's responsibility."
+    },
+    {
+     "text": "Devices allowed to connect to your cloud",
+     "why": "Devices that connect to your cloud are always the customer's responsibility."
+    }
+   ],
+   "answer": 2,
+   "explain": "The provider always owns the physical datacenter, physical network and physical hosts.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-013",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team wants to control the operating system and is willing to take on the most responsibility of any cloud service type. Which type fits?",
+   "options": [
+    {
+     "text": "Software as a service (SaaS)",
+     "why": "SaaS puts the most responsibility on the provider, not the customer."
+    },
+    {
+     "text": "Infrastructure as a service (IaaS)",
+     "why": "Correct. IaaS places the most responsibility on the consumer. The provider covers physical security, power and connectivity."
+    },
+    {
+     "text": "Platform as a service (PaaS)",
+     "why": "PaaS sits in the middle between IaaS and SaaS."
+    },
+    {
+     "text": "They all share responsibility equally",
+     "why": "Responsibility shifts depending on the service type, so it isn't equal."
+    }
+   ],
+   "answer": 1,
+   "explain": "IaaS = most customer responsibility, SaaS = most provider responsibility, PaaS = in between.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-014",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which THREE items are always the customer's responsibility, whatever the service type? (Select three.)",
+   "options": [
+    {
+     "text": "Information and data",
+     "why": "Correct. Your data is always yours to protect."
+    },
+    {
+     "text": "Accounts and identities",
+     "why": "Correct. The accounts and identities of people, services and devices are always the customer's."
+    },
+    {
+     "text": "Devices that connect",
+     "why": "Correct. Phones, computers and other connecting devices are always the customer's."
+    },
+    {
+     "text": "Cooling of the datacenter",
+     "why": "Cooling is part of running the physical datacenter, which the provider always handles."
+    },
+    {
+     "text": "The physical network links",
+     "why": "The physical network is always the provider's responsibility."
+    }
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "hint": "Three things are yours in every service type. Ask what the provider could never own on your behalf.",
+   "explain": "Always yours: information and data, devices, and accounts and identities.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-015",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Your company moves all its servers from its own datacenter to the cloud. Who is now responsible for power and cooling of the servers' physical hardware?",
+   "options": [
+    {
+     "text": "The cloud provider that runs the datacenter",
+     "why": "Correct. Physical security, power, cooling and network connectivity are the provider's responsibility."
+    },
+    {
+     "text": "Your company and the provider equally",
+     "why": "Power and cooling aren't shared. They're fully the provider's."
+    },
+    {
+     "text": "Whoever deployed the virtual machines",
+     "why": "Deploying VMs doesn't make you responsible for the building's power."
+    },
+    {
+     "text": "Your company's facilities team",
+     "why": "You're no longer in the datacenter, so you can't be responsible for its power and cooling."
+    }
+   ],
+   "answer": 0,
+   "hint": "Who can physically walk up to those servers now?",
+   "explain": "Learn: the consumer isn't collocated with the datacenter, so physical security, power, cooling and connectivity are the provider's.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-016",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team installs SQL Server on an Azure virtual machine they created. Who is responsible for patching and updating the SQL Server database software?",
+   "options": [
+    {
+     "text": "Nobody, because databases update themselves",
+     "why": "Software on a VM doesn't patch itself because it's in the cloud. Someone has to own it."
+    },
+    {
+     "text": "Microsoft, when the VM runs in a paired region",
+     "why": "Region pairs have nothing to do with who patches software on a VM."
+    },
+    {
+     "text": "Microsoft, because the VM is running in Azure",
+     "why": "Running in Azure doesn't move this to Microsoft. The team installed the software on their own VM."
+    },
+    {
+     "text": "The team that deployed the VM and installed SQL",
+     "why": "Correct. Learn: if you deploy a VM and install a SQL database on it, you're responsible for database patches and updates as well as the data."
+    }
+   ],
+   "answer": 3,
+   "hint": "Who installed the software on that VM? On IaaS, the provider's job stops below the operating system.",
+   "explain": "SQL on your own VM (IaaS) means you patch it. A cloud SQL database service means the provider maintains the database.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-017",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company uses a managed cloud SQL database service instead of running SQL on its own VM. What is the company STILL responsible for?",
+   "options": [
+    {
+     "text": "Providing power to the database servers",
+     "why": "Power is always the provider's responsibility."
+    },
+    {
+     "text": "Maintaining the database engine",
+     "why": "The provider maintains the actual database when you use a cloud SQL database."
+    },
+    {
+     "text": "Replacing failed disks in the datacenter",
+     "why": "Physical hardware is always the provider's responsibility."
+    },
+    {
+     "text": "The data that goes into the database",
+     "why": "Correct. Learn: the provider maintains the database, but you're still responsible for the data you put in it."
+    }
+   ],
+   "answer": 3,
+   "hint": "The engine is managed for you. What does the business itself put in?",
+   "explain": "With a cloud SQL database, the provider maintains the database and you keep responsibility for the data.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-018",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In PaaS, identity and access is a shared responsibility.",
+     "answer": true,
+     "why": "Learn: identity and access is shared in PaaS and SaaS. You manage users, roles and policies, and the provider runs the authentication platform."
+    },
+    {
+     "text": "When you move from on-premises to IaaS, you remain responsible for the physical hosts.",
+     "answer": false,
+     "why": "Physical hosts are always the provider's responsibility in the cloud."
+    },
+    {
+     "text": "In SaaS, the provider becomes responsible for the customer's data.",
+     "answer": false,
+     "why": "Data is always the customer's responsibility, even in SaaS."
+    }
+   ],
+   "hint": "Physical hosts always move to the provider in the cloud. Your information never does. Identity sits in between for some services.",
+   "explain": "Identity and access is shared in PaaS and SaaS; physical hosts are the provider's; data stays with you.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-019",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An employee's phone is used to sign in to the company's cloud apps. The phone is lost and has no PIN. Under the shared responsibility model, whose responsibility was it to secure that device?",
+   "options": [
+    {
+     "text": "The cloud provider's",
+     "why": "The provider is never responsible for the devices you allow to connect."
+    },
+    {
+     "text": "Nobody's, as SaaS covers it",
+     "why": "Devices stay with the customer in every model, including SaaS."
+    },
+    {
+     "text": "The customer company's",
+     "why": "Correct. Devices allowed to connect to your cloud (phones, computers) are always the customer's responsibility."
+    },
+    {
+     "text": "The phone manufacturer's",
+     "why": "The manufacturer isn't part of the cloud shared responsibility model."
+    }
+   ],
+   "answer": 2,
+   "explain": "Devices that connect to your cloud are always the customer's responsibility.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-020",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A consultant says that responsibility for some layers changes when you move a workload from IaaS to SaaS. Which item is one of those layers?",
+   "options": [
+    {
+     "text": "Accounts and identities",
+     "why": "Accounts and identities are always the customer's."
+    },
+    {
+     "text": "The physical datacenter",
+     "why": "The physical datacenter is always the provider's."
+    },
+    {
+     "text": "Information and data",
+     "why": "Information and data is always the customer's."
+    },
+    {
+     "text": "Operating systems",
+     "why": "Correct. Operating systems, network controls, applications, and identity and access depend on the service model."
+    }
+   ],
+   "answer": 3,
+   "hint": "Physical items are the provider's in both types, and some items are yours in both. Which layer changes hands?",
+   "explain": "Depends on service type: operating systems, network controls, applications, identity and access.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-021",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each responsibility to who owns it when the workload runs on IaaS (a virtual machine).",
+   "choices": [
+    "Customer",
+    "Cloud provider"
+   ],
+   "items": [
+    {
+     "text": "Applying OS security updates on the VM",
+     "answer": 0,
+     "why": "In IaaS you manage the operating system."
+    },
+    {
+     "text": "Physical security of the datacenter building",
+     "answer": 1,
+     "why": "Physical security is always the provider's."
+    },
+    {
+     "text": "Configuring network controls for the VM",
+     "answer": 0,
+     "why": "In IaaS, network controls are the customer's to configure."
+    },
+    {
+     "text": "Replacing a failed physical host",
+     "answer": 1,
+     "why": "Physical hosts are always the provider's."
+    },
+    {
+     "text": "Deciding which users can sign in",
+     "answer": 0,
+     "why": "Accounts, identities and access are the customer's."
+    }
+   ],
+   "explain": "IaaS gives the customer the most responsibility: OS, network controls, apps, identities and data. The provider keeps the physical layer.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-022",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company moves its email from its own servers to a SaaS email service. An attacker later signs in with a user's weak password and reads mailboxes. Under the shared responsibility model, which statement is correct?",
+   "options": [
+    {
+     "text": "Nobody is responsible, because SaaS removes identity tasks",
+     "why": "Identity is never removed from the customer's list. It's one of the things that always stays with you."
+    },
+    {
+     "text": "The breach is the provider's fault because SaaS puts all responsibility on the provider",
+     "why": "SaaS puts MOST responsibility on the provider, not all of it. Accounts and identities always stay with the customer."
+    },
+    {
+     "text": "The customer is responsible for patching the email server operating system",
+     "why": "In SaaS the provider runs the OS, so patching it isn't the customer's job."
+    },
+    {
+     "text": "The provider runs the platform, but the customer is responsible for accounts and identities",
+     "why": "Correct. Accounts and identities are always the customer's. In SaaS, identity and access is shared: you manage users and policies, and the provider runs the authentication platform."
+    }
+   ],
+   "answer": 3,
+   "hint": "The service wasn't broken; a sign-in was. Who decides how strong the passwords are in SaaS?",
+   "explain": "Even in SaaS, the customer always owns data, devices, and accounts and identities, so weak passwords are the customer's problem.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-023",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Moving from IaaS to PaaS shifts responsibility for the operating system to the provider.",
+     "answer": true,
+     "why": "In PaaS the provider manages the OS. In IaaS the customer manages it."
+    },
+    {
+     "text": "In IaaS, the provider is responsible for configuring the customer's network controls.",
+     "answer": false,
+     "why": "In IaaS, network controls are the customer's responsibility."
+    },
+    {
+     "text": "Learn describes PaaS as distributing responsibility between provider and consumer, between IaaS and SaaS.",
+     "answer": true,
+     "why": "Learn calls PaaS a middle ground that distributes responsibility evenly."
+    },
+    {
+     "text": "Using SaaS removes the customer's responsibility for which devices connect.",
+     "answer": false,
+     "why": "Devices are always the customer's responsibility."
+    }
+   ],
+   "explain": "Going IaaS → PaaS → SaaS, more layers move to the provider. Data, devices and identities never move.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-024",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "order",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Put these service options in order, from MOST customer responsibility to LEAST customer responsibility.",
+   "steps": [
+    "On-premises datacenter",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "hint": "Start where you own the building and end where you only bring users and information.",
+   "explain": "On-premises: you own everything. IaaS: provider takes the physical layer. PaaS: provider also runs the OS and platform. SaaS: provider runs almost everything, but your data, devices and identities stay with you.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-025",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A startup runs its web app on a PaaS service. Which TWO tasks remain the startup's responsibility? (Select two.)",
+   "options": [
+    {
+     "text": "Patching the operating system under the platform",
+     "why": "In PaaS the provider manages the operating system."
+    },
+    {
+     "text": "Protecting the customer data the app stores",
+     "why": "Correct. Information and data is always the customer's responsibility."
+    },
+    {
+     "text": "Replacing the physical network switches",
+     "why": "The physical network is always the provider's responsibility."
+    },
+    {
+     "text": "Managing the users, roles and policies for the app",
+     "why": "Correct. In PaaS, identity and access is shared: you manage your users, roles and policies."
+    }
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "hint": "PaaS takes away the operating system and everything under it. What is left for the startup?",
+   "explain": "In PaaS the provider runs the OS and physical layers. You keep data and the users, roles and policies part of identity and access.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-026",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A small business buys services from a third-party provider that builds, controls and maintains the cloud and sells to anyone. Which model is the business using?",
+   "options": [
+    {
+     "text": "Public cloud",
+     "why": "Correct. General public availability is the key difference between public and private clouds."
+    },
+    {
+     "text": "Hybrid cloud",
+     "why": "Hybrid combines public and private clouds. The description is just the public cloud."
+    },
+    {
+     "text": "On-premises datacenter",
+     "why": "An on-premises datacenter is owned and run by the organization itself."
+    },
+    {
+     "text": "Private cloud",
+     "why": "A private cloud is used by a single entity, not by the general public."
+    }
+   ],
+   "answer": 0,
+   "hint": "The provider builds it, maintains it and sells to anyone who wants to buy.",
+   "explain": "Public cloud: built, controlled and maintained by a third-party provider; anyone can buy and use its services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-027",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which cloud model uses both public and private clouds in an interconnected environment?",
+   "options": [
+    {
+     "text": "Private cloud",
+     "why": "A private cloud alone doesn't include the public cloud."
+    },
+    {
+     "text": "Hybrid cloud",
+     "why": "Correct. That is Learn's definition of hybrid cloud."
+    },
+    {
+     "text": "Multicloud",
+     "why": "Multicloud uses multiple public cloud providers. It doesn't require a private cloud."
+    },
+    {
+     "text": "Public cloud",
+     "why": "A public cloud alone doesn't include a private cloud."
+    }
+   ],
+   "answer": 1,
+   "hint": "The clue is \"interconnected\": two different kinds of cloud joined together.",
+   "explain": "Hybrid cloud = public + private clouds, connected together.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-028",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company uses one public cloud provider for its databases and a different public cloud provider for its AI services. Which model is this?",
+   "options": [
+    {
+     "text": "Community cloud",
+     "why": "Community cloud isn't one of the models covered in this Learn unit."
+    },
+    {
+     "text": "Private cloud",
+     "why": "No private cloud is described."
+    },
+    {
+     "text": "Multicloud",
+     "why": "Correct. Multicloud means using multiple public cloud providers, for example different features from different providers."
+    },
+    {
+     "text": "Hybrid cloud",
+     "why": "Hybrid means public plus private. Here both providers are public clouds."
+    }
+   ],
+   "answer": 2,
+   "hint": "Count the providers. Is any private cloud mentioned?",
+   "explain": "Multicloud: two or more public cloud providers, managing resources and security in each.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-029",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A dev team needs to spin up test apps in minutes and remove them just as quickly. According to Learn's comparison table, which public cloud benefit fits?",
+   "options": [
+    {
+     "text": "Data isn't collocated with other tenants' data",
+     "why": "That's a private cloud characteristic."
+    },
+    {
+     "text": "Complete control over resources and security",
+     "why": "Complete control is a private cloud benefit. In the public cloud you don't have complete control."
+    },
+    {
+     "text": "Apps can be quickly provisioned and deprovisioned",
+     "why": "Correct. Quick provisioning and deprovisioning is a public cloud benefit in Learn's table."
+    },
+    {
+     "text": "You determine where to run your applications",
+     "why": "That's a hybrid cloud characteristic."
+    }
+   ],
+   "answer": 2,
+   "explain": "Public: no CapEx to scale up, quick provisioning and deprovisioning, pay only for what you use.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-030",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A private cloud is a cloud environment used by a single entity.",
+     "answer": true,
+     "why": "This is Learn's definition of a private cloud."
+    },
+    {
+     "text": "The private cloud evolved naturally from the traditional datacenter model.",
+     "answer": true,
+     "why": "Learn says the private cloud evolved from the traditional datacenter, keeping resources dedicated to one organization."
+    },
+    {
+     "text": "In a public cloud, the customer purchases the hardware for startup.",
+     "answer": false,
+     "why": "Buying hardware for startup and maintenance is a private cloud characteristic."
+    }
+   ],
+   "hint": "Private cloud grew from the corporate datacenter. In a public cloud, who buys the hardware at the start?",
+   "explain": "Private means dedicated to one organization, wherever it's hosted. Public clouds need no hardware purchase.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-031",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A hospital must keep patient records in its own datacenter for legal reasons. Every winter, its booking app needs extra capacity for a few weeks. Which model lets it keep the records private and handle the peak?",
+   "options": [
+    {
+     "text": "Private cloud for everything",
+     "why": "A private cloud alone means buying hardware for a peak that lasts only weeks."
+    },
+    {
+     "text": "Public cloud for everything",
+     "why": "Moving everything to public cloud breaks the requirement to keep records in its own datacenter."
+    },
+    {
+     "text": "Hybrid cloud",
+     "why": "Correct. A hybrid cloud lets a private cloud surge into the public cloud for temporary demand, while keeping chosen services private."
+    },
+    {
+     "text": "Multicloud",
+     "why": "Multicloud is about several public providers. It doesn't address keeping records in the hospital's own datacenter."
+    }
+   ],
+   "answer": 2,
+   "explain": "Hybrid cloud: keep sensitive services private and surge into the public cloud for temporary demand.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-032",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A bank needs complete control over its resources and security, and doesn't want its data collocated with other tenants' data. It accepts higher cost. Which model fits?",
+   "options": [
+    {
+     "text": "Private cloud",
+     "why": "Correct. Private cloud gives complete control and keeps data away from other tenants, at greater cost."
+    },
+    {
+     "text": "Multicloud",
+     "why": "Multicloud means several public providers, so the bank still wouldn't have complete control."
+    },
+    {
+     "text": "Serverless",
+     "why": "Serverless isn't a cloud deployment model."
+    },
+    {
+     "text": "Public cloud",
+     "why": "In the public cloud you don't have complete control over resources and security."
+    }
+   ],
+   "answer": 0,
+   "hint": "Complete control, no shared hardware, higher cost accepted. Which model is used by one organization only?",
+   "explain": "Private cloud: complete control, no collocation with other tenants, but you buy and maintain the hardware.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-033",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company already runs many workloads on VMware in its private datacenter. It wants to move to Azure without reworking those workloads. Which service from this unit fits?",
+   "options": [
+    {
+     "text": "Azure VMware Solution",
+     "why": "Correct. Azure VMware Solution lets you run your VMware workloads in Azure with seamless integration and scalability."
+    },
+    {
+     "text": "Azure Arc",
+     "why": "Azure Arc helps manage environments wherever they are. It doesn't run VMware workloads in Azure."
+    },
+    {
+     "text": "Microsoft Purview",
+     "why": "Purview is a data governance service, not covered here and unrelated to VMware."
+    },
+    {
+     "text": "Multicloud",
+     "why": "Multicloud is a model (several public providers), not a service for moving VMware workloads."
+    }
+   ],
+   "answer": 0,
+   "hint": "The workloads already run on a specific virtualization product. Look for the option that runs it natively in Azure.",
+   "explain": "Already on VMware and moving to public or hybrid cloud? Azure VMware Solution.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-034",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Which TWO statements describe a hybrid cloud according to Learn? (Select two.)",
+   "options": [
+    {
+     "text": "It means using two or more public cloud providers",
+     "why": "That's multicloud, not hybrid."
+    },
+    {
+     "text": "You determine where to run your applications",
+     "why": "Correct. In a hybrid cloud you decide where each application runs."
+    },
+    {
+     "text": "It provides the most flexibility",
+     "why": "Correct. Learn's table says hybrid provides the most flexibility."
+    },
+    {
+     "text": "It removes all security responsibilities from the customer",
+     "why": "No model removes all customer security responsibilities. In hybrid, you control security, compliance and legal requirements."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explain": "Hybrid: most flexibility, you decide where apps run, you control security, compliance or legal requirements.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-035",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company has servers in its own datacenter, workloads in Azure, and a few workloads in another public cloud. The CTO wants ONE way to manage all of them. Which Azure technology from this unit fits?",
+   "options": [
+    {
+     "text": "Azure Arc",
+     "why": "Correct. Azure Arc helps manage your environment whether it's public on Azure, private, hybrid, or multicloud."
+    },
+    {
+     "text": "A private cloud",
+     "why": "A private cloud is a deployment model, not a management tool across environments."
+    },
+    {
+     "text": "Azure VMware Solution",
+     "why": "Azure VMware Solution runs VMware workloads in Azure. It doesn't manage resources in other clouds."
+    },
+    {
+     "text": "One single region",
+     "why": "Consolidating regions doesn't manage on-premises or other-cloud servers."
+    }
+   ],
+   "answer": 0,
+   "explain": "Azure Arc spans public, private, hybrid and multicloud environments.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-036",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each characteristic from Learn's comparison table to its cloud model.",
+   "choices": [
+    "Public cloud",
+    "Private cloud",
+    "Hybrid cloud"
+   ],
+   "items": [
+    {
+     "text": "Applications can be quickly provisioned and deprovisioned",
+     "answer": 0,
+     "why": "Quick provisioning and deprovisioning is a public cloud characteristic."
+    },
+    {
+     "text": "Hardware must be purchased for startup and maintenance",
+     "answer": 1,
+     "why": "In a private cloud you buy and maintain the hardware."
+    },
+    {
+     "text": "Provides the most flexibility",
+     "answer": 2,
+     "why": "Hybrid gives the most flexibility because you choose where each workload runs."
+    },
+    {
+     "text": "You don't have complete control over resources and security",
+     "answer": 0,
+     "why": "In the public cloud, the provider controls the infrastructure."
+    },
+    {
+     "text": "You're responsible for hardware maintenance and updates",
+     "answer": 1,
+     "why": "Private cloud owners maintain and update their own hardware."
+    }
+   ],
+   "explain": "Public = agility and no CapEx; private = control and hardware ownership; hybrid = flexibility and choice.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-037",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A company migrating from one public cloud provider to another is in a multicloud scenario during the migration.",
+     "answer": true,
+     "why": "Learn gives this exact example: you started with one provider and are migrating to another."
+    },
+    {
+     "text": "Hybrid cloud requires at least two different public cloud providers.",
+     "answer": false,
+     "why": "That's multicloud. Hybrid means public plus private."
+    },
+    {
+     "text": "A hybrid cloud can provide an extra layer of security by letting users choose which services stay in the private cloud.",
+     "answer": true,
+     "why": "Learn says hybrid can add security because you choose what stays private."
+    },
+    {
+     "text": "A private cloud gives more of the public cloud's benefits at a lower cost.",
+     "answer": false,
+     "why": "Learn: private cloud comes with greater cost and fewer of the public cloud's benefits."
+    }
+   ],
+   "hint": "Hybrid means private plus public. Moving between two public providers means using both for a while.",
+   "explain": "Know the boundary: hybrid = public + private; multicloud = multiple public; private = control at higher cost.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-038",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A government agency's private cloud is hosted by a third-party company in a dedicated datacenter that serves only this agency. An auditor says, “This is a public cloud because a third party hosts it.” Is the auditor right?",
+   "options": [
+    {
+     "text": "Yes. Any cloud hosted by a third party is public",
+     "why": "Hosting location doesn't decide the model. Learn says a private cloud can be hosted by a third party."
+    },
+    {
+     "text": "Yes. It becomes hybrid as soon as a third party is involved",
+     "why": "Hybrid means public and private clouds connected together, not a third-party host."
+    },
+    {
+     "text": "No. It's multicloud because two companies are involved",
+     "why": "Multicloud means several public cloud providers. A single dedicated environment isn't multicloud."
+    },
+    {
+     "text": "No. It's private because it's dedicated to a single entity",
+     "why": "Correct. A private cloud is used by a single entity, and it may be hosted on-site or offsite, even by a third party."
+    }
+   ],
+   "answer": 3,
+   "hint": "Where it's hosted, and by whom, doesn't decide the model. How many organizations use it?",
+   "explain": "Private vs public is about who can use it (one entity vs the general public), not who hosts it.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-039",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A retailer chooses the public cloud for a new e-commerce site. Which TWO benefits from Learn's comparison table does it gain? (Select two.)",
+   "options": [
+    {
+     "text": "Data isn't collocated with other tenants' data",
+     "why": "Keeping data away from other tenants is a private cloud characteristic."
+    },
+    {
+     "text": "No capital expenditures to scale up",
+     "why": "Correct. Scaling up in the public cloud needs no capital expenditure."
+    },
+    {
+     "text": "You pay only for what you use",
+     "why": "Correct. Pay only for what you use is a public cloud benefit."
+    },
+    {
+     "text": "Complete control over resources and security",
+     "why": "Complete control is a private cloud benefit. In the public cloud you don't have complete control."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "hint": "Complete control and isolation belong to a different column. What improves about money when you don't buy hardware?",
+   "explain": "The public cloud trades complete control for no CapEx and pay-for-what-you-use pricing.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-040",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Your finance team asks how to classify the company's monthly Azure bill. According to Learn, what is it?",
+   "options": [
+    {
+     "text": "A depreciation expense",
+     "why": "Depreciation applies to assets you own, such as servers. Cloud spending is ongoing service spending."
+    },
+    {
+     "text": "Operational expenditure (OpEx)",
+     "why": "Correct. Because you pay for cloud services as you consume them, cloud computing is an operational expense."
+    },
+    {
+     "text": "A one-time fixed asset purchase",
+     "why": "Cloud services are rented over time, not bought once as an asset."
+    },
+    {
+     "text": "Capital expenditure (CapEx)",
+     "why": "CapEx is up-front spending on physical infrastructure. Cloud services aren't bought up front."
+    }
+   ],
+   "answer": 1,
+   "explain": "Pay as you consume → OpEx.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-041",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company reviews last year's IT spending. Which item was capital expenditure (CapEx)?",
+   "options": [
+    {
+     "text": "Paying per hour for a cloud virtual machine",
+     "why": "Per-hour charges for consumption are OpEx."
+    },
+    {
+     "text": "Buying servers and network hardware for a datacenter",
+     "why": "Correct. CapEx is up-front spending on physical infrastructure such as servers, network hardware and datacenter space."
+    },
+    {
+     "text": "Paying for cloud bandwidth consumed this month",
+     "why": "Usage-based bandwidth charges are OpEx."
+    },
+    {
+     "text": "Paying a monthly bill for cloud storage you used",
+     "why": "Paying monthly for what you used is ongoing service spending, which is OpEx."
+    }
+   ],
+   "answer": 1,
+   "hint": "One of these is bought up front and owned for years. The others arrive on a usage bill.",
+   "explain": "CapEx = buying physical infrastructure up front.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-042",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which TWO are benefits of the consumption-based model listed in Learn? (Select two.)",
+   "options": [
+    {
+     "text": "Release resources when demand falls",
+     "why": "Correct. You can release resources when demand decreases."
+    },
+    {
+     "text": "A fixed monthly bill whatever you use",
+     "why": "Consumption pricing changes with usage, so it isn't a fixed bill."
+    },
+    {
+     "text": "A guaranteed cost that stays the same each month",
+     "why": "Costs follow usage, so they do change."
+    },
+    {
+     "text": "No upfront costs for hardware",
+     "why": "Correct. No upfront costs is listed first in Learn."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "Consumption pricing follows your usage both up and down. Which options describe that flexibility?",
+   "explain": "No upfront costs, no underused capacity to manage, add resources as demand grows, release them as it falls.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-043",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In the consumption-based model, you pay for the IT resources you use, and nothing more.",
+     "answer": true,
+     "why": "That's how Learn describes the model."
+    },
+    {
+     "text": "Datacenter space you buy for your own servers is an operational expenditure.",
+     "answer": false,
+     "why": "Datacenter space for your own infrastructure is CapEx."
+    },
+    {
+     "text": "In the cloud, the provider maintains power, cooling, hardware and networking.",
+     "answer": true,
+     "why": "Learn says the provider maintains the underlying infrastructure."
+    }
+   ],
+   "explain": "Pay for what you use; buying physical infrastructure is CapEx; the provider runs the physical layer.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-044",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company bought servers for an expected 10,000 users, but only 2,000 signed up. Most of the servers sit idle. Which traditional-datacenter problem does Learn describe here?",
+   "options": [
+    {
+     "text": "Underestimating capacity, which causes degraded performance",
+     "why": "Underestimating would mean too few servers and poor performance. Here there are too many."
+    },
+    {
+     "text": "A shared responsibility gap",
+     "why": "Shared responsibility is about who manages what, not how much capacity was bought."
+    },
+    {
+     "text": "Overestimating capacity, which means overspending on idle infrastructure",
+     "why": "Correct. Learn: overestimate, and you overspend on infrastructure that sits idle."
+    },
+    {
+     "text": "A cloud pay-as-you-go overcharge",
+     "why": "These servers were bought for a datacenter, so there's no pay-as-you-go cloud bill involved."
+    }
+   ],
+   "answer": 2,
+   "hint": "They planned for more users than arrived. Was the guess too high or too low?",
+   "explain": "Traditional planning forces a guess. Too high wastes money; too low hurts performance.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-045",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An app on fixed on-premises servers slows down badly when traffic doubles. What does Learn say the traditional fix requires?",
+   "options": [
+    {
+     "text": "Ordering, installing and provisioning more hardware",
+     "why": "Correct. Learn: fixing an underestimate means ordering, installing and provisioning additional hardware, power and cooling."
+    },
+    {
+     "text": "Releasing resources that the app no longer uses",
+     "why": "Releasing resources is for when demand falls, and these aren't cloud resources."
+    },
+    {
+     "text": "Clicking a button in a portal to add capacity at once",
+     "why": "Instant scaling is the cloud approach, not the traditional one."
+    },
+    {
+     "text": "Moving the app's users into a different time zone",
+     "why": "Time zones have nothing to do with capacity."
+    }
+   ],
+   "answer": 0,
+   "hint": "In your own datacenter, capacity is physical. What has to arrive before the app gets faster?",
+   "explain": "On-premises, more capacity means a hardware project. In the cloud, you add VMs when you need them.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-046",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An online ticket site runs 4 VMs normally and needs 20 VMs for two hours when a big concert goes on sale. How does the cloud consumption model handle this?",
+   "options": [
+    {
+     "text": "Sign a fixed yearly contract for 20 VMs",
+     "why": "A fixed price for peak capacity means paying for idle capacity the rest of the year."
+    },
+    {
+     "text": "Buy 20 servers so every future peak is covered",
+     "why": "Buying for the peak means 16 servers sit idle most of the time, which is the overestimate problem."
+    },
+    {
+     "text": "Scale out for the sale, then scale back in",
+     "why": "Correct. In the cloud you scale out during peak demand, scale back in afterward, and pay only for what you use."
+    },
+    {
+     "text": "Keep 4 VMs and accept that the site slows down",
+     "why": "The cloud lets you avoid degraded performance by adding capacity when needed."
+    }
+   ],
+   "answer": 2,
+   "hint": "The peak lasts two hours. Which approach means paying for the extra VMs only during that time?",
+   "explain": "Match resources to actual demand: scale out for the peak, scale in after, pay for what you used.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-047",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each expense to its type.",
+   "choices": [
+    "CapEx",
+    "OpEx"
+   ],
+   "items": [
+    {
+     "text": "Buying network switches for the office datacenter",
+     "answer": 0,
+     "why": "Physical network hardware bought up front is CapEx."
+    },
+    {
+     "text": "Monthly charges for cloud VMs that ran for 300 hours",
+     "answer": 1,
+     "why": "Paying for consumed cloud services over time is OpEx."
+    },
+    {
+     "text": "Building a new server room",
+     "answer": 0,
+     "why": "Datacenter space is CapEx."
+    },
+    {
+     "text": "Paying per GB for cloud storage used this month",
+     "answer": 1,
+     "why": "Usage-based cloud charges are OpEx."
+    }
+   ],
+   "hint": "Ask of each expense: is it an up-front purchase you own, or a running cost for what you use?",
+   "explain": "CapEx = buy physical infrastructure up front. OpEx = pay for services as you consume them.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-048",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A finance director worries that cloud billing is unpredictable and makes budgeting impossible. Which statement from this Learn unit answers that concern?",
+   "options": [
+    {
+     "text": "Cloud services are a capital expense, so they're easy to depreciate",
+     "why": "Cloud computing is classified as an operational expense, not capital."
+    },
+    {
+     "text": "Cloud bills are fixed for the life of a contract",
+     "why": "Pay-as-you-go bills change with usage, so they aren't fixed."
+    },
+    {
+     "text": "Pay-as-you-go pricing helps you plan and manage operating costs",
+     "why": "Correct. Learn says pay-as-you-go pricing helps you plan and manage operating costs, run more efficiently and scale with needs."
+    },
+    {
+     "text": "Moving to the cloud removes the need to budget for IT",
+     "why": "You still budget. You budget for operating costs instead of up-front hardware."
+    }
+   ],
+   "answer": 2,
+   "explain": "Pay-as-you-go: plan and manage operating costs, run infrastructure more efficiently, scale as needs change.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-049",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Underestimating on-premises capacity can lead to degraded application performance.",
+     "answer": true,
+     "why": "Learn: underestimate, and your applications suffer degraded performance."
+    },
+    {
+     "text": "The consumption-based model requires buying spare capacity in case demand grows.",
+     "answer": false,
+     "why": "It's the opposite. A listed benefit is that you don't need to buy and manage capacity that may go underused."
+    },
+    {
+     "text": "With pay-as-you-go pricing, you still pay for idle capacity you reserved months ago.",
+     "answer": false,
+     "why": "In the consumption model you pay only for what you use, not for idle capacity."
+    },
+    {
+     "text": "Moving workloads to the cloud shifts spending from CapEx toward OpEx.",
+     "answer": true,
+     "why": "Cloud services are paid as consumed, which is operational expenditure."
+    }
+   ],
+   "hint": "Guess too low and users suffer; guess too high and money sits idle. Pay-as-you-go avoids both.",
+   "explain": "Traditional planning risks waste or poor performance; the cloud aligns spending with actual use.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m1-050",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A startup has little cash and unpredictable growth. Its founder asks why the cloud fits better than buying servers. Which THREE reasons come from this Learn unit? (Select three.)",
+   "options": [
+    {
+     "text": "The cloud provider guarantees the startup will grow",
+     "why": "No provider can guarantee business growth."
+    },
+    {
+     "text": "Resources can be added when demand increases",
+     "why": "Correct. You add resources when demand increases."
+    },
+    {
+     "text": "No upfront costs for hardware",
+     "why": "Correct. No upfront costs is a key benefit for a cash-limited startup."
+    },
+    {
+     "text": "Servers bought on-premises are an operational expense",
+     "why": "Buying servers is CapEx, not OpEx."
+    },
+    {
+     "text": "Resources can be released when demand decreases",
+     "why": "Correct. You release resources when demand decreases, so you stop paying for them."
+    }
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "explain": "The consumption model fits unpredictable demand: no upfront spend, grow when needed, shrink when not.",
+   "origin": "lab500"
+  }
+ ]
+}

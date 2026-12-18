@@ -1,0 +1,1490 @@
+{
+ "module": "lp2m5",
+ "title": "Describe Azure identity, access, and security",
+ "questions": [
+  {
+   "id": "lp2m5-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company wants users to have the same identities on-premises and in the cloud, without maintaining two separate identity sets. Which tool synchronizes identities between on-premises Active Directory and Microsoft Entra ID?",
+   "options": [
+    {
+     "text": "Microsoft Defender for Cloud",
+     "why": "Defender for Cloud manages security posture."
+    },
+    {
+     "text": "Microsoft Entra Connect",
+     "why": "Correct. Entra Connect synchronizes user identities between on-premises AD and Entra ID."
+    },
+    {
+     "text": "Azure Key Vault",
+     "why": "Key Vault stores secrets, keys and certificates."
+    },
+    {
+     "text": "Microsoft Entra Domain Services",
+     "why": "Domain Services provides a managed domain. It doesn't sync from on-premises AD by itself."
+    }
+   ],
+   "answer": 1,
+   "hint": "You need the tool that links on-premises AD with the cloud directory, not a directory service itself.",
+   "explain": "Sync on-premises AD with Entra ID → Entra Connect.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Microsoft Entra ID is a cloud-based identity and access management service.",
+     "answer": true,
+     "why": "That's Learn's definition."
+    },
+    {
+     "text": "Users can reset their own passwords with Microsoft Entra ID.",
+     "answer": true,
+     "why": "Self-service password reset is listed for users."
+    },
+    {
+     "text": "On-premises Active Directory alone monitors sign-in behavior for suspicious attempts.",
+     "answer": false,
+     "why": "On its own, on-premises AD doesn't monitor sign-in behavior. Connecting to Entra ID enables detection."
+    }
+   ],
+   "hint": "Monitoring sign-ins for suspicious behavior is something the cloud service adds.",
+   "explain": "Entra ID: cloud IAM, SSPR, and sign-in risk detection when connected.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-003",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A legacy app needs LDAP and Kerberos authentication, and the company is moving it to Azure. It doesn't want to deploy or patch domain controllers. Which service fits?",
+   "options": [
+    {
+     "text": "Microsoft Entra Connect",
+     "why": "Entra Connect syncs identities. It doesn't provide LDAP or Kerberos."
+    },
+    {
+     "text": "Microsoft Entra External ID",
+     "why": "External ID is for users outside your tenant."
+    },
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "AVD delivers desktops."
+    },
+    {
+     "text": "Microsoft Entra Domain Services",
+     "why": "Correct. Domain Services provides managed domain join, group policy, LDAP and Kerberos/NTLM without managing DCs."
+    }
+   ],
+   "answer": 3,
+   "hint": "LDAP and Kerberos with no domain controllers to patch. Look for a managed domain.",
+   "explain": "Legacy apps needing classic domain features → Entra Domain Services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-004",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin creates a user account directly in the Entra Domain Services managed domain. Will it appear in Microsoft Entra ID?",
+   "options": [
+    {
+     "text": "No, because managed domains can't contain users",
+     "why": "Managed domains can hold resources; they just don't sync back."
+    },
+    {
+     "text": "No. Sync is one-way from Entra ID to the managed domain",
+     "why": "Correct. Resources created directly in the managed domain aren't synchronized back to Entra ID."
+    },
+    {
+     "text": "Yes, after Entra Connect runs",
+     "why": "Entra Connect syncs on-premises AD with Entra ID, not the managed domain back to Entra ID."
+    },
+    {
+     "text": "Yes. Sync is two-way",
+     "why": "The managed domain syncs one-way from Entra ID."
+    }
+   ],
+   "answer": 1,
+   "hint": "Which way does information flow between the cloud directory and the managed domain?",
+   "explain": "Entra ID → Domain Services, one direction only.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-005",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company is reviewing what Microsoft Entra ID provides. Which TWO capabilities does Learn list? (Select two.)",
+   "options": [
+    {
+     "text": "Application management (My Apps)",
+     "why": "Correct. Application management includes Application Proxy, SaaS app integration and My Apps."
+    },
+    {
+     "text": "Virtual network peering across regions",
+     "why": "Peering is a networking feature."
+    },
+    {
+     "text": "Blob storage access tiers for files",
+     "why": "Access tiers are a Blob storage feature."
+    },
+    {
+     "text": "Device management and registration",
+     "why": "Correct. Entra ID supports device registration and management and device-based Conditional Access."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explain": "Entra ID: authentication, SSO, application management, device management.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-006",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Entra Domain Services deploys two Windows Server domain controllers, known as a replica set.",
+     "answer": true,
+     "why": "Learn describes the replica set this way."
+    },
+    {
+     "text": "With Entra Domain Services, the customer patches and backs up the domain controllers.",
+     "answer": false,
+     "why": "Azure handles the DCs, including backups and encryption at rest."
+    },
+    {
+     "text": "Users can sign in to the managed domain with their existing Entra credentials.",
+     "answer": true,
+     "why": "Domain Services integrates with your Entra tenant."
+    },
+    {
+     "text": "Microsoft 365 subscribers use a different identity service than Microsoft Entra ID.",
+     "answer": false,
+     "why": "Microsoft 365, Azure and Dynamics CRM Online subscribers already use Entra ID."
+    }
+   ],
+   "explain": "Two managed DCs, existing credentials, and Entra ID behind Microsoft's online services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-007",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "During sign-in, a user enters a password and then approves a notification on their phone. Which factor category is the phone notification?",
+   "options": [
+    {
+     "text": "Something the user wants",
+     "why": "There's no such factor category."
+    },
+    {
+     "text": "Something the user has",
+     "why": "Correct. A code or notification on a mobile phone is something the user has."
+    },
+    {
+     "text": "Something the user knows",
+     "why": "Something you know is a password or challenge question."
+    },
+    {
+     "text": "Something the user is",
+     "why": "Something you are is biometric, such as a fingerprint."
+    }
+   ],
+   "answer": 1,
+   "hint": "The password is in their head. The phone is in their hand.",
+   "explain": "Know = password; have = phone; are = biometric.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-008",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Single sign-on lets a user sign in once and access multiple trusted applications.",
+     "answer": true,
+     "why": "That's the definition of SSO."
+    },
+    {
+     "text": "Passwordless authentication provides high security and high convenience.",
+     "answer": true,
+     "why": "Learn's diagram places passwordless high on both."
+    },
+    {
+     "text": "A fingerprint is an example of something the user knows.",
+     "answer": false,
+     "why": "A fingerprint is something the user is."
+    }
+   ],
+   "explain": "SSO = one sign-in; passwordless = secure + convenient; biometrics = something you are.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-009",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company enables SSO for 30 apps. A security architect warns about one weakness. What is it?",
+   "options": [
+    {
+     "text": "SSO is only as secure as the initial authenticator",
+     "why": "Correct. Learn: SSO is only as secure as the initial authenticator, because later connections rely on it."
+    },
+    {
+     "text": "SSO can't be used with cloud apps",
+     "why": "SSO works with trusted cloud apps."
+    },
+    {
+     "text": "SSO makes it harder to remove access when someone leaves",
+     "why": "SSO makes lifecycle management easier, because access is tied to one identity."
+    },
+    {
+     "text": "SSO stores a separate password for each app",
+     "why": "SSO reduces password sprawl rather than storing a password per app."
+    }
+   ],
+   "answer": 0,
+   "explain": "Strengthen the first sign-in (for example with MFA) when using SSO.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-010",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An information worker has their own designated Windows PC and wants passwordless sign-in tied to that PC, with SSO to cloud and on-premises resources. Which option fits?",
+   "options": [
+    {
+     "text": "A FIDO2 security key on a keyring",
+     "why": "A FIDO2 key also works, but Windows Hello for Business is Learn's fit for a designated personal PC."
+    },
+    {
+     "text": "Security questions at each sign-in",
+     "why": "Security questions are something you know, not passwordless."
+    },
+    {
+     "text": "Windows Hello for Business",
+     "why": "Correct. Windows Hello for Business suits workers with their own designated Windows PC; credentials are tied to that PC, with PKI integration and SSO."
+    },
+    {
+     "text": "A password plus an SMS code",
+     "why": "Password plus SMS still uses a password."
+    }
+   ],
+   "answer": 2,
+   "hint": "The PC belongs to one person and the sign-in is tied to it. Which option is built into Windows?",
+   "explain": "Own designated Windows PC → Windows Hello for Business.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-011",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company's staff keep falling for phishing pages that steal passwords. It wants a hardware-based method that has no password to expose. Which option fits?",
+   "options": [
+    {
+     "text": "FIDO2 security keys",
+     "why": "Correct. FIDO2 keys are unphishable hardware that authenticate without a username or password."
+    },
+    {
+     "text": "Longer passwords",
+     "why": "Longer passwords can still be phished."
+    },
+    {
+     "text": "Single sign-on with passwords",
+     "why": "SSO with passwords still relies on a password that can be phished."
+    },
+    {
+     "text": "Security questions",
+     "why": "Security questions are another thing that can be phished."
+    }
+   ],
+   "answer": 0,
+   "hint": "Phishing needs a password to steal. Which option is a physical device that removes the password?",
+   "explain": "Unphishable hardware, no password → FIDO2 security keys.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-012",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each passwordless method to its description.",
+   "choices": [
+    "Windows Hello for Business",
+    "Microsoft Authenticator app",
+    "FIDO2 security keys"
+   ],
+   "items": [
+    {
+     "text": "Match a number on screen, confirm with a fingerprint or PIN on your phone",
+     "answer": 1,
+     "why": "The Authenticator app turns a phone into a sign-in factor."
+    },
+    {
+     "text": "USB, Bluetooth or NFC hardware based on WebAuthn",
+     "answer": 2,
+     "why": "FIDO2 keys are built on WebAuthn."
+    },
+    {
+     "text": "Biometric and PIN credentials tied to the user's own PC",
+     "answer": 0,
+     "why": "Windows Hello for Business ties credentials to the PC."
+    }
+   ],
+   "hint": "Tied to a PC, an app on a phone, or a separate hardware device?",
+   "explain": "Three passwordless options in Entra ID: Windows Hello for Business, Authenticator, FIDO2.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-013",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company invites a supplier's employees to use an internal app with their own work accounts. They should appear in the directory as guest users. Which capability fits?",
+   "options": [
+    {
+     "text": "B2B direct connect",
+     "why": "B2B direct connect users aren't represented in your directory."
+    },
+    {
+     "text": "Entra Domain Services",
+     "why": "Domain Services provides a managed domain."
+    },
+    {
+     "text": "Azure Key Vault",
+     "why": "Key Vault stores secrets and keys."
+    },
+    {
+     "text": "B2B collaboration",
+     "why": "Correct. B2B collaboration lets external users sign in with their preferred identity and represents them as guest users."
+    }
+   ],
+   "answer": 3,
+   "hint": "They use their own accounts but appear as guests in your directory. Which B2B option creates guest users?",
+   "explain": "Partners as guests in your directory → B2B collaboration.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-014",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "External users can sign in with social identities such as Google or Facebook.",
+     "answer": true,
+     "why": "Learn lists social identities as an option."
+    },
+    {
+     "text": "With external identities, your organization creates and manages a new password for every guest.",
+     "answer": false,
+     "why": "Guests use their existing credentials, so you don't manage separate local credentials."
+    },
+    {
+     "text": "An external identity is a person, device or service outside your tenant.",
+     "answer": true,
+     "why": "That's Learn's definition."
+    }
+   ],
+   "hint": "External users keep their own identity. Who manages their passwords?",
+   "explain": "Bring-your-own identity; no local credentials to manage.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-015",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A retailer is building a shopping app for millions of consumers and wants Entra to handle their sign-up and sign-in. Which capability fits?",
+   "options": [
+    {
+     "text": "B2B direct connect with a partner",
+     "why": "Direct connect is a trust between Entra tenants, for Teams shared channels."
+    },
+    {
+     "text": "Microsoft Entra Connect sync",
+     "why": "Entra Connect syncs on-premises AD."
+    },
+    {
+     "text": "A Conditional Access policy by itself",
+     "why": "Conditional Access enforces policies but isn't a consumer identity solution."
+    },
+    {
+     "text": "External ID for customers",
+     "why": "Correct. External ID for customers (formerly Azure AD B2C) publishes apps to consumers and customers."
+    }
+   ],
+   "answer": 3,
+   "explain": "Consumers of your app → External ID for customers.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-016",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Two companies, each with its own Entra tenant, want users to collaborate in Teams shared channels from their home Teams, without guest accounts in each other's directory. Which capability fits?",
+   "options": [
+    {
+     "text": "B2B collaboration",
+     "why": "B2B collaboration creates guest users in your directory."
+    },
+    {
+     "text": "B2B direct connect",
+     "why": "Correct. B2B direct connect is a mutual two-way trust, currently for Teams shared channels; users aren't represented in your directory."
+    },
+    {
+     "text": "Entra Domain Services",
+     "why": "Domain Services is a managed domain."
+    },
+    {
+     "text": "External ID for customers",
+     "why": "External ID for customers is for consumer apps."
+    }
+   ],
+   "answer": 1,
+   "hint": "Teams shared channels without guest accounts point to the option built on mutual trust between tenants.",
+   "explain": "Mutual trust, Teams shared channels, no directory presence → B2B direct connect.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-017",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A security team worries that guest users keep access long after projects end. Which TWO steps from Learn address this? (Select two.)",
+   "options": [
+    {
+     "text": "Convert every guest into an employee account",
+     "why": "Converting guests to employees gives them more access, not less."
+    },
+    {
+     "text": "Turn off external identities for the tenant",
+     "why": "Disabling external identities stops collaboration altogether, which isn't what Learn suggests."
+    },
+    {
+     "text": "Remove guests who no longer need access",
+     "why": "Correct. When the review finishes, you remove access for guests who no longer need it."
+    },
+    {
+     "text": "Run an access review of guest access",
+     "why": "Correct. Guests or a decision maker can recertify (attest) guests' access in an access review."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "hint": "First find out who still has access, then act on what you find.",
+   "explain": "Access reviews keep guest access appropriate over time.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-018",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company wants admins to always use MFA, and other users to use MFA only when signing in from outside trusted networks. Which Microsoft Entra feature fits?",
+   "options": [
+    {
+     "text": "Azure Policy",
+     "why": "Azure Policy governs resource settings, not sign-in decisions."
+    },
+    {
+     "text": "Azure Key Vault",
+     "why": "Key Vault stores secrets, keys and certificates. It doesn't make sign-in decisions."
+    },
+    {
+     "text": "Resource locks",
+     "why": "Locks prevent deletion or changes to resources."
+    },
+    {
+     "text": "Conditional Access",
+     "why": "Correct. Conditional Access can require MFA based on role, location or network."
+    }
+   ],
+   "answer": 3,
+   "hint": "The rule depends on who signs in and from where. Which feature makes if-then decisions at sign-in?",
+   "explain": "Sign-in decisions based on role and location → Conditional Access.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-019",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "order",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Put the Conditional Access process in order.",
+   "steps": [
+    "Collect signals (user, location, device)",
+    "Make a decision based on the signals",
+    "Enforce the decision (allow, require MFA, or block)"
+   ],
+   "hint": "Information is collected first, a decision is made, and then the decision is applied.",
+   "explain": "Signals → decision → enforcement.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-020",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A user signs in from their usual office and isn't asked for MFA. The next day they sign in from an unexpected country and are asked for a second factor. What explains this?",
+   "options": [
+    {
+     "text": "MFA is applied at random to some sign-ins",
+     "why": "MFA here is based on signals, not randomness."
+    },
+    {
+     "text": "Azure Policy denied the first sign-in attempt",
+     "why": "Azure Policy doesn't evaluate sign-ins."
+    },
+    {
+     "text": "The user's password expired overnight",
+     "why": "An expired password would require a reset, not a second factor."
+    },
+    {
+     "text": "Conditional Access evaluated the location signal",
+     "why": "Correct. Learn: a user might not be challenged at a known location but challenged at an unexpected one."
+    }
+   ],
+   "answer": 3,
+   "explain": "Conditional Access adapts MFA to the risk of each sign-in.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-021",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A security admin plans Conditional Access policies. Which TWO are scenarios Learn lists? (Select two.)",
+   "options": [
+    {
+     "text": "Require access only from managed devices",
+     "why": "Correct. Conditional Access can require managed devices that meet your security and compliance standards."
+    },
+    {
+     "text": "Block access from unknown or unexpected locations",
+     "why": "Correct. Conditional Access can block untrusted sources such as unknown locations."
+    },
+    {
+     "text": "Move storage blobs to the archive tier",
+     "why": "Access tiers are a storage feature."
+    },
+    {
+     "text": "Resize virtual machines automatically",
+     "why": "VM resizing isn't a Conditional Access action."
+    }
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "hint": "Choose options that look at a sign-in's device or location.",
+   "explain": "MFA by role/location, approved client apps, managed devices, block untrusted sources.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-022",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants only its approved email apps to connect to its email service, so a personal third-party mail app can't sync company mail. Which Conditional Access scenario is this?",
+   "options": [
+    {
+     "text": "Use Azure Policy to deny the mail region",
+     "why": "Azure Policy governs resource settings, not client apps."
+    },
+    {
+     "text": "Require MFA for every administrator",
+     "why": "MFA for admins doesn't restrict which apps connect."
+    },
+    {
+     "text": "Put a resource lock on each mailbox",
+     "why": "Locks protect Azure resources from deletion or change."
+    },
+    {
+     "text": "Require approved client applications",
+     "why": "Correct. Learn: you could limit which email applications are able to connect to your email service."
+    }
+   ],
+   "answer": 3,
+   "hint": "The company controls which apps can connect. Which scenario mentions apps?",
+   "explain": "Approved client apps only → Conditional Access.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-023",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Conditional Access uses signals such as the user's device and the application being accessed.",
+     "answer": true,
+     "why": "Learn lists user, location, device and the application."
+    },
+    {
+     "text": "Conditional Access can only allow or block. It can't ask for MFA.",
+     "answer": false,
+     "why": "Enforcement can allow, block, or require a second factor."
+    },
+    {
+     "text": "Conditional Access helps users be productive wherever and whenever.",
+     "answer": true,
+     "why": "That's one of the two goals Learn lists."
+    },
+    {
+     "text": "Conditional Access is configured in Azure Policy.",
+     "answer": false,
+     "why": "Conditional Access is a Microsoft Entra ID tool."
+    }
+   ],
+   "explain": "Signals include device and app; outcomes include MFA; it's part of Entra ID.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-024",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An auditor only needs to view resources in a subscription and must not change anything. Which built-in role fits, following least privilege?",
+   "options": [
+    {
+     "text": "Reader",
+     "why": "Correct. Reader lets an observer review without making updates, in line with least privilege."
+    },
+    {
+     "text": "Owner",
+     "why": "Owner gives full control, far more than needed."
+    },
+    {
+     "text": "User Access Administrator",
+     "why": "User Access Administrator manages access, which isn't needed."
+    },
+    {
+     "text": "Contributor",
+     "why": "Contributor can make changes."
+    }
+   ],
+   "answer": 0,
+   "hint": "The auditor must view everything and change nothing. Which role grants no write access at all?",
+   "explain": "View only → Reader. Least privilege means no more access than the task needs.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-025",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure RBAC lets you define your own custom roles.",
+     "answer": true,
+     "why": "Learn: Azure provides built-in roles, and you can define your own."
+    },
+    {
+     "text": "A resource group is one of the scopes where RBAC can be applied.",
+     "answer": true,
+     "why": "Scopes: management group, subscription, resource group, resource."
+    },
+    {
+     "text": "Permissions granted at a subscription don't apply to resources inside it.",
+     "answer": false,
+     "why": "RBAC is hierarchical. Child scopes inherit permissions."
+    }
+   ],
+   "explain": "Built-in and custom roles; four scopes; inheritance downward.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-026",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A user has Reader on a resource group from one assignment and Contributor on the same group from another. What can the user do?",
+   "options": [
+    {
+     "text": "Read, as the strictest role wins",
+     "why": "There's no 'most restrictive wins' rule in the allow model."
+    },
+    {
+     "text": "Write, as the newest role wins",
+     "why": "Assignment age doesn't matter."
+    },
+    {
+     "text": "Read and write, as roles add up",
+     "why": "Correct. RBAC is an allow model; permissions from multiple assignments add up."
+    },
+    {
+     "text": "Nothing, as the roles conflict",
+     "why": "Roles don't cancel each other out."
+    }
+   ],
+   "answer": 2,
+   "hint": "Azure RBAC is an allow model. What happens to permissions from several assignments?",
+   "explain": "Allow model: assignments are additive.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-027",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A new engineer joins. The company wants them to get the same Azure access as other engineers, now and on resources added later, without per-person setup. What does Learn recommend?",
+   "options": [
+    {
+     "text": "Add the engineer to the RBAC group for engineers",
+     "why": "Correct. Adding them to the group gives the same access, including on new resources RBAC points at."
+    },
+    {
+     "text": "Give the engineer Owner on the subscription",
+     "why": "Owner breaks least privilege."
+    },
+    {
+     "text": "Create a custom role for each new engineer",
+     "why": "A role per person is the tedious approach RBAC avoids."
+    },
+    {
+     "text": "Share another engineer's account",
+     "why": "Sharing accounts breaks identity security."
+    }
+   ],
+   "answer": 0,
+   "hint": "Avoid per-person setup. Where would one assignment cover everyone in the same job?",
+   "explain": "Assign roles to groups; membership controls access.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-028",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A developer has Owner on an Azure SQL resource but still can't read rows in the app's customer table, which is controlled by the app. Why?",
+   "options": [
+    {
+     "text": "RBAC applies to virtual machines and nothing else",
+     "why": "RBAC applies to all Azure resources through Resource Manager."
+    },
+    {
+     "text": "The developer needs Reader instead of Owner",
+     "why": "Reader has fewer permissions, not more."
+    },
+    {
+     "text": "Owner can't manage any database resources",
+     "why": "Owner can manage the Azure resource; the app's data permissions are separate."
+    },
+    {
+     "text": "RBAC doesn't control app-level data access",
+     "why": "Correct. Learn: RBAC is enforced on actions through Resource Manager; application-level security is handled by the application."
+    }
+   ],
+   "answer": 3,
+   "explain": "RBAC controls management of Azure resources, not data access rules inside your app.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-029",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each RBAC assignment to its effect.",
+   "choices": [
+    "Manage everything in every subscription under the group",
+    "View every resource group and resource in the subscription",
+    "Change only that one resource"
+   ],
+   "items": [
+    {
+     "text": "Owner assigned at a management group",
+     "answer": 0,
+     "why": "Owner at the management group inherits down to all its subscriptions."
+    },
+    {
+     "text": "Reader assigned at a subscription",
+     "answer": 1,
+     "why": "Reader at the subscription can view everything within it."
+    },
+    {
+     "text": "Contributor assigned on a single VM",
+     "answer": 2,
+     "why": "The scope is one resource, so permissions apply only there."
+    }
+   ],
+   "hint": "Look at the scope first: how far down does each assignment reach?",
+   "explain": "Scope decides how far permissions reach; they inherit downward.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-030",
+   "unit": "U07",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A CISO says, “We'll stop trusting devices just because they're on the office network.” Which security model is this?",
+   "options": [
+    {
+     "text": "Shared responsibility",
+     "why": "Shared responsibility divides tasks between you and the provider."
+    },
+    {
+     "text": "Perimeter-based security",
+     "why": "Perimeter-based security trusts devices inside the network."
+    },
+    {
+     "text": "Zero Trust security",
+     "why": "Correct. Zero Trust grants access based on authentication rather than network location."
+    },
+    {
+     "text": "Consumption-based model",
+     "why": "The consumption model is about pricing."
+    }
+   ],
+   "answer": 2,
+   "explain": "Access by authentication, not location → Zero Trust.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-031",
+   "unit": "U07",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which THREE are the guiding principles of Zero Trust? (Select three.)",
+   "options": [
+    {
+     "text": "Verify explicitly",
+     "why": "Correct. Always authenticate and authorize on all available data points."
+    },
+    {
+     "text": "Assume breach",
+     "why": "Correct. Limit impact, segment access, use analytics."
+    },
+    {
+     "text": "Allow by default",
+     "why": "Zero Trust doesn't allow by default."
+    },
+    {
+     "text": "Use least privilege access",
+     "why": "Correct. Limit access with JIT/JEA and risk-based policies."
+    },
+    {
+     "text": "Trust the internal network",
+     "why": "Zero Trust doesn't trust the internal network by default."
+    }
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "hint": "Zero Trust never relies on location or on allowing by default. Remove those two.",
+   "explain": "Verify explicitly, least privilege, assume breach.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-032",
+   "unit": "U07",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Admins get elevated rights only for the hours they need them, and only the rights required for the task. Which Zero Trust principle does this apply?",
+   "options": [
+    {
+     "text": "Trust the network perimeter",
+     "why": "Perimeter trust is the old model Zero Trust replaces."
+    },
+    {
+     "text": "Use least privilege access",
+     "why": "Correct. JIT/JEA is how Learn describes least privilege access."
+    },
+    {
+     "text": "Assume breach and segment access",
+     "why": "Assume breach is about limiting impact and segmenting access."
+    },
+    {
+     "text": "Verify explicitly on every request",
+     "why": "Verify explicitly is about authenticating on all data points."
+    }
+   ],
+   "answer": 1,
+   "hint": "Limited hours and limited rights: which principle is about giving just enough?",
+   "explain": "JIT/JEA → least privilege.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-033",
+   "unit": "U07",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Zero Trust assumes breach at the outset.",
+     "answer": true,
+     "why": "Learn says Zero Trust assumes breach and verifies each request."
+    },
+    {
+     "text": "In Zero Trust, a device is trusted because it's inside the corporate network.",
+     "answer": false,
+     "why": "Zero Trust grants access based on authentication rather than location."
+    },
+    {
+     "text": "Using analytics to drive threat detection is part of the assume breach principle.",
+     "answer": true,
+     "why": "Learn lists analytics under assume breach."
+    }
+   ],
+   "hint": "Being on the company network isn't proof of anything in this model.",
+   "explain": "Assume breach, authenticate everyone, use analytics.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-034",
+   "unit": "U07",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A user signs in from an unmanaged laptop on a café's public Wi-Fi. Following Learn's Zero Trust example, what's the right approach?",
+   "options": [
+    {
+     "text": "Block every sign-in from outside the office network",
+     "why": "Zero Trust supports a mobile workforce; it doesn't block all remote access."
+    },
+    {
+     "text": "Allow everything because the password was correct",
+     "why": "A correct password alone isn't enough under verify explicitly."
+    },
+    {
+     "text": "Trust the laptop because it has signed in before",
+     "why": "Past use isn't a reason to trust without verification."
+    },
+    {
+     "text": "Decide per app based on identity, device and risk",
+     "why": "Correct. Zero Trust decisions are continuous and context-aware, based on identity, device state and risk."
+    }
+   ],
+   "answer": 3,
+   "hint": "Zero Trust neither allows everything nor blocks everything. What signals should it look at?",
+   "explain": "Context-aware decisions: allow, step up with MFA, or block.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-035",
+   "unit": "U08",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team adds DDoS protection and perimeter firewalls. Which defense-in-depth layer is this?",
+   "options": [
+    {
+     "text": "Data",
+     "why": "Data is about controlling access to and encrypting data."
+    },
+    {
+     "text": "Compute",
+     "why": "Compute secures VMs and endpoints."
+    },
+    {
+     "text": "Identity and access",
+     "why": "Identity and access covers SSO, MFA and auditing."
+    },
+    {
+     "text": "Perimeter",
+     "why": "Correct. The perimeter layer uses DDoS protection and perimeter firewalls."
+    }
+   ],
+   "answer": 3,
+   "explain": "DDoS + perimeter firewalls → perimeter layer.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-036",
+   "unit": "U08",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A network team configures subnets so resources can talk only where required and everything else is denied by default. Which layer is this?",
+   "options": [
+    {
+     "text": "Network",
+     "why": "Correct. The network layer limits communication between resources and denies by default."
+    },
+    {
+     "text": "Application",
+     "why": "Application focuses on secure code and secrets."
+    },
+    {
+     "text": "Physical security",
+     "why": "Physical security protects buildings and hardware."
+    },
+    {
+     "text": "Perimeter",
+     "why": "Perimeter handles DDoS and perimeter firewalls."
+    }
+   ],
+   "answer": 0,
+   "hint": "Limiting which resources can communicate, with deny by default. Subnets belong to which layer?",
+   "explain": "Deny by default, segment communication → network layer.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-037",
+   "unit": "U08",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each control to its defense-in-depth layer.",
+   "choices": [
+    "Identity and access",
+    "Compute",
+    "Application",
+    "Data"
+   ],
+   "items": [
+    {
+     "text": "Store app secrets in Azure Key Vault",
+     "answer": 2,
+     "why": "The application layer stores secrets securely."
+    },
+    {
+     "text": "Keep VMs patched and use endpoint protection",
+     "answer": 1,
+     "why": "The compute layer secures VMs and endpoints."
+    },
+    {
+     "text": "Encrypt customer records at rest and in transit",
+     "answer": 3,
+     "why": "The data layer protects data with encryption."
+    },
+    {
+     "text": "Use MFA and audit sign-in events",
+     "answer": 0,
+     "why": "The identity and access layer uses SSO, MFA and auditing."
+    }
+   ],
+   "hint": "Who gets in, the virtual machine, the code you write, or the stored information?",
+   "explain": "Each layer has its own controls; together they slow an attacker.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-038",
+   "unit": "U08",
+   "pool": "practice",
+   "type": "order",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Order the defense-in-depth layers from OUTERMOST to INNERMOST.",
+   "steps": [
+    "Physical security",
+    "Identity and access",
+    "Perimeter",
+    "Network",
+    "Compute",
+    "Application",
+    "Data"
+   ],
+   "hint": "Begin with the building's locks and finish with what everyone is trying to protect.",
+   "explain": "Physical → identity and access → perimeter → network → compute → application → data at the center.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-039",
+   "unit": "U08",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Defense-in-depth removes reliance on any single layer of protection.",
+     "answer": true,
+     "why": "If one layer is breached, the next is already in place."
+    },
+    {
+     "text": "Physical security is the innermost layer, closest to the data.",
+     "answer": false,
+     "why": "Physical security is the first, outermost line of defense. Data is at the center."
+    },
+    {
+     "text": "Defense-in-depth slows down an attack and provides alert information.",
+     "answer": true,
+     "why": "Learn says this."
+    },
+    {
+     "text": "Restricting inbound internet access is part of the data layer.",
+     "answer": false,
+     "why": "It's part of the network layer."
+    }
+   ],
+   "hint": "Each layer backs up the next. Which layer would an intruder meet first, and which last?",
+   "explain": "Layers back each other up; physical is outermost; network restricts inbound access.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-040",
+   "unit": "U09",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A developer has a database connection string hard-coded in the app's configuration file. Which Azure service should store it instead?",
+   "options": [
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor gives recommendations; it doesn't store secrets."
+    },
+    {
+     "text": "Azure DNS",
+     "why": "DNS resolves names."
+    },
+    {
+     "text": "Azure Queue Storage",
+     "why": "Queues store messages."
+    },
+    {
+     "text": "Azure Key Vault",
+     "why": "Correct. Key Vault securely stores secrets such as connection strings and passwords, instead of code or config files."
+    }
+   ],
+   "answer": 3,
+   "hint": "Connection strings are secrets. Which service is made to hold secrets?",
+   "explain": "Secrets, keys and certificates → Azure Key Vault.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-041",
+   "unit": "U09",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Encryption in transit protects data while it moves between services, apps and users.",
+     "answer": true,
+     "why": "That's Learn's definition."
+    },
+    {
+     "text": "Encryption at rest protects data stored in databases, disks and storage accounts.",
+     "answer": true,
+     "why": "That's Learn's definition."
+    },
+    {
+     "text": "A strong security posture usually needs only one of the two: at rest or in transit.",
+     "answer": false,
+     "why": "A strong posture generally includes both."
+    }
+   ],
+   "hint": "One protects stored information and the other protects moving information. Does having one replace the other?",
+   "explain": "Protect data both stored and moving.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-042",
+   "unit": "U09",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An app needs a password from Key Vault at runtime, and the security team doesn't want any credential stored in the app to reach Key Vault. What does Learn suggest?",
+   "options": [
+    {
+     "text": "Email the secret to the developers",
+     "why": "Emailing secrets spreads them, the opposite of secure management."
+    },
+    {
+     "text": "Store the Key Vault password in the app's config file",
+     "why": "That just moves a hard-coded credential into config."
+    },
+    {
+     "text": "Use a managed identity for the app to retrieve the secret",
+     "why": "Correct. Retrieving secrets at runtime with managed identities reduces hard-coded credentials."
+    },
+    {
+     "text": "Put the secret in a public blob",
+     "why": "A public blob exposes the secret."
+    }
+   ],
+   "answer": 2,
+   "explain": "Managed identities + Key Vault avoid hard-coded credentials.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-043",
+   "unit": "U09",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A compliance team wants better key hygiene for encryption keys. Which TWO practices does Learn describe? (Select two.)",
+   "options": [
+    {
+     "text": "Keep one key forever so nothing breaks",
+     "why": "Learn recommends rotating keys over time."
+    },
+    {
+     "text": "Separate who can view, use and rotate keys",
+     "why": "Correct. Separating duties reduces risk and supports compliance reporting."
+    },
+    {
+     "text": "Give every developer full access to keys",
+     "why": "Broad access breaks the control Learn recommends."
+    },
+    {
+     "text": "Rotate keys, with alerts before expiry",
+     "why": "Correct. Rotation policies and alerting help avoid service disruption."
+    }
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "hint": "Good key hygiene means keys don't live forever and no single person controls everything.",
+   "explain": "Control access, rotate, audit, and separate duties.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-044",
+   "unit": "U10",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A security team wants one service that shows its security posture, gives recommendations and raises alerts across Azure, on-premises and AWS. Which service fits?",
+   "options": [
+    {
+     "text": "Azure DNS with alias records",
+     "why": "DNS resolves names."
+    },
+    {
+     "text": "Microsoft Defender for Cloud",
+     "why": "Correct. Defender for Cloud is a posture management and threat protection service across cloud, on-premises, hybrid and multicloud."
+    },
+    {
+     "text": "Azure Advisor recommendations",
+     "why": "Advisor gives general recommendations; it isn't the threat protection service."
+    },
+    {
+     "text": "Azure Policy by itself",
+     "why": "Defender builds on Azure Policy, but Policy alone doesn't raise threat alerts."
+    }
+   ],
+   "answer": 1,
+   "hint": "Posture, recommendations and alerts, across several clouds. Look for the dedicated security service.",
+   "explain": "Security posture + threat protection across environments → Defender for Cloud.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-045",
+   "unit": "U10",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Defender for Cloud can protect resources in AWS and GCP.",
+     "answer": true,
+     "why": "Learn says so."
+    },
+    {
+     "text": "Defender for Cloud calculates a secure score from grouped recommendations.",
+     "answer": true,
+     "why": "Recommendations are grouped into security controls to calculate a secure score."
+    },
+    {
+     "text": "Defender for Cloud works only for Azure resources.",
+     "answer": false,
+     "why": "It also covers on-premises, hybrid and multicloud resources."
+    }
+   ],
+   "hint": "The service covers more than one cloud. Check the row that says otherwise.",
+   "explain": "Multicloud coverage and a secure score.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-046",
+   "unit": "U10",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company wants Defender for Cloud protection on its on-premises Windows servers. What does Learn say to do?",
+   "options": [
+    {
+     "text": "Nothing, because on-premises servers aren't covered",
+     "why": "Learn says non-Azure servers can be protected."
+    },
+    {
+     "text": "Use AzCopy to copy the servers into Azure",
+     "why": "AzCopy copies files, not servers."
+    },
+    {
+     "text": "Move every server into an Azure region first",
+     "why": "You don't need to migrate first."
+    },
+    {
+     "text": "Deploy Azure Arc and enable enhanced security",
+     "why": "Correct. To extend protection to on-premises machines, deploy Azure Arc and enable enhanced security features."
+    }
+   ],
+   "answer": 3,
+   "hint": "Servers outside Azure must be connected to it first. Which service does that?",
+   "explain": "On-premises protection → Azure Arc + Defender enhanced security.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-047",
+   "unit": "U10",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each Defender for Cloud activity to its pillar.",
+   "choices": [
+    "Continuously assess",
+    "Secure",
+    "Defend"
+   ],
+   "items": [
+    {
+     "text": "Generate a security alert with remediation steps when a threat is detected",
+     "answer": 2,
+     "why": "Alerts and threat protection are the defend pillar."
+    },
+    {
+     "text": "Run vulnerability assessment on VMs and SQL servers",
+     "answer": 0,
+     "why": "Vulnerability assessment is part of continuously assessing."
+    },
+    {
+     "text": "Harden resources with the Microsoft cloud security benchmark",
+     "answer": 1,
+     "why": "Hardening with MCSB is the secure pillar."
+    }
+   ],
+   "hint": "Know your state, harden what you have, or respond to threats?",
+   "explain": "Assess → Secure → Defend.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m5-048",
+   "unit": "U10",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Several security alerts fire across different VMs. The team wants to see the full story of one attack: where it started, which resources were affected and its impact. Which Defender for Cloud capability helps?",
+   "options": [
+    {
+     "text": "Just-in-time VM access on each VM",
+     "why": "JIT VM access reduces exposure; it doesn't correlate alerts."
+    },
+    {
+     "text": "Kill-chain analysis of related alerts",
+     "why": "Correct. Defender uses kill-chain analysis to automatically correlate related alerts and show the full attack story."
+    },
+    {
+     "text": "Azure DNS alias records for each VM",
+     "why": "Alias records are DNS features."
+    },
+    {
+     "text": "Moving logs to the blob archive tier",
+     "why": "Archive is a storage tier."
+    }
+   ],
+   "answer": 1,
+   "explain": "Correlate alerts into one attack story → kill-chain analysis.",
+   "origin": "lab500"
+  }
+ ]
+}

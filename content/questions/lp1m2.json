@@ -1,0 +1,1615 @@
+{
+ "module": "lp1m2",
+ "title": "Describe the benefits of using cloud services",
+ "questions": [
+  {
+   "id": "lp1m2-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A manager asks where to find the uptime guarantee for an Azure service the team plans to use. Where is it documented?",
+   "options": [
+    {
+     "text": "In the Azure Marketplace listing",
+     "why": "Marketplace listings describe third-party offers, not Azure's own uptime guarantees."
+    },
+    {
+     "text": "In the resource group name",
+     "why": "A resource group name is just a label for a container of resources."
+    },
+    {
+     "text": "In the service-level agreement (SLA)",
+     "why": "Correct. Azure's uptime guarantees, which depend on the service, are part of its SLAs."
+    },
+    {
+     "text": "In the Azure pricing calculator",
+     "why": "The pricing calculator estimates costs. It doesn't document uptime guarantees."
+    }
+   ],
+   "answer": 2,
+   "hint": "Uptime promises are formal commitments. Which document states what the provider agrees to deliver?",
+   "explain": "Uptime guarantees depend on the service and are part of the service-level agreements.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A developer's VM is too slow, so they increase it from 2 CPUs to 8 CPUs and add RAM. Which type of scaling is this?",
+   "options": [
+    {
+     "text": "Horizontal scaling out",
+     "why": "Scaling out adds more resources. Here the same VM got bigger."
+    },
+    {
+     "text": "Vertical scaling down",
+     "why": "Scaling down lowers CPU or RAM. Here they were increased."
+    },
+    {
+     "text": "Horizontal scaling in",
+     "why": "Scaling in removes resources."
+    },
+    {
+     "text": "Vertical scaling up",
+     "why": "Correct. Adding CPUs or RAM to an existing VM is vertical scaling up."
+    }
+   ],
+   "answer": 3,
+   "hint": "The number of VMs stays at one. Only its power changes, and in which direction?",
+   "explain": "Vertical = change the capabilities of a resource. More CPU/RAM = scale up.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-003",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "During a flash sale, a web shop goes from 3 web servers to 12 web servers. Which type of scaling is this?",
+   "options": [
+    {
+     "text": "Horizontal scaling",
+     "why": "Correct. Adding more VMs or containers is horizontal scaling (scaling out)."
+    },
+    {
+     "text": "Governance",
+     "why": "Governance is about standards and compliance, not adding servers."
+    },
+    {
+     "text": "Vertical scaling",
+     "why": "Vertical scaling would make the existing servers bigger instead of adding more."
+    },
+    {
+     "text": "Predictability",
+     "why": "Predictability is a separate cloud benefit, not a type of scaling."
+    }
+   ],
+   "answer": 0,
+   "hint": "The servers didn't get bigger. There are simply more of them.",
+   "explain": "Horizontal = change the number of resources. More servers = scale out.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-004",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An app was given a large VM, but monitoring shows it never uses more than 20% of the CPU. What should the team do to stop overpaying?",
+   "options": [
+    {
+     "text": "Scale out by adding more VMs",
+     "why": "Adding VMs would raise costs and the app doesn't need more capacity."
+    },
+    {
+     "text": "Move the app to a different subscription",
+     "why": "Changing the subscription doesn't change the VM size or its cost."
+    },
+    {
+     "text": "Request a higher SLA",
+     "why": "An SLA is about uptime, not about matching size to demand."
+    },
+    {
+     "text": "Scale down to a smaller VM size",
+     "why": "Correct. Learn: if you over-specified, you can vertically scale down by lowering CPU or RAM."
+    }
+   ],
+   "answer": 3,
+   "hint": "The VM is too powerful for its job. Which direction of vertical scaling saves money?",
+   "explain": "Scalability works both ways. Scaling down when you over-specified means you aren't overpaying.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-005",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Horizontal scaling can happen automatically or manually.",
+     "answer": true,
+     "why": "Learn says deployed resources can be scaled out or in either automatically or manually."
+    },
+    {
+     "text": "Scaling in means adding CPUs to a virtual machine.",
+     "answer": false,
+     "why": "Scaling in means removing resources. Adding CPUs is scaling up."
+    },
+    {
+     "text": "High availability focuses on keeping resources available regardless of disruptions or events.",
+     "answer": true,
+     "why": "That's how Learn defines high availability."
+    },
+    {
+     "text": "Every Azure service has the same uptime guarantee.",
+     "answer": false,
+     "why": "Uptime guarantees depend on the service."
+    }
+   ],
+   "hint": "\"In\" and \"out\" are about how many; \"up\" and \"down\" are about how big. Uptime promises differ by service.",
+   "explain": "Out/in changes the count; up/down changes the size; SLAs vary by service.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-006",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Traffic to a news site drops by 80% after an election. Which TWO actions are scalability actions that reduce cost? (Select two.)",
+   "options": [
+    {
+     "text": "Scale down a VM's CPU and RAM",
+     "why": "Correct. Lowering a resource's specification is scaling down, which lowers cost."
+    },
+    {
+     "text": "Add a second region for disaster recovery",
+     "why": "A second region adds resources. It improves reliability, but doesn't reduce cost."
+    },
+    {
+     "text": "Increase the SLA for the site",
+     "why": "An SLA describes uptime. It isn't a scaling action and doesn't cut cost."
+    },
+    {
+     "text": "Scale in by removing some VMs",
+     "why": "Correct. Removing resources when demand drops is scaling in, which lowers cost."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explain": "When demand falls, scale in (fewer resources) or scale down (smaller resources) and pay less.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-007",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each action to the scaling term it describes.",
+   "choices": [
+    "Scale up",
+    "Scale down",
+    "Scale out",
+    "Scale in"
+   ],
+   "items": [
+    {
+     "text": "Add more containers to handle a traffic spike",
+     "answer": 2,
+     "why": "More resources = scale out (horizontal)."
+    },
+    {
+     "text": "Lower the RAM of a VM that was over-specified",
+     "answer": 1,
+     "why": "Smaller resource = scale down (vertical)."
+    },
+    {
+     "text": "Give a database VM more CPUs",
+     "answer": 0,
+     "why": "Bigger resource = scale up (vertical)."
+    },
+    {
+     "text": "Remove VMs after a sale ends",
+     "answer": 3,
+     "why": "Fewer resources = scale in (horizontal)."
+    }
+   ],
+   "explain": "Vertical: up/down. Horizontal: out/in.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-008",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An architect is choosing services for an app that must stay online through disruptions. Which step does Learn say the architect needs to take?",
+   "options": [
+    {
+     "text": "Use vertical scaling, which removes the need for an SLA",
+     "why": "Scaling changes capacity. It doesn't replace availability guarantees."
+    },
+    {
+     "text": "Pick the cheapest service and add more VMs later",
+     "why": "Cost alone doesn't address availability, and adding VMs later doesn't tell you the service's guarantee."
+    },
+    {
+     "text": "Assume all Azure services have identical uptime",
+     "why": "Uptime guarantees depend on the service, so they aren't identical."
+    },
+    {
+     "text": "Account for each service's availability guarantees in its SLA",
+     "why": "Correct. Learn: when architecting, you need to account for service availability guarantees, which are part of the SLAs."
+    }
+   ],
+   "answer": 3,
+   "hint": "Uptime promises aren't the same for every service. Where would the architect look them up?",
+   "explain": "High availability planning starts with knowing each service's SLA.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-009",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Vertical scaling changes the number of resources.",
+     "answer": false,
+     "why": "Vertical scaling changes the capabilities (CPU, RAM) of a resource. Horizontal changes the number."
+    },
+    {
+     "text": "Because the cloud is consumption-based, reducing resources when demand drops reduces costs.",
+     "answer": true,
+     "why": "Learn says scaling down or in means you aren't overpaying."
+    },
+    {
+     "text": "Adding containers to meet demand is an example of horizontal scaling.",
+     "answer": true,
+     "why": "Learn gives adding VMs or containers as horizontal scaling examples."
+    },
+    {
+     "text": "Scaling up a VM adds more VM instances.",
+     "answer": false,
+     "why": "Scaling up makes one VM bigger. Adding instances is scaling out."
+    }
+   ],
+   "hint": "Vertical changes the power of one resource. Horizontal changes the count.",
+   "explain": "Horizontal = count, vertical = capability, and scaling down saves money.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-010",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An app's single VM is already the largest size the team can afford, but traffic keeps rising. Which approach can keep adding capacity?",
+   "options": [
+    {
+     "text": "Lower the SLA so fewer requests are served",
+     "why": "An SLA is a guarantee, not a setting that limits traffic."
+    },
+    {
+     "text": "Scale down to free CPU for other users",
+     "why": "Scaling down reduces capacity, which makes the problem worse."
+    },
+    {
+     "text": "Scale out by adding more VM instances",
+     "why": "Correct. Horizontal scaling adds more instances, so capacity grows without making one VM bigger."
+    },
+    {
+     "text": "Scale up again to a bigger VM size",
+     "why": "The team can't afford a bigger size, so scaling up again isn't an option."
+    }
+   ],
+   "answer": 2,
+   "explain": "When one resource can't get bigger, add more resources: scale out.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-011",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team lead says their new app is “reliable.” According to Learn, what should that mean?",
+   "options": [
+    {
+     "text": "Forecasting next month's cloud bill from usage data",
+     "why": "That's cost predictability."
+    },
+    {
+     "text": "Adjusting resources up and down to meet changes in demand",
+     "why": "That's scalability."
+    },
+    {
+     "text": "Managing resources from a web portal or command line",
+     "why": "That's management in the cloud (manageability)."
+    },
+    {
+     "text": "Recovering from failures and continuing to function",
+     "why": "Correct. That's Learn's definition of reliability."
+    }
+   ],
+   "answer": 3,
+   "hint": "Think about what happens after something breaks.",
+   "explain": "Reliability: recover from failures and continue to function.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-012",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Reliability is one of the pillars of which framework?",
+   "options": [
+    {
+     "text": "The shared responsibility model",
+     "why": "The shared responsibility model divides tasks between you and the provider. It doesn't have pillars."
+    },
+    {
+     "text": "The Azure capacity reservation model",
+     "why": "There's no framework with this name in Learn."
+    },
+    {
+     "text": "The Azure Well-Architected Framework",
+     "why": "Correct. Learn says reliability is one of the pillars of the Azure Well-Architected Framework."
+    },
+    {
+     "text": "The consumption-based pricing model",
+     "why": "The consumption-based model describes paying for what you use."
+    }
+   ],
+   "answer": 2,
+   "hint": "It's Microsoft's set of guidance pillars for designing good cloud solutions.",
+   "explain": "Reliability is a pillar of the Microsoft Azure Well-Architected Framework.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-013",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A finance manager wants an estimate of what a planned Azure deployment might cost before it's built. Which tool does this Learn unit mention?",
+   "options": [
+    {
+     "text": "Load balancing",
+     "why": "Load balancing spreads traffic. It doesn't estimate costs."
+    },
+    {
+     "text": "Autoscaling",
+     "why": "Autoscaling adds and removes resources. It doesn't estimate costs."
+    },
+    {
+     "text": "Azure Pricing Calculator",
+     "why": "Correct. Learn says you can use tools like the Azure Pricing Calculator to estimate potential cloud spend."
+    },
+    {
+     "text": "The Well-Architected Framework reliability pillar",
+     "why": "The reliability pillar is about recovering from failure, not estimating spend."
+    }
+   ],
+   "answer": 2,
+   "hint": "The estimate comes before deployment, so look for a tool built for planning costs.",
+   "explain": "Cost predictability: track usage, analyze trends, and estimate with the Pricing Calculator.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-014",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Predictability in the cloud can focus on performance or on cost.",
+     "answer": true,
+     "why": "Learn names both performance predictability and cost predictability."
+    },
+    {
+     "text": "Load balancing is listed as supporting cost predictability.",
+     "answer": false,
+     "why": "Load balancing supports performance predictability."
+    },
+    {
+     "text": "With the cloud, you can track resource use in real time.",
+     "answer": true,
+     "why": "This supports cost predictability."
+    }
+   ],
+   "explain": "Two kinds of predictability: performance (autoscale, load balancing, HA) and cost (tracking, analytics, calculator).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-015",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A natural disaster takes an entire Azure region offline. An app deployed across several regions keeps running. Which cloud benefit does this show?",
+   "options": [
+    {
+     "text": "Cost predictability from usage tracking",
+     "why": "Cost predictability is about forecasting spend, not surviving outages."
+    },
+    {
+     "text": "Reliability from decentralized design",
+     "why": "Correct. With resources in regions around the world, other regions keep running if one has a catastrophic event."
+    },
+    {
+     "text": "Vertical scaling of the app's VMs",
+     "why": "Vertical scaling makes a resource bigger. It doesn't survive a regional outage."
+    },
+    {
+     "text": "Management in the cloud through APIs",
+     "why": "Management in the cloud is about portals, CLI, APIs and PowerShell."
+    }
+   ],
+   "answer": 1,
+   "explain": "Decentralized, global design means one region's failure doesn't take everything down.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-016",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Most of a website's traffic hits one group of servers while others sit nearly idle. What does Learn say helps here?",
+   "options": [
+    {
+     "text": "The Azure Pricing Calculator",
+     "why": "The Pricing Calculator estimates costs. It doesn't move traffic."
+    },
+    {
+     "text": "Load balancing across the servers",
+     "why": "Correct. Learn: if traffic is heavily focused on one area, load balancing redirects some of the overload to less stressed areas."
+    },
+    {
+     "text": "Moving the app to a private cloud",
+     "why": "Changing the cloud model doesn't spread traffic across servers."
+    },
+    {
+     "text": "Scaling down the busy servers",
+     "why": "Scaling down the busy servers would make them slower."
+    }
+   ],
+   "answer": 1,
+   "hint": "Some servers are busy while others are idle. What spreads requests more evenly?",
+   "explain": "Load balancing supports performance predictability by spreading load.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-017",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each cloud feature to the benefit Learn lists it under.",
+   "choices": [
+    "Performance predictability",
+    "Cost predictability",
+    "Reliability"
+   ],
+   "items": [
+    {
+     "text": "Autoscaling adds resources when demand rises",
+     "answer": 0,
+     "why": "Autoscaling is listed under performance predictability."
+    },
+    {
+     "text": "Data analytics finds usage patterns to plan deployments",
+     "answer": 1,
+     "why": "Analytics on usage helps forecast spend."
+    },
+    {
+     "text": "Resources in many regions keep the app running if one region fails",
+     "answer": 2,
+     "why": "Decentralized design supports reliability."
+    },
+    {
+     "text": "Real-time tracking of resource use",
+     "answer": 1,
+     "why": "Tracking usage in real time supports cost predictability."
+    }
+   ],
+   "hint": "Group them by question: will it perform well, can I forecast the bill, or will it survive a failure?",
+   "explain": "Performance: autoscale, load balancing, HA. Cost: tracking, analytics, calculator. Reliability: decentralized design.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-018",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants both predictable performance and predictable cost for a new solution. What does Learn suggest building the solution around?",
+   "options": [
+    {
+     "text": "Manual monthly capacity reviews",
+     "why": "Manual reviews help, but Learn points to the Well-Architected Framework."
+    },
+    {
+     "text": "A private cloud in its own datacenter",
+     "why": "The cloud model doesn't by itself make performance or cost predictable."
+    },
+    {
+     "text": "A single large VM for the whole app",
+     "why": "One large VM is a single point of failure and doesn't make cost or performance predictable."
+    },
+    {
+     "text": "The Azure Well-Architected Framework",
+     "why": "Correct. Learn: deploy a solution built around the Well-Architected Framework and its cost and performance are predictable."
+    }
+   ],
+   "answer": 3,
+   "explain": "Both performance and cost predictability are heavily influenced by the Azure Well-Architected Framework.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-019",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In some cases, the cloud environment shifts to a different region automatically, with no action needed from you.",
+     "answer": true,
+     "why": "Learn says this can happen in some cases."
+    },
+    {
+     "text": "Reliability means a system never experiences failures.",
+     "answer": false,
+     "why": "Reliability is the ability to recover from failures and keep functioning, not never failing."
+    },
+    {
+     "text": "Autoscaling can scale back when demand drops.",
+     "answer": true,
+     "why": "Learn: autoscaling deploys more resources for demand and scales back when demand drops."
+    },
+    {
+     "text": "Cost predictability is achieved by turning off all monitoring.",
+     "answer": false,
+     "why": "Monitoring and tracking usage help you predict costs."
+    }
+   ],
+   "hint": "Reliable systems still face failures; they recover. Forecasting costs needs monitoring, not less of it.",
+   "explain": "Reliability is about recovery; predictability comes from autoscale and from monitoring your usage.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-020",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A CFO complains that cloud costs are hard to forecast. Which TWO practices from this Learn unit help with cost predictability? (Select two.)",
+   "options": [
+    {
+     "text": "Deploy the app in more regions",
+     "why": "More regions support reliability, not cost forecasting."
+    },
+    {
+     "text": "Track resource use in real time",
+     "why": "Correct. Real-time tracking of resource use is listed under cost predictability."
+    },
+    {
+     "text": "Apply data analytics to find usage patterns and trends",
+     "why": "Correct. Analytics on usage helps you plan resource deployments and predict future costs."
+    },
+    {
+     "text": "Add load balancing in front of the web servers",
+     "why": "Load balancing supports performance predictability."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "hint": "To forecast a bill, you need to see what is happening now and where it is heading.",
+   "explain": "Cost predictability: real-time tracking, efficient-use monitoring, analytics, and the Pricing Calculator.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-021",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A security team wants maximum control over the operating systems and installed software, including patching. Which cloud service type does Learn recommend?",
+   "options": [
+    {
+     "text": "Platform as a service (PaaS)",
+     "why": "PaaS handles patches and maintenance for you, so you have less control."
+    },
+    {
+     "text": "Infrastructure as a service (IaaS)",
+     "why": "Correct. IaaS provides physical resources but lets you manage the OS and installed software, including patches and maintenance."
+    },
+    {
+     "text": "Software as a service (SaaS)",
+     "why": "SaaS takes most of the work, and most control, away from you."
+    },
+    {
+     "text": "Any type gives the same control",
+     "why": "Control differs a lot between IaaS, PaaS and SaaS."
+    }
+   ],
+   "answer": 1,
+   "hint": "Patching the OS yourself is a duty that comes with control. Which type hands you the operating system?",
+   "explain": "Maximum security control = IaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-022",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A small company has no staff to patch servers and wants updates handled for them. Which cloud strategy does Learn suggest?",
+   "options": [
+    {
+     "text": "A larger virtual machine size",
+     "why": "VM size doesn't change who patches the VM."
+    },
+    {
+     "text": "An on-premises datacenter",
+     "why": "On-premises means the company patches everything itself."
+    },
+    {
+     "text": "PaaS or SaaS, which handle patching",
+     "why": "Correct. Learn: if you want patches and maintenance taken care of automatically, PaaS or SaaS may be best."
+    },
+    {
+     "text": "IaaS, because you patch the OS yourself",
+     "why": "In IaaS you are responsible for patching, which the company wants to avoid."
+    }
+   ],
+   "answer": 2,
+   "hint": "Nobody is available to patch. Which service types take that job away from you?",
+   "explain": "Automatic patches and maintenance → PaaS or SaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-023",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Cloud features support governance and compliance in both IaaS and SaaS deployments.",
+     "answer": true,
+     "why": "Learn opens the unit with this statement."
+    },
+    {
+     "text": "Cloud providers are typically well suited to handle distributed denial of service (DDoS) attacks.",
+     "answer": true,
+     "why": "Learn says this makes your network more robust and secure."
+    },
+    {
+     "text": "Templates make it harder to keep resources aligned with regulatory requirements.",
+     "answer": false,
+     "why": "Templates help ensure deployed resources meet technical standards and regulatory requirements."
+    }
+   ],
+   "hint": "Templates help you apply the same standard everywhere. Does that make compliance easier or harder?",
+   "explain": "Governance features apply across service types, and providers help defend against DDoS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-024",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company's regulations change, and 300 existing resources must be updated to the new standard. Which cloud governance capability from Learn helps most?",
+   "options": [
+    {
+     "text": "Increasing the SLA",
+     "why": "An SLA describes uptime, not compliance."
+    },
+    {
+     "text": "Waiting for the next hardware refresh",
+     "why": "Cloud resources don't depend on a hardware refresh."
+    },
+    {
+     "text": "Updating resources at scale using templates",
+     "why": "Correct. Learn: templates help meet standards, and as standards change you can update resources at scale."
+    },
+    {
+     "text": "Patching each VM by hand",
+     "why": "Manual changes on 300 resources are slow and error-prone. The cloud benefit is updating at scale."
+    }
+   ],
+   "answer": 2,
+   "hint": "Changing 300 resources one at a time is the problem. What lets you define the standard once and apply it widely?",
+   "explain": "Templates + updates at scale keep resources aligned as standards change.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-025",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An auditor wants to know which resources don't meet the company's security baseline and what to do about them. Which cloud feature from Learn does this?",
+   "options": [
+    {
+     "text": "The consumption-based model",
+     "why": "The consumption model is about paying for use."
+    },
+    {
+     "text": "Vertical scaling",
+     "why": "Scaling changes capacity, not compliance."
+    },
+    {
+     "text": "Cloud-based auditing",
+     "why": "Correct. Cloud-based auditing flags out-of-compliance resources and provides mitigation strategies."
+    },
+    {
+     "text": "Load balancing",
+     "why": "Load balancing spreads traffic. It doesn't check compliance."
+    }
+   ],
+   "answer": 2,
+   "explain": "Auditing flags resources that drift from your baseline and suggests how to fix them.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-026",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A CISO is preparing a cloud governance plan. Which TWO statements from Learn should go in it? (Select two.)",
+   "options": [
+    {
+     "text": "Patches may be applied automatically, depending on the model",
+     "why": "Correct. Learn says patches may be applied automatically depending on your operating model."
+    },
+    {
+     "text": "Cloud-based auditing deploys new resources automatically",
+     "why": "Auditing flags out-of-compliance resources. It doesn't deploy resources."
+    },
+    {
+     "text": "IaaS removes all security responsibility from the customer",
+     "why": "In IaaS you manage the OS and installed software, so you keep a lot of security responsibility."
+    },
+    {
+     "text": "Establishing good governance early keeps the cloud secure",
+     "why": "Correct. Learn ends the unit with this recommendation."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "One statement is about who applies updates; the other is about when to start governing.",
+   "explain": "Automatic patching depends on the model; early governance keeps things secure and managed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-027",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each need to the cloud feature or strategy from Learn.",
+   "choices": [
+    "Templates",
+    "Cloud-based auditing",
+    "IaaS",
+    "PaaS or SaaS"
+   ],
+   "items": [
+    {
+     "text": "Deploy every resource to the same technical standard",
+     "answer": 0,
+     "why": "Templates ensure resources meet standards."
+    },
+    {
+     "text": "Find resources out of compliance with the baseline",
+     "answer": 1,
+     "why": "Auditing flags drift and suggests mitigations."
+    },
+    {
+     "text": "Full control over OS patches and installed software",
+     "answer": 2,
+     "why": "IaaS gives maximum security control."
+    },
+    {
+     "text": "Have patches and maintenance done for you",
+     "answer": 3,
+     "why": "PaaS and SaaS handle patching automatically."
+    }
+   ],
+   "explain": "Templates deploy to standard; auditing finds drift; IaaS = control; PaaS/SaaS = less maintenance.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-028",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company is worried that a flood of malicious traffic could take its public website offline. What does Learn say about cloud providers and this threat?",
+   "options": [
+    {
+     "text": "Cloud providers are typically well suited to handle DDoS attacks",
+     "why": "Correct. Learn: cloud providers are typically well suited to handle distributed denial of service (DDoS) attacks."
+    },
+    {
+     "text": "Customers handle DDoS attacks by scaling up a single VM",
+     "why": "Making one VM bigger doesn't stop a DDoS attack."
+    },
+    {
+     "text": "DDoS attacks don't affect cloud-hosted websites",
+     "why": "Cloud websites can be targeted. The point is that providers are well equipped to handle it."
+    },
+    {
+     "text": "DDoS protection is a private cloud feature",
+     "why": "Learn says the opposite. Cloud providers' scale makes them well suited to handle DDoS."
+    }
+   ],
+   "answer": 0,
+   "hint": "Flooding a site with traffic is a capacity fight. Who has the larger network, one company or a global provider?",
+   "explain": "DDoS = distributed denial of service. Cloud providers are typically well suited to handle it.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-029",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Choosing IaaS means the cloud provider patches your guest operating system for you.",
+     "answer": false,
+     "why": "In IaaS you manage the OS and installed software, including patches."
+    },
+    {
+     "text": "Cloud-based auditing can provide mitigation strategies for out-of-compliance resources.",
+     "answer": true,
+     "why": "Learn says auditing flags non-compliant resources and provides mitigation strategies."
+    },
+    {
+     "text": "Automatic patching can help with both governance and security.",
+     "answer": true,
+     "why": "Learn says automatic patches and updates help with both."
+    },
+    {
+     "text": "Governance is only something to add after an app is in production.",
+     "answer": false,
+     "why": "Learn recommends establishing a good governance footprint early."
+    }
+   ],
+   "hint": "With IaaS, the guest operating system is yours. Governance works best when it starts on day one.",
+   "explain": "IaaS = you patch; auditing flags and suggests fixes; govern early.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-030",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Team A wants full control of OS hardening. Team B wants no patching work at all. According to Learn, which pair of choices fits?",
+   "options": [
+    {
+     "text": "Team A: IaaS · Team B: PaaS or SaaS",
+     "why": "Correct. IaaS gives maximum security control; PaaS or SaaS takes care of patches and maintenance."
+    },
+    {
+     "text": "Team A: PaaS · Team B: IaaS or SaaS",
+     "why": "PaaS doesn't give OS control, and IaaS gives Team B the most patching work."
+    },
+    {
+     "text": "Team A: SaaS · Team B: IaaS",
+     "why": "This is reversed. SaaS gives the least control and IaaS needs the most patching."
+    },
+    {
+     "text": "Team A: IaaS · Team B: IaaS",
+     "why": "Team B would be patching its own OS in IaaS."
+    }
+   ],
+   "answer": 0,
+   "explain": "Control → IaaS. Hands-off patching → PaaS or SaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-031",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin manages the company's Azure resources day to day. Which activity is an example of management IN the cloud?",
+   "options": [
+    {
+     "text": "Managing resources using PowerShell",
+     "why": "Correct. Management in the cloud is how you manage: web portal, CLI, APIs or PowerShell."
+    },
+    {
+     "text": "Receiving alerts based on configured metrics",
+     "why": "Alerts are management of the cloud."
+    },
+    {
+     "text": "Automatically replacing failing resources",
+     "why": "That's management of the cloud (what happens to resources)."
+    },
+    {
+     "text": "Automatically scaling resources",
+     "why": "Automatic scaling is management of the cloud."
+    }
+   ],
+   "answer": 0,
+   "hint": "\"In\" the cloud is about how a person interacts with resources. \"Of\" the cloud is what the platform does by itself.",
+   "explain": "IN the cloud = portal, CLI, APIs, PowerShell.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-032",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which TWO are ways to manage your cloud environment listed under management IN the cloud? (Select two.)",
+   "options": [
+    {
+     "text": "A web portal",
+     "why": "Correct. A web portal is listed."
+    },
+    {
+     "text": "APIs",
+     "why": "Correct. APIs are listed."
+    },
+    {
+     "text": "Service-level agreements",
+     "why": "SLAs describe uptime guarantees."
+    },
+    {
+     "text": "Region pairs",
+     "why": "Region pairs are a reliability feature, not a management interface."
+    }
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "hint": "Look for ways in which you, or your code, talk to Azure.",
+   "explain": "Portal, CLI, APIs and PowerShell.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-033",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An ops team wants every new environment set up identically without clicking through settings by hand. Which manageability feature fits?",
+   "options": [
+    {
+     "text": "Receive alerts when CPU usage is high",
+     "why": "Alerts tell you about performance. They don't build environments."
+    },
+    {
+     "text": "Deploy from a preconfigured template",
+     "why": "Correct. Learn: deploying from a preconfigured template removes the need for manual configuration."
+    },
+    {
+     "text": "Scale down the VMs to a smaller size",
+     "why": "Scaling down changes size, not how environments are created."
+    },
+    {
+     "text": "Put a load balancer in front of the VMs",
+     "why": "Load balancing spreads traffic."
+    }
+   ],
+   "answer": 1,
+   "hint": "They want the same result each time with no manual setup. What can be written once and reused?",
+   "explain": "Templates = consistent deployments with no manual configuration.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-034",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In the cloud, you can monitor the health of resources and automatically replace failing ones.",
+     "answer": true,
+     "why": "This is listed under management of the cloud."
+    },
+    {
+     "text": "Management in the cloud describes automatic scaling of resources.",
+     "answer": false,
+     "why": "Automatic scaling is management of the cloud. Management in the cloud is about the tools you use."
+    },
+    {
+     "text": "You can manage cloud resources by using a command line interface.",
+     "answer": true,
+     "why": "CLI is listed under management in the cloud."
+    }
+   ],
+   "hint": "Automatic scaling is something the cloud does for you. Is that \"of\" or \"in\"?",
+   "explain": "OF = what the cloud can do for resources; IN = tools you use.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-035",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A VM in a web tier fails at 3 a.m. Without anyone acting, a healthy replacement takes its place. Which manageability capability is this?",
+   "options": [
+    {
+     "text": "Management of the cloud (self-healing)",
+     "why": "Correct. Learn lists monitoring health and automatically replacing failing resources under management of the cloud."
+    },
+    {
+     "text": "Cost predictability from analytics",
+     "why": "Cost predictability is about forecasting spend."
+    },
+    {
+     "text": "Management in the cloud through APIs",
+     "why": "APIs are a way to manage. Here no one did anything, which points to automatic replacement."
+    },
+    {
+     "text": "Vertical scaling of the web tier",
+     "why": "Vertical scaling makes a resource bigger. It doesn't replace a failed one."
+    }
+   ],
+   "answer": 0,
+   "explain": "Self-healing (automatic replacement) is management of the cloud.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-036",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Classify each item as management OF the cloud or management IN the cloud.",
+   "choices": [
+    "Management of the cloud",
+    "Management in the cloud"
+   ],
+   "items": [
+    {
+     "text": "Get automatic alerts when a configured metric crosses a threshold",
+     "answer": 0,
+     "why": "Alerts on configured metrics are management of the cloud."
+    },
+    {
+     "text": "Run a PowerShell script to stop test VMs",
+     "answer": 1,
+     "why": "PowerShell is a tool you use to manage, so it's management in the cloud."
+    },
+    {
+     "text": "Resources scale automatically with demand",
+     "answer": 0,
+     "why": "Automatic scaling is management of the cloud."
+    },
+    {
+     "text": "Call an API from your own tool to list resources",
+     "answer": 1,
+     "why": "APIs are a way to manage, so they're management in the cloud."
+    }
+   ],
+   "hint": "Platform does it automatically: \"of\". You choose a tool to do it: \"in\".",
+   "explain": "OF: scale, templates, self-heal, alerts. IN: portal, CLI, APIs, PowerShell.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-037",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Learn's example ops team deploys from templates, monitors health in the portal and automates recurring tasks with CLI or PowerShell scripts. What two results does Learn say this combination gives?",
+   "options": [
+    {
+     "text": "Less manual effort and consistent configurations",
+     "why": "Correct. Learn: the combination reduces manual effort and helps maintain consistent configurations."
+    },
+    {
+     "text": "No further need for monitoring or alerts",
+     "why": "The example includes monitoring health, so monitoring is still used."
+    },
+    {
+     "text": "Physical access to the provider's datacenter racks",
+     "why": "Customers never get physical access to cloud datacenters."
+    },
+    {
+     "text": "Lower SLAs for the apps and higher monthly costs",
+     "why": "Nothing in the example lowers SLAs or raises costs."
+    }
+   ],
+   "answer": 0,
+   "hint": "Templates and scripts remove repeated clicking. What does that save people, and how alike do the environments become?",
+   "explain": "Templates + portal monitoring + scripted automation = less manual work and consistent configs.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-038",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An engineer says, “Our cloud is manageable because we can use the portal, the CLI and PowerShell.” Which type of manageability is that, and what is the other type?",
+   "options": [
+    {
+     "text": "Governance. The other type is compliance",
+     "why": "Governance and compliance are covered in a different unit. They aren't the two types of manageability."
+    },
+    {
+     "text": "Management in the cloud. The other type is management of the cloud (scaling, templates, health, alerts)",
+     "why": "Correct. Portal, CLI, PowerShell and APIs are management in the cloud. Management of the cloud covers scaling, templates, health monitoring and alerts."
+    },
+    {
+     "text": "Management of the cloud. The other type is management in the cloud (portal and CLI)",
+     "why": "It's reversed. The portal, CLI and PowerShell are management in the cloud."
+    },
+    {
+     "text": "Reliability. The other type is predictability",
+     "why": "Reliability and predictability are separate benefits, not types of manageability."
+    }
+   ],
+   "answer": 1,
+   "hint": "Tools people use are one half of manageability. The other half is what the platform handles automatically.",
+   "explain": "Two manageability types: of the cloud (what the cloud does) and in the cloud (how you manage it).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-039",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Automatic alerts based on configured metrics help you know about performance in real time.",
+     "answer": true,
+     "why": "Learn: you receive automatic alerts so you're aware of performance in real time."
+    },
+    {
+     "text": "Management in the cloud requires a graphical portal and can't be scripted.",
+     "answer": false,
+     "why": "You can use the CLI, APIs or PowerShell, which can all be scripted."
+    },
+    {
+     "text": "Deploying from a template still requires configuring each setting by hand.",
+     "answer": false,
+     "why": "Templates remove the need for manual configuration."
+    },
+    {
+     "text": "Automating recurring tasks with scripts helps maintain consistent configurations.",
+     "answer": true,
+     "why": "Learn says this reduces manual effort and keeps configurations consistent."
+    }
+   ],
+   "explain": "Alerts in real time; manage by portal, CLI, APIs or PowerShell; templates avoid manual setup.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-040",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants its cloud resources to look after themselves as much as possible. Which THREE capabilities are listed under management OF the cloud? (Select three.)",
+   "options": [
+    {
+     "text": "Automatically scale resources based on need",
+     "why": "Correct. Automatic scaling is management of the cloud."
+    },
+    {
+     "text": "Manage resources through a web portal",
+     "why": "A web portal is a way to manage, so it's management in the cloud."
+    },
+    {
+     "text": "Automatically replace failing resources",
+     "why": "Correct. Health monitoring with automatic replacement is management of the cloud."
+    },
+    {
+     "text": "Get automatic alerts on configured metrics",
+     "why": "Correct. Automatic alerts on configured metrics are management of the cloud."
+    },
+    {
+     "text": "Write and run scripts with Azure PowerShell",
+     "why": "PowerShell is a management tool, so it's management in the cloud."
+    }
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explain": "Management OF the cloud: scale, templates, self-healing, alerts.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-041",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A development environment is used only during business hours. Which sustainability practice does Learn give as an example for this?",
+   "options": [
+    {
+     "text": "Run it 24×7 so it's ready whenever needed",
+     "why": "Running all the time wastes resources outside business hours."
+    },
+    {
+     "text": "Move it to a larger VM size for speed",
+     "why": "A larger VM uses more resources, not fewer."
+    },
+    {
+     "text": "Shut it down overnight and on weekends",
+     "why": "Correct. This is Learn's example: shut the environment down overnight and on weekends."
+    },
+    {
+     "text": "Copy it to a second region for safety",
+     "why": "A second copy doubles consumption."
+    }
+   ],
+   "answer": 2,
+   "hint": "Nobody uses it at night. What's the simplest way to stop using energy then?",
+   "explain": "Turning off resources that aren't in use reduces unnecessary consumption.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-042",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A sustainability officer asks why moving from many small on-premises server rooms to a large cloud provider can improve resource utilization. What reason does Learn give?",
+   "options": [
+    {
+     "text": "Each server has its own generator",
+     "why": "Cloud servers share the provider's datacenter power. Learn's reason is scale, not per-server generators."
+    },
+    {
+     "text": "They operate at a very large scale",
+     "why": "Correct. Learn: providers operate at large scale, which can improve utilization compared to many isolated on-premises environments."
+    },
+    {
+     "text": "They run their services without servers",
+     "why": "Cloud providers run huge numbers of servers."
+    },
+    {
+     "text": "They charge one fixed price for all",
+     "why": "Cloud pricing is consumption-based, and pricing isn't the reason for better utilization."
+    }
+   ],
+   "answer": 1,
+   "hint": "Think about how many customers share a big provider's infrastructure.",
+   "explain": "Large scale can improve utilization versus many isolated datacenters.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-043",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which TWO practices does Learn list as supporting sustainability and cost efficiency? (Select two.)",
+   "options": [
+    {
+     "text": "Leaving test VMs running just in case",
+     "why": "Idle running resources are waste."
+    },
+    {
+     "text": "Overprovisioning everything to be safe",
+     "why": "Learn recommends reducing overprovisioning, not adding it."
+    },
+    {
+     "text": "Deallocating resources not in use",
+     "why": "Correct. Turning off or deallocating unused resources is listed."
+    },
+    {
+     "text": "Scaling down when demand decreases",
+     "why": "Correct. Scaling down when demand drops is listed."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "hint": "Both practices reduce capacity that nobody is using.",
+   "explain": "Scale down, turn off idle resources, choose efficient configs, and monitor usage.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-044",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team moved to Azure but kept every VM at the size it had on-premises, running all day. Their manager asks why they haven't seen sustainability gains. What does Learn say?",
+   "options": [
+    {
+     "text": "Gains come when teams actively optimize how resources are used",
+     "why": "Correct. Learn: cloud computing can support sustainability when teams actively optimize deployment and use."
+    },
+    {
+     "text": "Sustainability is decided by the region chosen, not by usage",
+     "why": "Learn doesn't limit sustainability to region choice. It focuses on practices like right-sizing and turning off idle resources."
+    },
+    {
+     "text": "The cloud is sustainable by default, so gains will appear over time",
+     "why": "Learn says the opposite. Gains come from active optimization, not automatically."
+    },
+    {
+     "text": "SaaS services are sustainable, but IaaS services can't be",
+     "why": "Learn doesn't restrict sustainability to one service type."
+    }
+   ],
+   "answer": 0,
+   "explain": "Moving to the cloud isn't enough. Right-size, automate, monitor and optimize.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-045",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A new cloud team asks for a one-line summary of the operational habits that make cloud use sustainable. Which list matches Learn?",
+   "options": [
+    {
+     "text": "Buy capacity early, keep it running, review yearly",
+     "why": "Buying early and leaving resources running leads to idle capacity."
+    },
+    {
+     "text": "Move every workload to the largest region",
+     "why": "Region size isn't one of the habits."
+    },
+    {
+     "text": "Right-size, automate, monitor and continuously optimize",
+     "why": "Correct. Learn: sustainability is tied to good habits: right-size, automate, monitor, and continuously optimize."
+    },
+    {
+     "text": "Overprovision, replicate, archive and forget",
+     "why": "Overprovisioning and forgotten resources are the waste Learn warns about."
+    }
+   ],
+   "answer": 2,
+   "explain": "Learn: right-size, automate, monitor, and continuously optimize.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-046",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each action to the sustainability habit it shows.",
+   "choices": [
+    "Right-size",
+    "Automate",
+    "Monitor"
+   ],
+   "items": [
+    {
+     "text": "Pick a smaller VM size that still meets the app's needs",
+     "answer": 0,
+     "why": "Choosing efficient configurations to avoid overprovisioning is right-sizing."
+    },
+    {
+     "text": "Schedule test VMs to shut down every night",
+     "answer": 1,
+     "why": "An automatic shutdown schedule is automation."
+    },
+    {
+     "text": "Use governance and monitoring to track usage trends",
+     "answer": 2,
+     "why": "Tracking usage trends over time is monitoring."
+    }
+   ],
+   "explain": "Right-size the resources, automate shutdowns, monitor usage trends.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-047",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "In Azure, matching deployed resources to actual demand reduces waste.",
+     "answer": true,
+     "why": "Learn says this directly."
+    },
+    {
+     "text": "Sustainability practices in the cloud usually raise costs.",
+     "answer": false,
+     "why": "Learn lists these practices as supporting both sustainability and cost efficiency."
+    },
+    {
+     "text": "Governance and monitoring can help optimize deployments over time.",
+     "answer": true,
+     "why": "Using governance and monitoring to track usage trends is a listed practice."
+    },
+    {
+     "text": "Deallocating unused resources reduces sustainability.",
+     "answer": false,
+     "why": "Turning off or deallocating unused resources is a sustainability practice."
+    }
+   ],
+   "hint": "Using less also costs less. Check which rows claim the opposite.",
+   "explain": "Sustainable habits and cost-efficient habits are the same habits.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-048",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants one change that improves both its sustainability and its cloud bill. Which choice fits Learn's guidance best?",
+   "options": [
+    {
+     "text": "Choose efficient services to cut overprovisioning",
+     "why": "Correct. Choosing efficient services and configurations to reduce overprovisioning supports sustainability and cost efficiency."
+    },
+    {
+     "text": "Disable monitoring to save on resources",
+     "why": "Learn recommends using monitoring to track usage and optimize."
+    },
+    {
+     "text": "Buy extra capacity early to avoid shortfalls",
+     "why": "Buying capacity in advance causes overprovisioning, which Learn advises against."
+    },
+    {
+     "text": "Run a second copy of every environment",
+     "why": "A second copy of everything doubles consumption."
+    }
+   ],
+   "answer": 0,
+   "hint": "One change should cut both waste and spending. Which option reduces unused capacity?",
+   "explain": "Reducing overprovisioning helps the planet and the budget.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-049",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An auditor reviews a team's cloud habits for sustainability. Which TWO findings match Learn's recommended practices? (Select two.)",
+   "options": [
+    {
+     "text": "Usage trends are reviewed monthly and deployments are adjusted",
+     "why": "Correct. Monitoring usage trends and continuously optimizing is recommended."
+    },
+    {
+     "text": "All environments are sized for the busiest day of the year",
+     "why": "Sizing everything for the peak is overprovisioning."
+    },
+    {
+     "text": "Idle VMs are deallocated at the end of each project",
+     "why": "Correct. Turning off or deallocating unused resources is recommended."
+    },
+    {
+     "text": "Dev environments run all weekend in case someone logs in",
+     "why": "Running dev environments at weekends is the unnecessary consumption Learn's example avoids."
+    }
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "hint": "Look for habits that match capacity to real need, rather than to the busiest day.",
+   "explain": "Deallocate idle resources and keep optimizing from usage data.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp1m2-050",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Traffic on a learning platform falls sharply after exam season ends. What is the sustainability-aligned response from Learn?",
+   "options": [
+    {
+     "text": "Move the platform to a bigger region",
+     "why": "Region size has nothing to do with reducing consumption."
+    },
+    {
+     "text": "Keep resources at peak size until next year",
+     "why": "Keeping peak-sized resources wastes energy and money."
+    },
+    {
+     "text": "Add more VMs to be safe",
+     "why": "Adding VMs increases consumption when demand is falling."
+    },
+    {
+     "text": "Scale resources down as demand decreases",
+     "why": "Correct. Scaling resources down when demand decreases is a listed sustainability practice."
+    }
+   ],
+   "answer": 3,
+   "hint": "The exam season is over and fewer people use the platform. What should happen to capacity?",
+   "explain": "Scale down when demand falls. It's sustainable and cost-efficient.",
+   "origin": "lab500"
+  }
+ ]
+}

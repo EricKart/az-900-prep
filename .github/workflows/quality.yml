@@ -1,0 +1,79 @@
+name: quality
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "30 3 * * 1" # weekly link check, Monday 09:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  content:
+    name: Content gates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch main for the stable-id check
+        run: git fetch origin main || true
+      - name: Question, mock, lesson, lab and brand gates
+        run: node tools/check.mjs --report
+      - name: Generated files are up to date
+        run: |
+          node tools/build-md.mjs
+          git diff --exit-code -- practice/ guides/coverage.md || (echo "::error::Run 'npm run build:md' and commit the result" && exit 1)
+
+  lint:
+    name: Markdown and spelling
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: "**/*.md"
+      - uses: codespell-project/actions-codespell@v2
+
+  links:
+    name: Links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --config lychee.toml "**/*.md" course.json
+          fail: true
+
+  secrets:
+    name: Secrets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Gitleaks (full history)
+        run: |
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.24.3/gitleaks_8.24.3_linux_x64.tar.gz | tar xz gitleaks
+          ./gitleaks detect --source . --redact -v
+
+  labs:
+    name: Lab scripts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ShellCheck
+        run: find labs -name '*.sh' -print0 | xargs -0 -r shellcheck -S warning
+      - name: PSScriptAnalyzer
+        shell: pwsh
+        run: |
+          $files = Get-ChildItem labs -Recurse -Filter *.ps1
+          $issues = $files | ForEach-Object { Invoke-ScriptAnalyzer -Path $_.FullName -Severity Error,Warning -ExcludeRule PSAvoidUsingWriteHost }
+          $issues | Format-Table -AutoSize
+          if ($issues) { exit 1 }

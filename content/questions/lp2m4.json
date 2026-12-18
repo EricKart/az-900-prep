@@ -1,0 +1,1272 @@
+{
+ "module": "lp2m4",
+ "title": "Describe Azure storage services",
+ "questions": [
+  {
+   "id": "lp2m4-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin tries to create a storage account named “Contoso-Data”. Why is the name rejected?",
+   "options": [
+    {
+     "text": "The name doesn't start with “azure”",
+     "why": "There's no prefix rule."
+    },
+    {
+     "text": "Capitals and hyphens aren't allowed",
+     "why": "Correct. Storage account names use numbers and lowercase letters only, so capitals and hyphens aren't allowed."
+    },
+    {
+     "text": "The name is shorter than 24 characters",
+     "why": "Names can be 3 to 24 characters, so being shorter than 24 is fine."
+    },
+    {
+     "text": "The name doesn't include the region",
+     "why": "Region isn't part of the name rules."
+    }
+   ],
+   "answer": 1,
+   "hint": "Check which characters the name may contain. Length is not the problem here.",
+   "explain": "3–24 characters, lowercase letters and numbers, unique within Azure.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-002",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team needs one storage account for blobs, file shares, queues and tables. Which account type does Learn recommend for most scenarios?",
+   "options": [
+    {
+     "text": "Standard general-purpose v2",
+     "why": "Correct. Standard general-purpose v2 supports Blob, Queue, Table and Files and is recommended for most scenarios."
+    },
+    {
+     "text": "Premium page blobs account",
+     "why": "Premium page blobs support page blobs only."
+    },
+    {
+     "text": "Premium file shares account",
+     "why": "Premium file shares support Azure Files only."
+    },
+    {
+     "text": "Premium block blobs account",
+     "why": "Premium block blobs support block and append blobs only."
+    }
+   ],
+   "answer": 0,
+   "explain": "Most scenarios → Standard general-purpose v2.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-003",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Every storage account name must be unique within Azure.",
+     "answer": true,
+     "why": "This gives every account a unique, accessible namespace."
+    },
+    {
+     "text": "Storage account data can be accessed over HTTP or HTTPS from anywhere in the world.",
+     "answer": true,
+     "why": "Learn says so."
+    },
+    {
+     "text": "Premium page blob accounts support all six redundancy options.",
+     "answer": false,
+     "why": "Premium page blobs support LRS only."
+    }
+   ],
+   "hint": "Premium account types support fewer copies options than Standard.",
+   "explain": "Unique names, global HTTP/HTTPS access, and redundancy depends on account type.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-004",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A developer has a storage account named “salesdata01”. What is its Queue Storage endpoint?",
+   "options": [
+    {
+     "text": "`https://queue.salesdata01.core.windows.net`",
+     "why": "The account name comes first, then the service."
+    },
+    {
+     "text": "`https://salesdata01.core.windows.net/queue`",
+     "why": "The service is part of the host name, not the path."
+    },
+    {
+     "text": "`https://salesdata01.dfs.core.windows.net`",
+     "why": "dfs is the Data Lake Storage Gen2 endpoint."
+    },
+    {
+     "text": "`https://salesdata01.queue.core.windows.net`",
+     "why": "Correct. The format is `https://<account-name>.queue.core.windows.net`."
+    }
+   ],
+   "answer": 3,
+   "hint": "The account name comes first, then the service, then the common Azure ending.",
+   "explain": "Endpoint = account name + service (blob, dfs, file, queue, table) + .core.windows.net.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-005",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An app needs file shares that support both SMB and NFS with high performance. Which storage account type fits?",
+   "options": [
+    {
+     "text": "Premium block blobs",
+     "why": "Block blobs aren't file shares."
+    },
+    {
+     "text": "Premium file shares",
+     "why": "Correct. Learn: use premium file shares for a storage account that supports both SMB and NFS file shares."
+    },
+    {
+     "text": "Standard general-purpose v2",
+     "why": "Learn says to use premium file shares if you want NFS support in Azure Files."
+    },
+    {
+     "text": "Premium page blobs",
+     "why": "Page blobs aren't file shares."
+    }
+   ],
+   "answer": 1,
+   "hint": "SMB and NFS are protocols for one kind of storage, and \"high performance\" tells you the tier.",
+   "explain": "SMB + NFS file shares → premium file shares.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-006",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each Azure Storage service to its endpoint subdomain.",
+   "choices": [
+    "blob",
+    "dfs",
+    "file",
+    "table"
+   ],
+   "items": [
+    {
+     "text": "Data Lake Storage Gen2",
+     "answer": 1,
+     "why": "Data Lake Storage Gen2 uses dfs.core.windows.net."
+    },
+    {
+     "text": "Azure Files",
+     "answer": 2,
+     "why": "Azure Files uses file.core.windows.net."
+    },
+    {
+     "text": "Blob Storage",
+     "answer": 0,
+     "why": "Blob Storage uses blob.core.windows.net."
+    },
+    {
+     "text": "Table Storage",
+     "answer": 3,
+     "why": "Table Storage uses table.core.windows.net."
+    }
+   ],
+   "explain": "blob, dfs, file, queue, table — each prefixed with the account name.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-007",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An IoT app writes millions of small objects and needs consistently low storage latency. Its architect also wants zone redundancy. Which choice fits?",
+   "options": [
+    {
+     "text": "Standard general-purpose v2 with archive tier",
+     "why": "Archive is for rarely accessed data, the opposite of this workload."
+    },
+    {
+     "text": "Premium block blobs with ZRS",
+     "why": "Correct. Premium block blobs suit high transaction rates, smaller objects and low latency, and support LRS or ZRS."
+    },
+    {
+     "text": "Premium page blobs with ZRS",
+     "why": "Premium page blobs support LRS only."
+    },
+    {
+     "text": "Premium file shares with GRS",
+     "why": "Premium file shares are for file shares and support LRS or ZRS, not GRS."
+    }
+   ],
+   "answer": 1,
+   "hint": "Millions of small objects with low latency: choose the blob kind, then check the account supports copies across zones.",
+   "explain": "High transactions + small objects + low latency → premium block blobs (LRS/ZRS).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-008",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A test environment needs the lowest-cost storage redundancy. Which option fits?",
+   "options": [
+    {
+     "text": "Geo-zone-redundant storage (GZRS)",
+     "why": "GZRS replicates across zones and to another region, so it costs more."
+    },
+    {
+     "text": "Read-access geo-redundant storage (RA-GRS)",
+     "why": "RA-GRS adds a secondary region and read access."
+    },
+    {
+     "text": "Locally redundant storage (LRS)",
+     "why": "Correct. LRS is the lowest-cost option."
+    },
+    {
+     "text": "Zone-redundant storage (ZRS)",
+     "why": "ZRS spreads copies across three zones, costing more than LRS."
+    }
+   ],
+   "answer": 2,
+   "hint": "Fewer copies in fewer places cost less. Which option stays in a single datacenter?",
+   "explain": "Cheapest → LRS (three copies in one datacenter).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-009",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "How many copies of data does Azure Storage always keep in the primary region?",
+   "options": [
+    {
+     "text": "Two",
+     "why": "There are always three copies, not two."
+    },
+    {
+     "text": "Three",
+     "why": "Correct. Data is always replicated three times in the primary region."
+    },
+    {
+     "text": "One",
+     "why": "There are always three copies, not one."
+    },
+    {
+     "text": "Twelve",
+     "why": "There are three copies in the primary region, not twelve."
+    }
+   ],
+   "answer": 1,
+   "explain": "Primary region: always three copies (LRS or ZRS).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-010",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "ZRS replicates data across three availability zones in the primary region.",
+     "answer": true,
+     "why": "That's how Learn defines ZRS."
+    },
+    {
+     "text": "With GRS, you can read the secondary region's data at any time by default.",
+     "answer": false,
+     "why": "Secondary-region data isn't readable unless failover occurs. Read access needs RA-GRS."
+    },
+    {
+     "text": "LRS keeps all three copies within a single datacenter.",
+     "answer": true,
+     "why": "That's why a datacenter-level disaster can still cause data loss."
+    }
+   ],
+   "explain": "ZRS = three zones; GRS secondary not readable by default; LRS = one datacenter.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-011",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company must keep data in its country but wants it to stay readable and writable if one datacenter zone goes down. Which option does Microsoft recommend?",
+   "options": [
+    {
+     "text": "Geo-redundant storage (GRS)",
+     "why": "GRS copies data to a paired secondary region, outside the zone-only design asked for."
+    },
+    {
+     "text": "Locally redundant storage (LRS)",
+     "why": "LRS keeps everything in one datacenter, so a datacenter problem affects all copies."
+    },
+    {
+     "text": "Zone-redundant storage (ZRS)",
+     "why": "Correct. Microsoft recommends ZRS for high availability in-region and for keeping replication within a country or region."
+    },
+    {
+     "text": "Archive tier",
+     "why": "Archive is an access tier, not redundancy."
+    }
+   ],
+   "answer": 2,
+   "hint": "Data must stay in the country, so avoid a second region. Which option survives losing one zone?",
+   "explain": "In-region HA, stay in country → ZRS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-012",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An app uses GRS. The team wants to read data from the secondary region even before any failover. What should they change to?",
+   "options": [
+    {
+     "text": "LRS",
+     "why": "LRS has no secondary region."
+    },
+    {
+     "text": "RA-GRS",
+     "why": "Correct. Read-access geo-redundant storage lets you read secondary-region data before failover."
+    },
+    {
+     "text": "Premium page blobs",
+     "why": "Page blobs are an account type, and support LRS only."
+    },
+    {
+     "text": "ZRS",
+     "why": "ZRS has no secondary region."
+    }
+   ],
+   "answer": 1,
+   "hint": "Same protection as today, plus permission to read the second region.",
+   "explain": "Read the secondary before failover → add read access: RA-GRS or RA-GZRS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-013",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each redundancy option to how it stores data.",
+   "choices": [
+    "LRS",
+    "ZRS",
+    "GRS",
+    "GZRS"
+   ],
+   "items": [
+    {
+     "text": "Three copies in one datacenter, nothing in a second region",
+     "answer": 0,
+     "why": "LRS: three copies in one datacenter."
+    },
+    {
+     "text": "Three zones in the primary region, then LRS in the paired region",
+     "answer": 3,
+     "why": "GZRS: ZRS primary + LRS secondary."
+    },
+    {
+     "text": "LRS in the primary region and LRS in the paired region",
+     "answer": 2,
+     "why": "GRS uses LRS in both regions."
+    },
+    {
+     "text": "Three zones in the primary region, no secondary region",
+     "answer": 1,
+     "why": "ZRS: three zones, primary region only."
+    }
+   ],
+   "hint": "Two questions per option: is the primary spread over zones, and is there a second region?",
+   "explain": "LRS → ZRS → GRS → GZRS, adding zones and/or a second region.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-014",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A primary region suffers a disaster and can't be recovered. The storage account used GRS. What risk does Learn describe?",
+   "options": [
+    {
+     "text": "No data can be lost, because replication is synchronous to both regions",
+     "why": "Only the primary-region copies are synchronous. The secondary is asynchronous."
+    },
+    {
+     "text": "The secondary region has no copy of the data",
+     "why": "GRS does keep copies in the secondary region."
+    },
+    {
+     "text": "Recent writes may be lost, because replication to the secondary is asynchronous",
+     "why": "Correct. Replication to the secondary is asynchronous; the gap (RPO) means recent writes may be lost."
+    },
+    {
+     "text": "Data loss is covered by an SLA on replication time",
+     "why": "Learn: there's currently no SLA on how long replication to the secondary takes."
+    }
+   ],
+   "answer": 2,
+   "hint": "Data reaches the second region with a delay. What about changes from the last few minutes?",
+   "explain": "RPO typically < 15 minutes, no SLA, so some recent data can be lost.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-015",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "GZRS is designed to provide at least 16 nines of durability over a year.",
+     "answer": true,
+     "why": "Learn gives at least 16 nines for GZRS (and GRS)."
+    },
+    {
+     "text": "Azure Storage guarantees by SLA that secondary-region replication finishes within 15 minutes.",
+     "answer": false,
+     "why": "RPO is typically under 15 minutes, but there's no SLA on replication time."
+    },
+    {
+     "text": "You choose the secondary region yourself when using GRS.",
+     "answer": false,
+     "why": "You choose the primary; Azure assigns the paired secondary region."
+    },
+    {
+     "text": "Data in the secondary region may not be up to date when you read it with RA-GZRS.",
+     "answer": true,
+     "why": "Because of RPO, secondary data may lag behind."
+    }
+   ],
+   "hint": "Microsoft picks the paired region, and there's no promise about how quickly copies arrive there.",
+   "explain": "16 nines for geo options; no replication SLA; Azure picks the pair; secondary can lag.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-016",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A bank wants its storage to survive a zone failure AND a regional disaster, and to read data in the secondary region during an outage before failing over. Which TWO statements are true? (Select two.)",
+   "options": [
+    {
+     "text": "LRS keeps a copy in the paired region",
+     "why": "LRS keeps all copies in one datacenter in the primary region."
+    },
+    {
+     "text": "ZRS alone protects against a regional disaster",
+     "why": "ZRS stays within the primary region, so a regional disaster affects all its copies."
+    },
+    {
+     "text": "RA-GZRS meets these needs",
+     "why": "Correct. RA-GZRS combines zone redundancy, geo-replication and read access to the secondary before failover."
+    },
+    {
+     "text": "GZRS uses ZRS in the primary region and LRS in the secondary",
+     "why": "Correct. That's how Learn describes GZRS."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "hint": "Needs: zone protection, regional protection, and reads before failover. Check the prefix and the name carefully.",
+   "explain": "Zone + region + read secondary before failover → RA-GZRS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-017",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A media company wants to stream video and audio files to users and serve images directly to browsers. Which storage service fits?",
+   "options": [
+    {
+     "text": "Azure Tables",
+     "why": "Tables store structured NoSQL data."
+    },
+    {
+     "text": "Azure Disks",
+     "why": "Disks are block volumes for VMs."
+    },
+    {
+     "text": "Azure Blobs",
+     "why": "Correct. Blob storage is ideal for streaming video and audio and serving images or documents to a browser."
+    },
+    {
+     "text": "Azure Queues",
+     "why": "Queues store messages between app components."
+    }
+   ],
+   "answer": 2,
+   "hint": "Video, audio and images are unstructured files served over HTTP.",
+   "explain": "Unstructured media and files → Azure Blobs.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-018",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An app's front end must hand work to a back-end processor reliably, as messages, without the two talking directly. Which storage service fits?",
+   "options": [
+    {
+     "text": "Azure Queues",
+     "why": "Correct. Azure Queues is a messaging store for reliable messaging between application components."
+    },
+    {
+     "text": "Azure Files",
+     "why": "Files provides file shares."
+    },
+    {
+     "text": "Azure Blobs archive tier",
+     "why": "Archive is for rarely accessed blob data."
+    },
+    {
+     "text": "Azure Disks",
+     "why": "Disks are VM volumes."
+    }
+   ],
+   "answer": 0,
+   "hint": "One part leaves work, the other picks it up later. Think \"messages\".",
+   "explain": "Messages between app components → Azure Queues.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-019",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "All data written to an Azure storage account is encrypted by the service.",
+     "answer": true,
+     "why": "Learn lists this under security."
+    },
+    {
+     "text": "Azure Disks provide block-level storage volumes for Azure VMs.",
+     "answer": true,
+     "why": "That's how Learn describes managed disks."
+    },
+    {
+     "text": "Azure Tables is a relational SQL database.",
+     "answer": false,
+     "why": "Azure Tables is a NoSQL option for structured, non-relational data."
+    }
+   ],
+   "hint": "Table storage is NoSQL. Encryption at rest is automatic.",
+   "explain": "Encrypted by default; Disks for VMs; Tables are NoSQL.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-020",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company has Windows and Linux servers on-premises and in Azure that all need to mount the same file share at the same time over SMB. Which service fits?",
+   "options": [
+    {
+     "text": "Azure Files",
+     "why": "Correct. Azure file shares can be mounted concurrently by cloud or on-premises deployments, and SMB shares work from Windows, Linux and macOS."
+    },
+    {
+     "text": "Azure Queues",
+     "why": "Queues hold messages."
+    },
+    {
+     "text": "Azure Tables",
+     "why": "Tables hold structured NoSQL data."
+    },
+    {
+     "text": "Azure Blobs",
+     "why": "Blobs are object storage, not SMB file shares."
+    }
+   ],
+   "answer": 0,
+   "hint": "Several machines mounting the same share over SMB at the same time is the clue.",
+   "explain": "Shared SMB/NFS file shares → Azure Files.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-021",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A developer wants each message dropped into a queue to automatically trigger a background action. Which pairing does Learn mention?",
+   "options": [
+    {
+     "text": "Azure Tables with Azure Virtual Desktop",
+     "why": "AVD delivers desktops, not background processing."
+    },
+    {
+     "text": "Azure Queues with Azure Functions",
+     "why": "Correct. Learn: Queue storage is commonly paired with Azure Functions so messages trigger background actions."
+    },
+    {
+     "text": "Azure Disks with Azure DNS",
+     "why": "DNS resolves names."
+    },
+    {
+     "text": "Azure Files with ExpressRoute",
+     "why": "ExpressRoute is a network connection."
+    }
+   ],
+   "answer": 1,
+   "hint": "One service holds the messages; the other runs code when an event happens.",
+   "explain": "Queues + Functions = messages trigger background work.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-022",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each requirement to the Azure Storage service.",
+   "choices": [
+    "Azure Blobs",
+    "Azure Files",
+    "Azure Queues",
+    "Azure Disks",
+    "Azure Tables"
+   ],
+   "items": [
+    {
+     "text": "Store large amounts of structured, non-relational data",
+     "answer": 4,
+     "why": "Tables is the NoSQL option."
+    },
+    {
+     "text": "An OS disk for a virtual machine",
+     "answer": 3,
+     "why": "Disks are block-level volumes for VMs."
+    },
+    {
+     "text": "Store log files and analytics datasets as objects",
+     "answer": 0,
+     "why": "Blobs are designed for log files and analytics datasets."
+    },
+    {
+     "text": "Hold millions of messages up to 64 KB each",
+     "answer": 2,
+     "why": "Queues hold millions of messages up to 64 KB."
+    },
+    {
+     "text": "A managed share accessed with NFS from Linux",
+     "answer": 1,
+     "why": "Azure Files supports NFS shares from Linux or macOS."
+    }
+   ],
+   "hint": "Objects, shares, messages, VM volumes or NoSQL rows? Decide which one each requirement describes.",
+   "explain": "Blobs, Files, Queues, Disks, Tables — five core data services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-023",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A team wants to manage Azure Files shares without patching anything. Which TWO statements about Azure Files are true according to Learn? (Select two.)",
+   "options": [
+    {
+     "text": "NFS shares are accessible from Windows clients",
+     "why": "NFS shares are accessible from Linux or macOS clients."
+    },
+    {
+     "text": "It stores queue messages of up to 64 KB",
+     "why": "64 KB messages are an Azure Queues fact."
+    },
+    {
+     "text": "SMB shares can be cached with File Sync",
+     "why": "Correct. SMB shares can be cached on Windows Servers with Azure File Sync."
+    },
+    {
+     "text": "It's fully managed, with no OS patching",
+     "why": "Correct. Learn lists 'fully managed' as a key benefit."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "Azure Files: fully managed, SMB and NFS, cacheable with File Sync.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-024",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Storage data can be accessed with Azure Storage Explorer.",
+     "answer": true,
+     "why": "Learn lists REST APIs, SDKs, CLI, PowerShell, the portal and Storage Explorer."
+    },
+    {
+     "text": "NFS Azure file shares are accessible from Windows clients.",
+     "answer": false,
+     "why": "NFS shares are accessible from Linux or macOS clients."
+    },
+    {
+     "text": "Azure handles hardware maintenance and critical issues for Azure Storage.",
+     "answer": true,
+     "why": "Learn lists 'managed' as a benefit."
+    },
+    {
+     "text": "Each Azure Queue message can be up to 64 MB.",
+     "answer": false,
+     "why": "Messages can be up to 64 KB."
+    }
+   ],
+   "explain": "Many access tools; NFS for Linux/macOS; managed by Azure; 64 KB messages.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-025",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A website serves product images to visitors all day. Which blob access tier fits?",
+   "options": [
+    {
+     "text": "Archive",
+     "why": "Archive is for rarely accessed data with flexible latency."
+    },
+    {
+     "text": "Hot",
+     "why": "Correct. Hot is optimized for frequently accessed data, such as website images."
+    },
+    {
+     "text": "Cold",
+     "why": "Cold is for infrequently accessed data stored at least 90 days."
+    },
+    {
+     "text": "Cool",
+     "why": "Cool is for infrequently accessed data stored at least 30 days."
+    }
+   ],
+   "answer": 1,
+   "hint": "The images are read all day. Which tier has the lowest access cost?",
+   "explain": "Frequent access → hot.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-026",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company must keep backups for years and rarely reads them. Hours of delay to retrieve them is acceptable. Which tier is cheapest to store them in?",
+   "options": [
+    {
+     "text": "Cool",
+     "why": "Cool costs more to store than archive."
+    },
+    {
+     "text": "Premium block blobs",
+     "why": "Premium block blobs are an account type for low latency, not cheap long-term storage."
+    },
+    {
+     "text": "Archive",
+     "why": "Correct. Archive has the lowest storage cost and is for rarely accessed data with flexible latency."
+    },
+    {
+     "text": "Hot",
+     "why": "Hot has the highest storage cost."
+    }
+   ],
+   "answer": 2,
+   "hint": "Rare access and hours of delay are acceptable. Which tier is offline?",
+   "explain": "Rare access + flexible latency + long retention → archive.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-027",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin tries to set the archive tier as the default at the storage account level. What happens?",
+   "options": [
+    {
+     "text": "Setting archive deletes the account's existing data",
+     "why": "Tier changes don't delete data."
+    },
+    {
+     "text": "It works the same way as hot, cool and cold",
+     "why": "Archive is the exception at account level."
+    },
+    {
+     "text": "It isn't possible at the account level",
+     "why": "Correct. Hot, cool and cold can be set at the account level; archive can't."
+    },
+    {
+     "text": "It works, and archive then can't be set on blobs",
+     "why": "Archive can be set at the blob level, during or after upload."
+    }
+   ],
+   "answer": 2,
+   "explain": "Account level: hot, cool, cold. Blob level: all four.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-028",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "The cool tier is for data stored for at least 30 days.",
+     "answer": true,
+     "why": "Learn gives 30 days for cool."
+    },
+    {
+     "text": "The cold tier has a lower access cost than the hot tier.",
+     "answer": false,
+     "why": "Cool and cold have lower storage costs but higher access costs."
+    },
+    {
+     "text": "Tiers can be set on a blob after it's uploaded.",
+     "answer": true,
+     "why": "All tiers can be set at blob level, during or after upload."
+    },
+    {
+     "text": "The archive tier has the fastest retrieval of all tiers.",
+     "answer": false,
+     "why": "Archive has the highest rehydration latency."
+    }
+   ],
+   "explain": "30/90/180 days; cheaper storage = pricier, slower access.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-029",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "order",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Order the blob access tiers by minimum storage period, from SHORTEST to LONGEST.",
+   "steps": [
+    "Hot",
+    "Cool",
+    "Cold",
+    "Archive"
+   ],
+   "hint": "One tier has no minimum. The rest rise from 30 days, to 90, to 180.",
+   "explain": "Hot has no minimum in Learn; cool 30, cold 90, archive 180 days.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-030",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company moved its monthly reports to the cool tier to save money, but they now read every report several times a day. What does Learn say about the result?",
+   "options": [
+    {
+     "text": "Access costs rise for the frequent reads",
+     "why": "Correct. Cool and cold have lower storage cost but higher access cost and lower availability SLAs, so frequent reads cost more."
+    },
+    {
+     "text": "Costs fall, because cool has the cheapest access",
+     "why": "Cool doesn't have the cheapest access. Hot is optimized for frequent access."
+    },
+    {
+     "text": "The reports are deleted automatically after 30 days",
+     "why": "The 30-day figure is a minimum storage period, not an automatic deletion."
+    },
+    {
+     "text": "Nothing changes, because tiers affect storage size",
+     "why": "Tiers change storage and access costs and SLAs."
+    }
+   ],
+   "answer": 0,
+   "hint": "Cooler tiers are cheaper to store in. What gets more expensive in exchange?",
+   "explain": "Match the tier to the access pattern. Frequent reads belong in hot.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-031",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company must move 60 TB of archives to Azure, but its internet connection is slow. Which service fits?",
+   "options": [
+    {
+     "text": "Azure File Sync",
+     "why": "File Sync keeps file servers in sync over the network."
+    },
+    {
+     "text": "Azure Data Box",
+     "why": "Correct. Data Box is a physical device for moving very large data sets when network bandwidth is limited."
+    },
+    {
+     "text": "AzCopy over the existing connection",
+     "why": "AzCopy uses the network, which is the bottleneck here."
+    },
+    {
+     "text": "Azure DNS",
+     "why": "DNS resolves names."
+    }
+   ],
+   "answer": 1,
+   "hint": "60 TB over a slow connection would take far too long. Think about moving it physically.",
+   "explain": "Huge data + limited bandwidth → Data Box.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-032",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An IT team wants one portal to discover and assess its on-premises servers, then migrate them to Azure. Which service fits?",
+   "options": [
+    {
+     "text": "Azure Migrate",
+     "why": "Correct. Azure Migrate is a hub for assessment and migration with one portal to start, run and track it."
+    },
+    {
+     "text": "Azure Data Box",
+     "why": "Data Box ships data physically. It doesn't assess servers."
+    },
+    {
+     "text": "Azure Files",
+     "why": "Azure Files provides file shares."
+    },
+    {
+     "text": "Azure Storage Explorer",
+     "why": "Storage Explorer manages files and blobs."
+    }
+   ],
+   "answer": 0,
+   "hint": "They want one place to discover, assess and then move servers.",
+   "explain": "Assess + migrate servers, databases and web apps → Azure Migrate.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-033",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Data Box can be used to export large data sets from Azure.",
+     "answer": true,
+     "why": "Learn lists exporting for recovery or regulatory needs."
+    },
+    {
+     "text": "An Azure Data Box device has a maximum usable capacity of 80 TB.",
+     "answer": true,
+     "why": "Learn gives 80 terabytes."
+    },
+    {
+     "text": "Azure Migrate works only with Microsoft tools and doesn't integrate with ISV offerings.",
+     "answer": false,
+     "why": "Azure Migrate integrates with independent software vendor (ISV) offerings."
+    }
+   ],
+   "explain": "Data Box imports and exports, 80 TB; Migrate integrates with ISV tools.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-034",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "After a Data Box import order finishes uploading to Azure, a compliance officer asks what happens to the data on the device. What does Learn say?",
+   "options": [
+    {
+     "text": "The data stays on the device for 180 days",
+     "why": "Learn doesn't describe any retention on the device."
+    },
+    {
+     "text": "The device is shipped back to the customer with the data",
+     "why": "Data isn't returned on the device after import."
+    },
+    {
+     "text": "The disks are wiped clean to NIST 800-88r1 standards",
+     "why": "Correct. After an import order's data is uploaded, the disks are wiped according to NIST 800-88r1."
+    },
+    {
+     "text": "The disks are moved to the archive tier",
+     "why": "Archive is a blob tier, not something that happens to device disks."
+    }
+   ],
+   "answer": 2,
+   "hint": "Think about how the device is treated before another customer uses it.",
+   "explain": "Import: wiped to NIST 800-88r1 after upload. Export: erased when the device reaches the datacenter.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-035",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A migration lead lists the integrated options in the Azure Migrate hub. Which TWO are listed in Learn? (Select two.)",
+   "options": [
+    {
+     "text": "Domain name registration",
+     "why": "Domain registration isn't part of Azure Migrate."
+    },
+    {
+     "text": "Web app migration",
+     "why": "Correct. Web app migration is an integrated option."
+    },
+    {
+     "text": "Database migration",
+     "why": "Correct. Database migration is an integrated option."
+    },
+    {
+     "text": "Physical disk shipping",
+     "why": "Physical shipping is Azure Data Box, not Azure Migrate."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "hint": "The hub covers servers and two other kinds of workloads. Shipping disks and buying names aren't among them.",
+   "explain": "Azure Migrate: discovery and assessment, server, database and web app migration.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-036",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin who prefers a graphical app on macOS wants to upload and download blobs. Which tool fits?",
+   "options": [
+    {
+     "text": "AzCopy command line",
+     "why": "AzCopy is command-line."
+    },
+    {
+     "text": "Azure File Sync agent",
+     "why": "File Sync keeps Windows file servers in sync with Azure Files."
+    },
+    {
+     "text": "Azure Storage Explorer",
+     "why": "Correct. Storage Explorer is a standalone graphical app for Windows, macOS and Linux."
+    },
+    {
+     "text": "Azure Migrate hub",
+     "why": "Azure Migrate assesses and migrates datacenters."
+    }
+   ],
+   "answer": 2,
+   "explain": "GUI for blobs and files → Storage Explorer.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-037",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A branch office's Windows file server must stay synced both ways with Azure Files, with frequently used files kept locally. Which tool fits?",
+   "options": [
+    {
+     "text": "Azure Storage Explorer",
+     "why": "Storage Explorer doesn't keep a server continuously in sync."
+    },
+    {
+     "text": "Azure Data Box",
+     "why": "Data Box ships data physically."
+    },
+    {
+     "text": "Azure File Sync",
+     "why": "Correct. File Sync keeps a Windows server bi-directionally synced and supports cloud tiering."
+    },
+    {
+     "text": "AzCopy",
+     "why": "AzCopy sync is one-direction only."
+    }
+   ],
+   "answer": 2,
+   "hint": "\"Both ways\" and \"keeps frequently used files locally\" describe one tool.",
+   "explain": "Two-way sync + cloud tiering on Windows Server → File Sync.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-038",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Storage Explorer uses AzCopy on the back end.",
+     "answer": true,
+     "why": "Learn says Storage Explorer uses AzCopy for all file and blob tasks."
+    },
+    {
+     "text": "AzCopy synchronizes files bi-directionally based on timestamps.",
+     "answer": false,
+     "why": "AzCopy sync is one-direction, from source to destination."
+    },
+    {
+     "text": "AzCopy can be configured to move files to and from other cloud providers.",
+     "answer": true,
+     "why": "Learn says so."
+    }
+   ],
+   "hint": "AzCopy goes in one direction. The graphical tool uses it behind the scenes.",
+   "explain": "Storage Explorer = GUI over AzCopy; AzCopy sync is one-way and multi-cloud capable.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-039",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A branch's file server dies. It used Azure File Sync. What's the recovery approach Learn describes?",
+   "options": [
+    {
+     "text": "Rebuild the share from the AzCopy job logs",
+     "why": "AzCopy logs don't rebuild file shares."
+    },
+    {
+     "text": "Restore every file from the blob archive tier",
+     "why": "The files are in Azure Files, not necessarily in the blob archive tier."
+    },
+    {
+     "text": "Order a Data Box to bring the files back",
+     "why": "Data Box is for bulk transfers, not replacing a synced server."
+    },
+    {
+     "text": "Install File Sync on a new server",
+     "why": "Correct. Learn: replace a failed local server by installing File Sync on a new server in the same datacenter."
+    }
+   ],
+   "answer": 3,
+   "hint": "The files are also in Azure. What's the quickest way to turn a new machine into a synced copy?",
+   "explain": "File Sync makes a local server replaceable: the data lives in Azure Files.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m4-040",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each requirement to the file movement tool.",
+   "choices": [
+    "AzCopy",
+    "Azure Storage Explorer",
+    "Azure File Sync"
+   ],
+   "items": [
+    {
+     "text": "Script a nightly one-way copy of blobs between two storage accounts",
+     "answer": 0,
+     "why": "AzCopy is a command-line tool with one-direction sync."
+    },
+    {
+     "text": "Drag and drop files into a storage account with a GUI",
+     "answer": 1,
+     "why": "Storage Explorer is the graphical app."
+    },
+    {
+     "text": "Keep several global caches of a file share, synced with Azure",
+     "answer": 2,
+     "why": "File Sync supports as many caches as you need."
+    },
+    {
+     "text": "Access synced files locally over SMB, NFS or FTPS",
+     "answer": 2,
+     "why": "File Sync lets you use any protocol available on Windows Server."
+    }
+   ],
+   "hint": "Command line, graphical app, or continuous sync for Windows servers? Match by how each is used.",
+   "explain": "AzCopy = command line, one-way; Storage Explorer = GUI; File Sync = two-way server sync.",
+   "origin": "lab500"
+  }
+ ]
+}

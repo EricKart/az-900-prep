@@ -1,0 +1,1307 @@
+{
+ "module": "lp2m2",
+ "title": "Describe Azure compute services",
+ "questions": [
+  {
+   "id": "lp2m2-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team needs total control over the operating system and wants to run custom software. Which Azure compute option does Learn say fits?",
+   "options": [
+    {
+     "text": "Azure App Service",
+     "why": "App Service manages the infrastructure for you."
+    },
+    {
+     "text": "Azure Container Instances",
+     "why": "Container Instances are PaaS. You don't manage the OS."
+    },
+    {
+     "text": "Azure Virtual Machines",
+     "why": "Correct. VMs are a good fit for total OS control, custom software and custom hosting configurations."
+    },
+    {
+     "text": "Azure Functions",
+     "why": "Functions are serverless. You don't control the OS."
+    }
+   ],
+   "answer": 2,
+   "hint": "Total control over the OS means you need a full server, not a managed platform.",
+   "explain": "Total OS control + custom software → VMs (IaaS).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin is about to deploy an Azure VM. What does Learn call the template that already includes an OS and tools such as web hosting components?",
+   "options": [
+    {
+     "text": "A scale set",
+     "why": "A scale set manages a group of identical VMs."
+    },
+    {
+     "text": "A VM image",
+     "why": "Correct. An image is a template that includes an OS and tools, so you can deploy VMs quickly."
+    },
+    {
+     "text": "A resource group",
+     "why": "A resource group holds resources. It isn't an OS template."
+    },
+    {
+     "text": "An availability set",
+     "why": "An availability set spreads VMs across update and fault domains."
+    }
+   ],
+   "answer": 1,
+   "hint": "It's a ready-made template used to create the VM, with software already on it.",
+   "explain": "Deploy VMs quickly from prebuilt images.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-003",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure VMs are an infrastructure as a service (IaaS) offering.",
+     "answer": true,
+     "why": "Learn: you run virtualized servers in Azure as IaaS."
+    },
+    {
+     "text": "With Azure VMs, Microsoft patches the OS inside your VM.",
+     "answer": false,
+     "why": "As an IaaS service, you still manage patching, updates and configuration inside the VM."
+    },
+    {
+     "text": "Availability sets add an extra charge on top of the VMs.",
+     "answer": false,
+     "why": "Availability sets don't add cost. You pay for the VM instances."
+    }
+   ],
+   "explain": "VMs = IaaS; you patch; availability sets are free.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-004",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company needs a VM for a large in-memory database. Which VM family does Learn's table suggest?",
+   "options": [
+    {
+     "text": "F-series (compute optimized)",
+     "why": "F-series is for CPU-intensive app tiers."
+    },
+    {
+     "text": "L-series (storage optimized)",
+     "why": "L-series is for high-throughput storage and data processing."
+    },
+    {
+     "text": "B-series (burstable)",
+     "why": "B-series is burstable, for dev/test with occasional spikes."
+    },
+    {
+     "text": "E-series (memory optimized)",
+     "why": "Correct. E-series is memory optimized, for in-memory databases and analytics."
+    }
+   ],
+   "answer": 3,
+   "explain": "In-memory databases → E-series. Very large enterprise databases → M-series.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-005",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin sees a VM size called Standard_D2s_v5. What does the “2” mean?",
+   "options": [
+    {
+     "text": "It runs in 2 availability zones",
+     "why": "VM names don't encode zones."
+    },
+    {
+     "text": "It's hardware generation 2",
+     "why": "The hardware generation is v5."
+    },
+    {
+     "text": "It has 2 virtual CPUs (vCPUs)",
+     "why": "Correct. In Standard_D2s_v5, 2 is the number of vCPUs."
+    },
+    {
+     "text": "It supports 2 premium disks",
+     "why": "The s means Premium SSD support. The 2 isn't a disk count."
+    }
+   ],
+   "answer": 2,
+   "hint": "In the name D2s_v5, the version comes at the end and features are letters. What would the first number count?",
+   "explain": "D = family, 2 = vCPUs, s = Premium SSD support, v5 = hardware generation.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-006",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A web app runs on 4 identical VMs. Traffic varies a lot, and the team is tired of manually keeping configurations consistent and adjusting instance counts. Which feature fits?",
+   "options": [
+    {
+     "text": "Availability sets",
+     "why": "Availability sets improve resiliency but don't scale automatically."
+    },
+    {
+     "text": "A second resource group",
+     "why": "A resource group is a container. It doesn't scale anything."
+    },
+    {
+     "text": "Virtual machine scale sets",
+     "why": "Correct. Scale sets manage identical, load-balanced VMs with central configuration and automatic scale out/in."
+    },
+    {
+     "text": "A larger VM size",
+     "why": "A bigger VM doesn't automate instance counts."
+    }
+   ],
+   "answer": 2,
+   "explain": "Identical VMs + autoscale + load balancing → scale sets.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-007",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each VM use case from Learn to the example.",
+   "choices": [
+    "Datacenter extension",
+    "Disaster recovery",
+    "Lift and shift migration",
+    "Testing and development"
+   ],
+   "items": [
+    {
+     "text": "Keep failover capacity in Azure in case the main site goes down",
+     "answer": 1,
+     "why": "Disaster recovery keeps failover capacity in Azure."
+    },
+    {
+     "text": "Move existing servers to Azure with minimal redesign",
+     "answer": 2,
+     "why": "Lift and shift moves workloads with minimal app redesign."
+    },
+    {
+     "text": "Connect the on-premises network to a virtual network and host workloads there",
+     "answer": 0,
+     "why": "Datacenter extension extends the on-premises network into Azure."
+    },
+    {
+     "text": "Try a new OS configuration, then delete the VM",
+     "answer": 3,
+     "why": "Testing and development: create configurations quickly, remove when done."
+    }
+   ],
+   "hint": "Match by purpose: extra capacity, a fallback site, moving as is, or short-lived environments.",
+   "explain": "VM use cases: dev/test, app hosting, datacenter extension, DR, lift and shift.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-008",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Two VMs in an availability set are placed in different update domains. What does this protect against?",
+   "options": [
+    {
+     "text": "Both VMs rebooting together during planned maintenance",
+     "why": "Correct. An update domain groups VMs that can be rebooted together during planned maintenance. Different update domains aren't rebooted together."
+    },
+    {
+     "text": "A whole Azure region going offline after a disaster",
+     "why": "Availability sets work inside a region. They don't protect against a regional outage."
+    },
+    {
+     "text": "Someone in the team deleting both VMs by mistake",
+     "why": "Deletion is prevented by locks, not availability sets."
+    },
+    {
+     "text": "The subscription running out of vCPU quota",
+     "why": "Quota isn't related to update domains."
+    }
+   ],
+   "answer": 0,
+   "hint": "Update domains and fault domains protect against different events. Fault domains cover power and network. What is left?",
+   "explain": "Update domain = planned maintenance; fault domain = shared power or network failure point.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-009",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A fault domain groups VMs that share a potential power or network failure point.",
+     "answer": true,
+     "why": "That's Learn's definition."
+    },
+    {
+     "text": "In regions with availability zones, zone-based designs are often preferred over availability sets.",
+     "answer": true,
+     "why": "Zones provide broader failure isolation."
+    },
+    {
+     "text": "Scale sets require you to keep each VM's configuration consistent by hand.",
+     "answer": false,
+     "why": "Scale sets centralize configuration, so you don't do this by hand."
+    },
+    {
+     "text": "The N-series family is designed for large enterprise databases.",
+     "answer": false,
+     "why": "N-series is GPU-enabled for AI and graphics. M-series is for large enterprise databases."
+    }
+   ],
+   "hint": "N-series is named for its GPUs. Scale sets exist so that you don't configure every VM yourself.",
+   "explain": "Fault vs update domains, zones preferred where available, scale sets automate consistency.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-010",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Contractors around the world need secure access to the same Windows desktop and apps from their own devices. Which Azure service fits?",
+   "options": [
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "Correct. Azure Virtual Desktop gives secure access to Windows desktops and apps from many device types and locations."
+    },
+    {
+     "text": "Azure Container Instances",
+     "why": "Container Instances run containers, not user desktops."
+    },
+    {
+     "text": "Azure DNS",
+     "why": "Azure DNS resolves domain names."
+    },
+    {
+     "text": "Azure Functions",
+     "why": "Functions run event-driven code, not desktops."
+    }
+   ],
+   "answer": 0,
+   "hint": "They need a full Windows desktop delivered to any device.",
+   "explain": "Cloud-hosted Windows desktops and apps → Azure Virtual Desktop.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-011",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Virtual Desktop integrates with Microsoft Entra ID for identity and access control.",
+     "answer": true,
+     "why": "Learn lists this as a key point."
+    },
+    {
+     "text": "With Azure Virtual Desktop, apps and data must be stored on each user's laptop.",
+     "answer": false,
+     "why": "Apps and data can remain in Azure-hosted sessions."
+    },
+    {
+     "text": "Azure Virtual Desktop supports multi-session Windows experiences.",
+     "answer": true,
+     "why": "It supports single-session and multi-session."
+    }
+   ],
+   "explain": "AVD: Entra ID integration, data stays in Azure, single- or multi-session.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-012",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company is worried that sensitive data on employees' laptops could leak if a laptop is stolen. How does Azure Virtual Desktop help?",
+   "options": [
+    {
+     "text": "Apps and data stay in Azure-hosted sessions",
+     "why": "Correct. Learn: AVD helps reduce data exposure on local devices because apps and data stay in Azure-hosted sessions."
+    },
+    {
+     "text": "It turns every laptop into a domain controller",
+     "why": "AVD doesn't turn laptops into domain controllers."
+    },
+    {
+     "text": "It blocks stolen laptops from reaching the internet",
+     "why": "AVD is accessed over the network, so it doesn't block internet access."
+    },
+    {
+     "text": "It encrypts each laptop's physical disk for you",
+     "why": "Learn doesn't describe AVD as a disk encryption tool for laptops."
+    }
+   ],
+   "answer": 0,
+   "hint": "If the laptop is stolen, what was actually stored on it?",
+   "explain": "Data stays in the cloud session, not on the device.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-013",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A support center runs three shifts and wants every agent to get the same tools, access policies and security controls. What does Learn suggest?",
+   "options": [
+    {
+     "text": "A storage account per agent",
+     "why": "Storage accounts store data. They aren't desktops."
+    },
+    {
+     "text": "A separate physical PC configured by hand for each agent",
+     "why": "Configuring PCs by hand doesn't give centralized, consistent desktops."
+    },
+    {
+     "text": "Standardized cloud-hosted desktops with Azure Virtual Desktop",
+     "why": "Correct. This is Learn's support-team example: standardized cloud-hosted desktops give each shift the same tools, policies and controls."
+    },
+    {
+     "text": "Azure Functions triggered at each shift change",
+     "why": "Functions run short pieces of code. They don't deliver desktops."
+    }
+   ],
+   "answer": 2,
+   "explain": "Centralized, consistent desktops for shifts and hybrid workers → AVD.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-014",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An IT team plans to build separate VM-based desktop environments for each of 12 user groups. A consultant suggests Azure Virtual Desktop instead. What reason from Learn supports the consultant?",
+   "options": [
+    {
+     "text": "AVD is a database service for desktop data",
+     "why": "AVD is desktop and app virtualization, not a database."
+    },
+    {
+     "text": "It's often easier to operate for many users",
+     "why": "Correct. Learn: for a full desktop for many users with centralized management, AVD is often easier to operate than separate VM-based desktops."
+    },
+    {
+     "text": "AVD removes the need for any user identities",
+     "why": "AVD uses Microsoft Entra ID for identity."
+    },
+    {
+     "text": "AVD is the one supported way to run Windows in Azure",
+     "why": "Windows can also run on regular Azure VMs."
+    }
+   ],
+   "answer": 1,
+   "hint": "Twelve separate environments mean twelve sets of VMs to run. What does a managed desktop service simplify?",
+   "explain": "Many users + centralized management → AVD is simpler to run than per-group VM desktops.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-015",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A hybrid-work company is evaluating Azure Virtual Desktop. Which TWO statements from Learn are true? (Select two.)",
+   "options": [
+    {
+     "text": "It replaces Microsoft Entra ID for sign-in",
+     "why": "AVD integrates with Entra ID. It doesn't replace it."
+    },
+    {
+     "text": "It supports single- and multi-session Windows",
+     "why": "Correct. AVD supports both single-session and multi-session."
+    },
+    {
+     "text": "Desktops and apps stay in the cloud",
+     "why": "Correct. Learn: desktops and apps stay in the cloud instead of on local devices."
+    },
+    {
+     "text": "It's mainly used to host REST APIs",
+     "why": "REST APIs are hosted on services such as App Service."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "hint": "Think about where the desktop runs, and whether one user or many can share a session host.",
+   "explain": "AVD: managed, cloud-hosted desktops, single- or multi-session, integrated with Entra ID.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-016",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A developer wants the fastest and simplest way to run a single container in Azure, with no VMs to manage and no extra services. Which service fits?",
+   "options": [
+    {
+     "text": "Azure Container Instances",
+     "why": "Correct. Learn: ACI is the fastest and simplest way to run a container in Azure."
+    },
+    {
+     "text": "Azure Virtual Machines",
+     "why": "A VM means managing a full OS."
+    },
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "AVD delivers desktops, not containers."
+    },
+    {
+     "text": "Azure Kubernetes Service",
+     "why": "AKS orchestrates fleets of containers, which is more than needed here."
+    }
+   ],
+   "answer": 0,
+   "hint": "One container, nothing else to set up. An orchestrator would be too much.",
+   "explain": "Simplest single container → Azure Container Instances.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-017",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company runs hundreds of containers and needs a service to manage their whole lifecycle. Which service does Learn describe for this?",
+   "options": [
+    {
+     "text": "Azure Container Instances",
+     "why": "ACI is for running containers simply, not orchestrating a large fleet."
+    },
+    {
+     "text": "Azure Functions",
+     "why": "Functions run event-driven code."
+    },
+    {
+     "text": "Azure Kubernetes Service (AKS)",
+     "why": "Correct. AKS is a container orchestration service that manages the lifecycle of containers and simplifies fleet management."
+    },
+    {
+     "text": "Azure App Service WebJobs",
+     "why": "WebJobs run background tasks for App Service apps."
+    }
+   ],
+   "answer": 2,
+   "hint": "Hundreds of containers need an orchestrator.",
+   "explain": "Fleet of containers → orchestration → AKS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-018",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "You manage the operating system for each container you run.",
+     "answer": false,
+     "why": "Unlike VMs, you don't manage the OS for a container."
+    },
+    {
+     "text": "Azure supports Docker.",
+     "answer": true,
+     "why": "Learn says Docker is a popular container engine and Azure supports it."
+    },
+    {
+     "text": "Azure Container Instances is a platform as a service (PaaS) offering.",
+     "answer": true,
+     "why": "Learn says ACI is PaaS."
+    }
+   ],
+   "hint": "A container doesn't include an OS for you to look after, which is the main difference from a VM.",
+   "explain": "Containers: no OS to manage, Docker supported, ACI is PaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-019",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team wants to run containers with no management overhead, and wants built-in load balancing and scaling for changing demand. Which service fits best?",
+   "options": [
+    {
+     "text": "A single VM running Docker",
+     "why": "A single VM means managing the OS and building your own scaling."
+    },
+    {
+     "text": "Azure Container Instances",
+     "why": "ACI is simplest but Learn highlights built-in load balancing and scaling for Container Apps."
+    },
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "AVD delivers desktops."
+    },
+    {
+     "text": "Azure Container Apps",
+     "why": "Correct. Container Apps are like ACI but include built-in load balancing and scaling."
+    }
+   ],
+   "answer": 3,
+   "hint": "No management overhead, but with load balancing and scaling built in. It sits between a single container and full orchestration.",
+   "explain": "Container Apps = ACI-style simplicity + built-in load balancing and scaling.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-020",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A website runs as three containers: front end, back end and storage. Only the back end is overloaded. What can the team do?",
+   "options": [
+    {
+     "text": "Scale every container equally",
+     "why": "There's no need to scale parts that aren't stressed."
+    },
+    {
+     "text": "Scale only the back-end container",
+     "why": "Correct. In a microservice architecture each part can be scaled independently."
+    },
+    {
+     "text": "Move the front end to Azure DNS",
+     "why": "DNS resolves names. It doesn't host front ends."
+    },
+    {
+     "text": "Rebuild the whole site as one VM",
+     "why": "A single VM would remove the benefit of independent scaling."
+    }
+   ],
+   "answer": 1,
+   "hint": "Splitting an app into containers lets each part change size separately.",
+   "explain": "Microservices: maintain, scale or update each part independently.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-021",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An app crashes occasionally and must be back within seconds. The team also wants to run many instances on one host. Which statement explains why containers suit this better than VMs?",
+   "options": [
+    {
+     "text": "Each container needs its own full operating system",
+     "why": "That's VMs. Each VM runs its own OS."
+    },
+    {
+     "text": "Containers are a type of Azure storage account",
+     "why": "Containers are a compute virtualization environment."
+    },
+    {
+     "text": "Containers can't be scaled out once deployed",
+     "why": "Containers are designed to be scaled out dynamically."
+    },
+    {
+     "text": "They're lightweight and restart quickly",
+     "why": "Correct. Learn: containers are lightweight, agile, restart quickly after a crash, and multiple containers can run on one host."
+    }
+   ],
+   "answer": 3,
+   "explain": "Lightweight, fast to restart, many per host → containers.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-022",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each requirement to the container service Learn describes.",
+   "choices": [
+    "Azure Container Instances",
+    "Azure Container Apps",
+    "Azure Kubernetes Service"
+   ],
+   "items": [
+    {
+     "text": "Run one container quickly with nothing else to set up",
+     "answer": 0,
+     "why": "ACI is the fastest and simplest option."
+    },
+    {
+     "text": "Run containers with built-in load balancing and scaling, no management overhead",
+     "answer": 1,
+     "why": "Container Apps add load balancing and scaling."
+    },
+    {
+     "text": "Manage the lifecycle of a large fleet of containers",
+     "answer": 2,
+     "why": "AKS is the orchestration service."
+    }
+   ],
+   "explain": "ACI → simplest; Container Apps → adds scale and load balancing; AKS → orchestration.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-023",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Kubernetes Service is a container orchestration service.",
+     "answer": true,
+     "why": "Learn defines AKS this way."
+    },
+    {
+     "text": "Each Azure VM can run multiple operating systems at the same time.",
+     "answer": false,
+     "why": "VMs are limited to a single operating system per VM."
+    },
+    {
+     "text": "Containers help you respond to changes on demand.",
+     "answer": true,
+     "why": "Learn says containers are agile and respond to changes on demand."
+    },
+    {
+     "text": "Azure Container Apps require you to manage the virtual machines that run them.",
+     "answer": false,
+     "why": "Container Apps remove container management overhead and are PaaS."
+    }
+   ],
+   "hint": "A VM runs one operating system at a time. Serverless containers hide the servers from you.",
+   "explain": "AKS orchestrates; VMs run one OS each; containers are agile; Container Apps are PaaS.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-024",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A developer wants to run a few lines of code each time an order message arrives, without managing VMs or containers. Which service fits?",
+   "options": [
+    {
+     "text": "Azure Kubernetes Service",
+     "why": "AKS manages container fleets."
+    },
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "AVD delivers desktops."
+    },
+    {
+     "text": "Azure VMs",
+     "why": "VMs must keep running and need OS management."
+    },
+    {
+     "text": "Azure Functions",
+     "why": "Correct. Functions are event-driven and serverless, with no VMs or containers to maintain."
+    }
+   ],
+   "answer": 3,
+   "hint": "A small piece of code that runs when an event arrives, with no servers to look after.",
+   "explain": "Event-driven code, no infrastructure → Azure Functions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-025",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Functions is an event-driven, serverless compute option.",
+     "answer": true,
+     "why": "That's Learn's definition."
+    },
+    {
+     "text": "Azure Functions are stateful by default.",
+     "answer": false,
+     "why": "Stateless is the default. Stateful functions are Durable Functions."
+    },
+    {
+     "text": "Azure Functions scale automatically based on demand.",
+     "answer": true,
+     "why": "Learn says Functions scale automatically, which suits variable demand."
+    }
+   ],
+   "hint": "Functions start fresh each time unless you choose a special type.",
+   "explain": "Event-driven, serverless, stateless by default, autoscaling.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-026",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A function runs for 2 seconds each time a file is uploaded, about 50 times a day. How does Learn say Azure charges for it?",
+   "options": [
+    {
+     "text": "A fixed monthly fee for a running server",
+     "why": "There's no always-running server to pay for."
+    },
+    {
+     "text": "For a VM that runs 24×7",
+     "why": "No VM needs to keep running for Functions."
+    },
+    {
+     "text": "Per user who signs in",
+     "why": "Functions aren't billed per signed-in user."
+    },
+    {
+     "text": "Only for the CPU time used while the function runs",
+     "why": "Correct. Azure deallocates resources when the function finishes and charges only for CPU time used while it runs."
+    }
+   ],
+   "answer": 3,
+   "explain": "Pay for CPU time while running; resources are deallocated after.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-027",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A workflow function must remember what happened in earlier steps. Which Azure Functions option fits?",
+   "options": [
+    {
+     "text": "Stateless functions, the default",
+     "why": "Stateless functions behave as if they restart for every event, so they don't remember earlier steps."
+    },
+    {
+     "text": "Durable Functions (stateful)",
+     "why": "Correct. Stateful functions are called Durable Functions. The runtime passes context to track prior activity."
+    },
+    {
+     "text": "An availability set",
+     "why": "Availability sets are for VM resiliency."
+    },
+    {
+     "text": "A WebJob",
+     "why": "WebJobs are an App Service feature for background tasks."
+    }
+   ],
+   "answer": 1,
+   "hint": "The function must remember earlier steps. By default it doesn't, so look for the special type.",
+   "explain": "Need state across steps → Durable Functions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-028",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team is deciding whether Azure Functions suits a new task. Which TWO characteristics make it a good fit? (Select two.)",
+   "options": [
+    {
+     "text": "The work completes within seconds or less",
+     "why": "Correct. Learn: work that can be completed quickly, within seconds or less."
+    },
+    {
+     "text": "The work runs continuously for weeks without stopping",
+     "why": "Long continuous work isn't the event-driven, short-task pattern Learn describes."
+    },
+    {
+     "text": "The team needs full control of the operating system",
+     "why": "OS control points to VMs, not Functions."
+    },
+    {
+     "text": "The work is triggered by an event such as a timer or REST request",
+     "why": "Correct. Functions respond to events, timers or messages."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "Good fits start because something happened, and finish quickly.",
+   "explain": "Event-triggered + quick to finish → Functions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-029",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company built its app with Azure Functions. It now needs the functions to run on a virtual network and be fully isolated. What does Learn say?",
+   "options": [
+    {
+     "text": "Switch to Durable Functions to get isolation",
+     "why": "Durable Functions are about state, not isolation."
+    },
+    {
+     "text": "Functions can't connect to virtual networks at all",
+     "why": "Learn says the opposite. Running on virtual networks is possible."
+    },
+    {
+     "text": "Deploy the project in a non-serverless environment",
+     "why": "Correct. Learn: you can deploy the project in a non-serverless environment to manage scaling, run on virtual networks, and completely isolate the functions."
+    },
+    {
+     "text": "The app has to be rewritten to run on VMs",
+     "why": "No rewrite is needed. The same project can be deployed differently."
+    }
+   ],
+   "answer": 2,
+   "hint": "Isolation on a virtual network is a hosting choice. It isn't about rewriting the code.",
+   "explain": "Functions are also a general compute platform; non-serverless hosting gives VNets and isolation.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-030",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "With Azure Functions, resources stay provisioned even when no events occur.",
+     "answer": false,
+     "why": "An event wakes the function, so you don't keep resources provisioned without events."
+    },
+    {
+     "text": "Azure Functions are a key component of serverless computing.",
+     "answer": true,
+     "why": "Learn says this directly."
+    },
+    {
+     "text": "Apps built on VMs or containers need those resources running for the app to function.",
+     "answer": true,
+     "why": "This is the contrast Learn draws with Functions."
+    },
+    {
+     "text": "Stateless functions keep a record of previous events by default.",
+     "answer": false,
+     "why": "Stateless functions behave as if they restart for every event."
+    }
+   ],
+   "explain": "Functions wake on events; VMs and containers must keep running; stateless means no memory of past events.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-031",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company wants to add text translation and image recognition to its app through APIs, without training its own model. Which service fits?",
+   "options": [
+    {
+     "text": "Azure IoT Edge",
+     "why": "IoT Edge runs workloads near devices."
+    },
+    {
+     "text": "Azure AI services",
+     "why": "Correct. Azure AI services provide prebuilt language, speech, vision and document capabilities through APIs."
+    },
+    {
+     "text": "Azure Machine Learning",
+     "why": "Azure Machine Learning is for building and training custom models."
+    },
+    {
+     "text": "Azure Kubernetes Service",
+     "why": "AKS orchestrates containers."
+    }
+   ],
+   "answer": 1,
+   "hint": "They don't want to train a model. Look for ready-made models called through APIs.",
+   "explain": "Prebuilt AI through APIs → Azure AI services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-032",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A factory needs secure, two-way communication between thousands of sensors and its cloud services. Which service fits?",
+   "options": [
+    {
+     "text": "Azure AI services",
+     "why": "AI services provide prebuilt AI features."
+    },
+    {
+     "text": "Azure IoT Central",
+     "why": "IoT Central is a simplified SaaS IoT platform. The specific need here is the two-way communication hub."
+    },
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "AVD delivers desktops."
+    },
+    {
+     "text": "Azure IoT Hub",
+     "why": "Correct. IoT Hub enables secure, bi-directional communication between cloud services and IoT devices."
+    }
+   ],
+   "answer": 3,
+   "hint": "The key phrase is two-way communication with devices at scale. One service is the central message point.",
+   "explain": "Bi-directional device ↔ cloud communication → IoT Hub.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-033",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Data scientists need to experiment, train custom models and manage the model lifecycle. Which service does Learn recommend?",
+   "options": [
+    {
+     "text": "Azure AI services",
+     "why": "AI services are prebuilt. You don't train your own model first."
+    },
+    {
+     "text": "Azure IoT Central",
+     "why": "IoT Central is a simplified SaaS IoT platform, not a model training service."
+    },
+    {
+     "text": "Azure Machine Learning",
+     "why": "Correct. Azure Machine Learning is for building, training and managing custom models, including experimentation and lifecycle management."
+    },
+    {
+     "text": "Azure IoT Hub",
+     "why": "IoT Hub handles device communication."
+    }
+   ],
+   "answer": 2,
+   "hint": "Training custom models and managing their lifecycle is work for data scientists. Which platform is built for that?",
+   "explain": "Custom model development → Azure Machine Learning.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-034",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each IoT service to what Learn says it does.",
+   "choices": [
+    "Azure IoT Hub",
+    "Azure IoT Central",
+    "Azure IoT Edge"
+   ],
+   "items": [
+    {
+     "text": "A simplified software as a service (SaaS) IoT platform",
+     "answer": 1,
+     "why": "IoT Central is the SaaS IoT platform."
+    },
+    {
+     "text": "Runs some workloads close to where data is generated",
+     "answer": 2,
+     "why": "IoT Edge extends cloud capabilities to edge devices."
+    },
+    {
+     "text": "Secure, bi-directional communication between cloud and devices",
+     "answer": 0,
+     "why": "IoT Hub provides two-way communication."
+    }
+   ],
+   "explain": "Hub = communication; Central = SaaS platform; Edge = run near devices.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-035",
+   "unit": "U06",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A team builds an assistant that uses a language model, instructions and tools to complete multistep tasks. A manager asks which compute category this falls into. What does Learn say?",
+   "options": [
+    {
+     "text": "An IoT Edge workload that runs next to devices",
+     "why": "IoT Edge runs workloads near devices. It isn't required for agents."
+    },
+    {
+     "text": "A separate compute category called Agent Compute",
+     "why": "Learn says it isn't a separate compute category."
+    },
+    {
+     "text": "An application pattern, not a compute category",
+     "why": "Correct. Learn: treat agentic AI as an application pattern built from Azure AI capabilities, not as a separate compute service category."
+    },
+    {
+     "text": "A type of Azure Virtual Desktop session host",
+     "why": "AVD delivers desktops."
+    }
+   ],
+   "answer": 2,
+   "explain": "Agentic AI = AI model + instructions + context + tools, built with Azure AI services and Azure OpenAI Service plus your app logic.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-036",
+   "unit": "U06",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A smart-building company sends telemetry from devices to the cloud, analyzes it, and pushes model updates back to run near the devices. Which TWO services from Learn's flow are used? (Select two.)",
+   "options": [
+    {
+     "text": "Azure IoT Hub to receive telemetry",
+     "why": "Correct. Learn's flow starts with devices sending telemetry through IoT Hub."
+    },
+    {
+     "text": "Azure IoT Edge to run near devices",
+     "why": "Correct. The IoT Edge runtime applies insights and model updates near the devices."
+    },
+    {
+     "text": "Azure DNS to store the trained models",
+     "why": "DNS resolves domain names. It doesn't store models."
+    },
+    {
+     "text": "Azure Virtual Desktop to show the data",
+     "why": "AVD delivers desktops. It's not part of this flow."
+    }
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "hint": "One service receives data in the cloud. The other runs models close to the devices.",
+   "explain": "Devices → IoT Hub → cloud analytics → IoT Edge near devices (IoT Central can simplify management).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-037",
+   "unit": "U07",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A team wants to host a Python website with automatic scaling and high availability, without managing any infrastructure. Which service fits?",
+   "options": [
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "AVD delivers desktops."
+    },
+    {
+     "text": "Azure IoT Hub",
+     "why": "IoT Hub connects devices."
+    },
+    {
+     "text": "Azure App Service",
+     "why": "Correct. App Service hosts web apps in many languages without managing infrastructure and offers autoscale and HA."
+    },
+    {
+     "text": "Azure Virtual Machines",
+     "why": "VMs mean managing the OS and infrastructure."
+    }
+   ],
+   "answer": 2,
+   "hint": "A website with scaling, and no infrastructure to manage. It's the platform service for web apps.",
+   "explain": "Web app, no infrastructure to manage → App Service.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-038",
+   "unit": "U07",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure App Service supports both Windows and Linux.",
+     "answer": true,
+     "why": "Learn says App Service supports Windows and Linux."
+    },
+    {
+     "text": "App Service supports automated deployments from GitHub and Azure DevOps.",
+     "answer": true,
+     "why": "It supports continuous deployment from GitHub, Azure DevOps or any Git repo."
+    },
+    {
+     "text": "App Service is mainly used to run virtual desktops.",
+     "answer": false,
+     "why": "App Service hosts web apps, APIs, WebJobs and mobile back ends."
+    }
+   ],
+   "hint": "App Service hosts web apps, APIs and back ends. Virtual desktops are a different service.",
+   "explain": "App Service: Windows or Linux, CI/CD from Git, for web-oriented apps.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-039",
+   "unit": "U07",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A web app needs a script that resizes images in the background each night, running in the same context as the app. Which App Service feature fits?",
+   "options": [
+    {
+     "text": "API apps",
+     "why": "API apps host REST APIs."
+    },
+    {
+     "text": "WebJobs",
+     "why": "Correct. WebJobs run a program or script in the same context as an app, scheduled or triggered, often for background tasks."
+    },
+    {
+     "text": "Azure DNS",
+     "why": "DNS resolves domain names."
+    },
+    {
+     "text": "Mobile apps",
+     "why": "Mobile apps build back ends for iOS and Android."
+    }
+   ],
+   "answer": 1,
+   "explain": "Background program or script inside App Service → WebJobs.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-040",
+   "unit": "U07",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A startup builds an iOS and Android app and needs a back end that stores data in a cloud SQL database, lets users sign in with Google, and sends push notifications. Which App Service type fits?",
+   "options": [
+    {
+     "text": "WebJobs",
+     "why": "WebJobs run background tasks."
+    },
+    {
+     "text": "Mobile apps",
+     "why": "Correct. Mobile Apps in App Service provide data storage, social authentication and push notifications."
+    },
+    {
+     "text": "API apps with Swagger support",
+     "why": "API apps host REST APIs, but the push notifications and social sign-in features described are Mobile Apps features."
+    },
+    {
+     "text": "Azure Virtual Desktop",
+     "why": "AVD delivers desktops."
+    }
+   ],
+   "answer": 1,
+   "hint": "Sign-in with Google, push notifications, iOS and Android: who uses this app, and on what?",
+   "explain": "Mobile back end with social sign-in and push → App Service Mobile apps.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-041",
+   "unit": "U07",
+   "pool": "mock",
+   "type": "order",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Order these hosting options from MOST control over the environment to LEAST operational effort, as Learn's hosting spectrum shows.",
+   "steps": [
+    "Virtual machines",
+    "Containers",
+    "Azure App Service"
+   ],
+   "explain": "VMs give maximum control, containers sit in the middle, and App Service needs the least operational effort.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m2-042",
+   "unit": "U07",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants to publish a REST API that partners can find and use. Which TWO App Service capabilities does Learn describe for API apps? (Select two.)",
+   "options": [
+    {
+     "text": "Packaging and publishing the API in Azure Marketplace",
+     "why": "Correct. You can package and publish your API in Azure Marketplace."
+    },
+    {
+     "text": "Running Windows desktops for partners",
+     "why": "Desktops are Azure Virtual Desktop."
+    },
+    {
+     "text": "Bi-directional communication with IoT devices",
+     "why": "Device communication is IoT Hub."
+    },
+    {
+     "text": "Full Swagger support",
+     "why": "Correct. App Service provides full Swagger support for API apps."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "Partners need to read a description of the API and be able to find it. Which options cover those two needs?",
+   "explain": "API apps: REST APIs, Swagger, publish in Azure Marketplace, callable from any HTTP/HTTPS client.",
+   "origin": "lab500"
+  }
+ ]
+}

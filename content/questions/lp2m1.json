@@ -1,0 +1,1264 @@
+{
+ "module": "lp2m1",
+ "title": "Describe the core architectural components of Azure",
+ "questions": [
+  {
+   "id": "lp2m1-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A developer wants to add generative AI and speech capabilities to an existing app on Azure. Which Azure offerings from this unit fit?",
+   "options": [
+    {
+     "text": "Region pairs",
+     "why": "Region pairs are about resilience, not AI."
+    },
+    {
+     "text": "Azure AI services and Azure OpenAI Service",
+     "why": "Correct. Learn: Azure AI services and Azure OpenAI Service add language, vision, speech and generative AI to apps."
+    },
+    {
+     "text": "Azure DNS and Azure Traffic Manager",
+     "why": "These are networking services, not AI capabilities."
+    },
+    {
+     "text": "Resource groups and subscriptions",
+     "why": "These organize and bill resources. They don't add AI features."
+    }
+   ],
+   "answer": 1,
+   "hint": "Generative AI and speech are ready-made AI capabilities. Networking and billing items won't add them.",
+   "explain": "Language, vision, speech and generative AI → Azure AI services and Azure OpenAI Service.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure provides hundreds of services.",
+     "answer": true,
+     "why": "Learn says Azure provides hundreds of services."
+    },
+    {
+     "text": "Azure only supports running existing apps on virtual machines.",
+     "answer": false,
+     "why": "Azure also supports new paradigms such as intelligent bots and generative AI."
+    },
+    {
+     "text": "Azure is a continually expanding set of cloud services.",
+     "answer": true,
+     "why": "This is how Learn defines Azure."
+    }
+   ],
+   "hint": "Azure keeps growing, and it supports new kinds of apps as well as existing ones.",
+   "explain": "Azure: hundreds of services, from VMs to bots and generative AI, and still growing.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-003",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company has moved its apps to Azure VMs. Its architect asks, “What's the next step Learn recommends as our skills grow?”",
+   "options": [
+    {
+     "text": "Buy more VMs for each app as it grows",
+     "why": "More VMs isn't modernization. Learn says the cloud is much more than a place to run VMs."
+    },
+    {
+     "text": "Move every workload back on-premises",
+     "why": "Learn doesn't suggest moving back. It says VMs are a good start."
+    },
+    {
+     "text": "Stop monitoring apps once they're migrated",
+     "why": "Monitoring remains important. Learn's example uses a centralized dashboard."
+    },
+    {
+     "text": "Modernize one workload at a time",
+     "why": "Correct. Learn: as skills grow, modernize one workload at a time, such as moving to managed databases, autoscaling web apps or event-driven services."
+    }
+   ],
+   "answer": 3,
+   "hint": "Running on VMs is the first step. Does Learn suggest a big-bang change or a gradual one?",
+   "explain": "VMs are a starting point. Modernize workloads gradually.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-004",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An internal app has seasonal spikes. Which TWO approaches from Learn's practical example help? (Select two.)",
+   "options": [
+    {
+     "text": "Buy servers sized for the yearly peak demand",
+     "why": "Buying for the peak leaves capacity unused most of the year."
+    },
+    {
+     "text": "Run the app in a single datacenter you own",
+     "why": "Owning a datacenter doesn't match Azure's on-demand approach."
+    },
+    {
+     "text": "Scale up or out with demand, then back down",
+     "why": "Correct. Learn's example scales up or out with demand and back again, so you don't pay for unused capacity."
+    },
+    {
+     "text": "Store the data in managed databases",
+     "why": "Correct. The example stores data in managed databases."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "Host on VMs or managed services, use managed databases, monitor centrally, and scale with demand.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-005",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each need to the Azure modernization option Learn mentions.",
+   "choices": [
+    "Managed databases",
+    "Autoscaling web apps",
+    "Event-driven services",
+    "Azure Machine Learning"
+   ],
+   "items": [
+    {
+     "text": "Stop patching and backing up database servers by hand",
+     "answer": 0,
+     "why": "Managed databases replace manually managed database servers."
+    },
+    {
+     "text": "A website that adds capacity when visitors increase",
+     "answer": 1,
+     "why": "Autoscaling web apps adjust capacity automatically."
+    },
+    {
+     "text": "Run code each time a file arrives or an order is placed",
+     "answer": 2,
+     "why": "Event-driven services react to events."
+    },
+    {
+     "text": "Train models to predict outcomes from data",
+     "answer": 3,
+     "why": "Azure Machine Learning is listed among Azure's AI offerings."
+    }
+   ],
+   "explain": "Learn's modernization path: managed databases, autoscaling web apps, event-driven services, plus AI and ML services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-006",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An executive says, “The cloud is just someone else's computer for running our VMs.” Which statement from Learn best answers this?",
+   "options": [
+    {
+     "text": "Azure VMs run without an operating system, unlike on-premises",
+     "why": "Azure VMs run an operating system."
+    },
+    {
+     "text": "The cloud can't run virtual machines at all, so this is wrong",
+     "why": "Azure does run VMs. Many teams start there."
+    },
+    {
+     "text": "Azure offers one main service, which is virtual machines",
+     "why": "Azure offers hundreds of services."
+    },
+    {
+     "text": "VMs are a good start, but the cloud is much more than that",
+     "why": "Correct. Learn says exactly this, and mentions services that aren't feasible without the cloud."
+    }
+   ],
+   "answer": 3,
+   "hint": "The executive is partly right. Which answer accepts VMs but shows they're only the beginning?",
+   "explain": "VMs are where many start; managed services, AI, IoT and dynamic storage go much further.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-007",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A student wants to try Azure but doesn't have a credit card. Which offer fits?",
+   "options": [
+    {
+     "text": "Enterprise Agreement",
+     "why": "An Enterprise Agreement is for organizations, not individual students."
+    },
+    {
+     "text": "Azure free student account",
+     "why": "Correct. The Azure free student account can be signed up for without a credit card."
+    },
+    {
+     "text": "Azure free account",
+     "why": "The free account needs a credit card for identity verification."
+    },
+    {
+     "text": "Pay-as-you-go subscription",
+     "why": "Pay-as-you-go needs a payment method."
+    }
+   ],
+   "answer": 1,
+   "hint": "The missing credit card is the clue. One offer is made for learners.",
+   "explain": "Student account: $100 credit, free dev tools, no credit card needed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-008",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A new user signs up for the Azure free account. How long can they use the included credit?",
+   "options": [
+    {
+     "text": "Forever",
+     "why": "Credit expires. Only the 65+ always-free services stay free."
+    },
+    {
+     "text": "The first 30 days",
+     "why": "Correct. The free account includes a credit to use for the first 30 days."
+    },
+    {
+     "text": "The first 7 days",
+     "why": "Learn says 30 days, not 7."
+    },
+    {
+     "text": "The first 12 months",
+     "why": "12 months is for free access to popular products, not the credit."
+    }
+   ],
+   "answer": 1,
+   "hint": "The credit and the free services have different durations. The credit is the shorter one.",
+   "explain": "Free account: 12 months of popular products, credit for 30 days, 65+ always-free services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-009",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "When you create an Azure account, a subscription is created for you.",
+     "answer": true,
+     "why": "Learn says this directly."
+    },
+    {
+     "text": "An Azure account can have only one subscription.",
+     "answer": false,
+     "why": "You're free to create additional subscriptions."
+    },
+    {
+     "text": "You can buy Azure through a Microsoft partner.",
+     "answer": true,
+     "why": "Learn lists buying directly, through a representative, or through a partner."
+    }
+   ],
+   "hint": "An account can hold more than one billing container. Azure is sold through more than one channel.",
+   "explain": "Account → subscription created for you → add more subscriptions as needed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-010",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A user signing up for the Azure free account worries about entering a credit card. What does Learn say the card is used for?",
+   "options": [
+    {
+     "text": "An automatic monthly fee for the free account",
+     "why": "There's no automatic monthly fee on the free account."
+    },
+    {
+     "text": "Identity verification, with no charge until you upgrade",
+     "why": "Correct. The card is used for identity verification only. You aren't charged until you upgrade to a paid subscription."
+    },
+    {
+     "text": "Paying for the 65 services listed as always free",
+     "why": "Always-free services are free."
+    },
+    {
+     "text": "A deposit that is returned after 12 months",
+     "why": "Learn doesn't describe any deposit."
+    }
+   ],
+   "answer": 1,
+   "hint": "The free account shouldn't cost anything. So why would Microsoft need a card at all?",
+   "explain": "Free account card = identity verification; charges start only after upgrading.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-011",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team uses one Azure account. Which TWO setups match Learn's guidance on subscriptions? (Select two.)",
+   "options": [
+    {
+     "text": "Put resources outside of any subscription",
+     "why": "Resources are created within subscriptions."
+    },
+    {
+     "text": "Create a new Azure account for every resource",
+     "why": "You don't need a new account per resource. Resources are created inside subscriptions."
+    },
+    {
+     "text": "Separate subscriptions for dev, test and production",
+     "why": "Correct. Learn gives this as an example of using one account with several subscriptions."
+    },
+    {
+     "text": "Add subscriptions after the account exists",
+     "why": "Correct. After creating an account, you're free to create additional subscriptions."
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "One account, many subscriptions; resources live inside subscriptions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-012",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each offer detail to the right Azure offer.",
+   "choices": [
+    "Azure free account",
+    "Azure free student account"
+   ],
+   "items": [
+    {
+     "text": "Credit to use for the first 30 days",
+     "answer": 0,
+     "why": "The free account's credit is for the first 30 days."
+    },
+    {
+     "text": "$100 credit to use in the first 12 months",
+     "answer": 1,
+     "why": "The student account gives $100 for the first 12 months."
+    },
+    {
+     "text": "More than 65 services that are always free",
+     "answer": 0,
+     "why": "Learn lists this for the free account."
+    },
+    {
+     "text": "Free access to certain software developer tools",
+     "answer": 1,
+     "why": "The student offer includes free developer tools."
+    },
+    {
+     "text": "Requires a phone number, a credit card and a Microsoft or GitHub account",
+     "answer": 0,
+     "why": "These are the free account sign-up requirements."
+    }
+   ],
+   "explain": "Free account: 30-day credit, 65+ always free, card for verification. Student: $100 for 12 months, dev tools, no card.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-013",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants a partner to provide a complete managed-cloud solution for Azure, rather than buying directly. Which option from Learn fits?",
+   "options": [
+    {
+     "text": "The Azure free student account offer",
+     "why": "The student account is a free offer for students."
+    },
+    {
+     "text": "A Cloud Solution Provider (CSP) partner",
+     "why": "Correct. Learn: Cloud Solution Provider partners offer a range of complete managed-cloud solutions for Azure."
+    },
+    {
+     "text": "A management group for the partner",
+     "why": "Management groups organize subscriptions. They aren't a way to buy Azure."
+    },
+    {
+     "text": "A sovereign region for the company",
+     "why": "Sovereign regions are isolated Azure instances for compliance."
+    }
+   ],
+   "answer": 1,
+   "hint": "They want someone else to deliver the whole managed solution. Look for a type of partner.",
+   "explain": "Buy Azure directly, through a Microsoft representative, or through a partner such as a CSP.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-014",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What is an Azure availability zone?",
+   "options": [
+    {
+     "text": "A pair of regions at least 300 miles apart",
+     "why": "That's a region pair."
+    },
+    {
+     "text": "Physically separate datacenters within a region",
+     "why": "Correct. Availability zones are physically separate datacenters within a region, each with independent power, cooling and networking."
+    },
+    {
+     "text": "A folder that groups related Azure resources",
+     "why": "That's a resource group."
+    },
+    {
+     "text": "An isolated instance of Azure for governments",
+     "why": "That's a sovereign region."
+    }
+   ],
+   "answer": 1,
+   "hint": "The scope is inside one region, and the point is surviving the loss of a building.",
+   "explain": "Availability zone = physically separate datacenter(s) inside one region.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-015",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin is deploying an app to an Azure region that supports availability zones. What is the minimum number of zones the region has?",
+   "options": [
+    {
+     "text": "Three",
+     "why": "Correct. A minimum of three separate zones are present in all zone-enabled regions."
+    },
+    {
+     "text": "Seven",
+     "why": "Seven isn't the stated minimum."
+    },
+    {
+     "text": "Two",
+     "why": "Learn says a minimum of three."
+    },
+    {
+     "text": "One",
+     "why": "Zone-enabled regions have more than one zone."
+    }
+   ],
+   "answer": 0,
+   "explain": "Zone-enabled regions: at least three availability zones.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-016",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Every Azure region supports availability zones.",
+     "answer": false,
+     "why": "Learn: not all Azure regions currently support availability zones."
+    },
+    {
+     "text": "Each availability zone has independent power, cooling and networking.",
+     "answer": true,
+     "why": "This is what makes a zone an isolation boundary."
+    },
+    {
+     "text": "Customers choose which individual datacenter to deploy a VM into.",
+     "answer": false,
+     "why": "You don't interact with individual datacenters. You choose regions and zones."
+    }
+   ],
+   "explain": "Zones are independent and isolated; you pick regions and zones, not datacenters.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-017",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A team deploys a VM and pins it to Zone 2 in its region. Which availability zone service category is this?",
+   "options": [
+    {
+     "text": "Sovereign service",
+     "why": "There's no 'sovereign' availability zone category."
+    },
+    {
+     "text": "Zonal service",
+     "why": "Correct. Zonal services are pinned to a specific zone. VMs, managed disks and IP addresses are examples."
+    },
+    {
+     "text": "Zone-redundant service",
+     "why": "Zone-redundant services are replicated across zones by the platform automatically."
+    },
+    {
+     "text": "Non-regional service",
+     "why": "Non-regional services are always available from Azure geographies."
+    }
+   ],
+   "answer": 1,
+   "hint": "The team chose one specific zone for the VM. Which category describes pinning?",
+   "explain": "Zonal = you pin the resource to a zone.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-018",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A developer can't find a specific VM size in the region they picked, although it exists in other regions. What's the most likely reason?",
+   "options": [
+    {
+     "text": "VM sizes are the same in every region, so it's a portal error",
+     "why": "Learn says availability varies by region."
+    },
+    {
+     "text": "Some VM sizes and storage types are available only in certain regions",
+     "why": "Correct. Learn: some services or VM features are only available in certain regions, such as specific VM sizes or storage types."
+    },
+    {
+     "text": "Availability zones block large VM sizes",
+     "why": "Zones don't block VM sizes."
+    },
+    {
+     "text": "The subscription has reached its resource group limit",
+     "why": "Resource group limits don't hide VM sizes in one region."
+    }
+   ],
+   "answer": 1,
+   "hint": "The VM size exists, just not here. What differs from region to region?",
+   "explain": "Feature and SKU availability varies by region.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-019",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company wants its database to keep running if one datacenter in its region fails, without having to manage replicas itself. Which option fits best?",
+   "options": [
+    {
+     "text": "Deploying to a region without availability zones",
+     "why": "A region without zones offers no zone-level isolation."
+    },
+    {
+     "text": "A zone-redundant service such as SQL Database",
+     "why": "Correct. Zone-redundant services are replicated automatically across zones by the platform. Learn names SQL Database as an example."
+    },
+    {
+     "text": "A larger VM size",
+     "why": "Size doesn't protect against a datacenter failure."
+    },
+    {
+     "text": "A single VM pinned to one zone",
+     "why": "A single zonal VM goes down with its zone."
+    }
+   ],
+   "answer": 1,
+   "hint": "They don't want to manage copies. Which option spreads itself across zones for you?",
+   "explain": "Survive a zone failure with no replica management → a zone-redundant service.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-020",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An architect designs a multi-zone solution and reads the availability zones section of Learn. Which TWO statements should the architect plan for? (Select two.)",
+   "options": [
+    {
+     "text": "Duplicating services across zones may cost more",
+     "why": "Correct. Learn warns that duplicating services and transferring data between zones could cost money."
+    },
+    {
+     "text": "Zones in a region share one power supply",
+     "why": "Each zone has independent power, cooling and networking."
+    },
+    {
+     "text": "Zones remove the need for any other resilience plans",
+     "why": "A very large event could affect several zones, which is why region pairs exist."
+    },
+    {
+     "text": "Zones are linked by private fiber-optic networks",
+     "why": "Correct. Zones are connected through high-speed, private fiber-optic networks."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "One statement is about the bill for extra copies; the other is about how the buildings are connected.",
+   "explain": "Zones are linked by private fiber, have independent power, and duplication may add cost.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-021",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Match each Azure service to its availability zone category.",
+   "choices": [
+    "Zonal",
+    "Zone-redundant",
+    "Non-regional"
+   ],
+   "items": [
+    {
+     "text": "A virtual machine you place in Zone 1",
+     "answer": 0,
+     "why": "VMs are zonal services pinned to a zone."
+    },
+    {
+     "text": "Zone-redundant storage",
+     "answer": 1,
+     "why": "The platform replicates it across zones automatically."
+    },
+    {
+     "text": "A managed disk attached to a VM in Zone 3",
+     "answer": 0,
+     "why": "Managed disks are listed as zonal."
+    },
+    {
+     "text": "A service always available from Azure geographies, resilient to region-wide outages",
+     "answer": 2,
+     "why": "That's Learn's description of non-regional services."
+    }
+   ],
+   "hint": "Pinned to one zone, spread automatically across zones, or always available in the geography? Sort by those three.",
+   "explain": "Zonal: VMs, managed disks, IPs. Zone-redundant: ZRS, SQL Database. Non-regional: geography-level availability.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-022",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "How far apart are paired Azure regions, at minimum, according to Learn?",
+   "options": [
+    {
+     "text": "At least 300 miles",
+     "why": "Correct. Most regions are paired with another region in the same geography at least 300 miles away."
+    },
+    {
+     "text": "At least 30 miles",
+     "why": "30 miles isn't the figure Learn gives."
+    },
+    {
+     "text": "They're in the same datacenter",
+     "why": "Paired regions are far apart so one disaster can't hit both."
+    },
+    {
+     "text": "At least 3,000 miles",
+     "why": "Pairs are within the same geography, so 3,000 miles isn't the rule."
+    }
+   ],
+   "answer": 0,
+   "hint": "The distance has to be large enough that one disaster is unlikely to hit both.",
+   "explain": "Region pairs: same geography, at least 300 miles apart.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-023",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A U.S. federal agency needs Azure datacenters that are isolated from the main Azure instance and operated by screened U.S. personnel. What should it use?",
+   "options": [
+    {
+     "text": "Any public region that has availability zones",
+     "why": "Zones add resilience but don't provide government isolation."
+    },
+    {
+     "text": "The Brazil South region and its pair",
+     "why": "Brazil South is a regular region with a one-way pairing."
+    },
+    {
+     "text": "An extra availability zone in East US",
+     "why": "A zone is part of a regular region."
+    },
+    {
+     "text": "A sovereign region such as US Gov Virginia",
+     "why": "Correct. US Gov regions are isolated instances for U.S. government agencies and partners, operated by screened U.S. personnel."
+    }
+   ],
+   "answer": 3,
+   "explain": "Sovereign regions = isolated Azure instances for compliance or legal needs.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-024",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company in the U.S. deploys to West US. Which region is its pair, according to Learn's example?",
+   "options": [
+    {
+     "text": "East Asia",
+     "why": "East Asia is paired with Southeast Asia, not West US."
+    },
+    {
+     "text": "North Europe",
+     "why": "Pairs stay in the same geography, and North Europe isn't in the US."
+    },
+    {
+     "text": "East US",
+     "why": "Correct. Learn gives West US paired with East US."
+    },
+    {
+     "text": "Brazil South",
+     "why": "Brazil South is paired with South Central US, one way."
+    }
+   ],
+   "answer": 2,
+   "hint": "The pair stays within the same geography, on the opposite coast.",
+   "explain": "Learn examples: West US ↔ East US, Southeast Asia ↔ East Asia.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-025",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Every Azure service automatically replicates its data to the paired region.",
+     "answer": false,
+     "why": "Learn: not all services automatically replicate. The customer may need to configure it."
+    },
+    {
+     "text": "Planned Azure updates are rolled out to paired regions one region at a time.",
+     "answer": true,
+     "why": "This minimizes downtime and the risk of an outage."
+    },
+    {
+     "text": "Microsoft directly maintains the datacenters in the China sovereign regions.",
+     "answer": false,
+     "why": "China regions run through a partnership with 21Vianet. Microsoft doesn't directly maintain them."
+    },
+    {
+     "text": "In an extensive outage, one region in every pair is prioritized for restoration.",
+     "answer": true,
+     "why": "This is one of the listed advantages of region pairs."
+    }
+   ],
+   "explain": "Replication isn't always automatic; updates and restores are staggered across a pair.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-026",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company runs its primary workload in Brazil South with a secondary in South Central US. It assumes South Central US also backs up to Brazil South. Is that correct?",
+   "options": [
+    {
+     "text": "Yes. Every region pair is bidirectional by design",
+     "why": "Most pairs are bidirectional, but Brazil South is a one-direction exception."
+    },
+    {
+     "text": "No, because Brazil South has no pair of any kind",
+     "why": "Brazil South does have a pair: South Central US, one way."
+    },
+    {
+     "text": "Yes, because both regions are in the same geography",
+     "why": "Brazil South is paired with a region outside its geography."
+    },
+    {
+     "text": "No. The pairing works in one direction",
+     "why": "Correct. Learn: Brazil South's secondary is South Central US, but the secondary of South Central US isn't Brazil South."
+    }
+   ],
+   "answer": 3,
+   "hint": "Most pairs work both ways, but Learn names this one as an exception.",
+   "explain": "Brazil South: one-direction pairing, outside its geography.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-027",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A company deploys to Italy North, which has no traditional region pair. Which TWO resilience options does Learn say such regions rely on? (Select two.)",
+   "options": [
+    {
+     "text": "Automatic failover to a paired region",
+     "why": "There's no traditional pair to fail over to."
+    },
+    {
+     "text": "Availability zones",
+     "why": "Correct. Regions without a traditional pair rely on availability zones."
+    },
+    {
+     "text": "A sovereign region in the same country",
+     "why": "Sovereign regions are for compliance and legal needs, not a substitute pair."
+    },
+    {
+     "text": "Geo-redundant storage",
+     "why": "Correct. They also rely on geo-redundant storage."
+    }
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "hint": "With no partner region, protection comes from inside the region and from copies kept further away.",
+   "explain": "No traditional pair (Italy North, Poland Central, Israel Central) → availability zones + geo-redundant storage.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-028",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A developer set up a temporary test environment with a VM, a database and a virtual network, all in one resource group. The test is over. What is the quickest way to remove everything?",
+   "options": [
+    {
+     "text": "Rename the resource group",
+     "why": "Resource groups can't be renamed after creation, and renaming wouldn't delete anything."
+    },
+    {
+     "text": "Delete the resource group",
+     "why": "Correct. Deleting a resource group deletes everything in it, which is why Learn suggests grouping temporary environments."
+    },
+    {
+     "text": "Nest the resource group inside another one",
+     "why": "Resource groups can't be nested."
+    },
+    {
+     "text": "Move the resource group into a subscription",
+     "why": "Resource groups are already in a subscription."
+    }
+   ],
+   "answer": 1,
+   "explain": "Group temporary resources together and delete the whole group when done.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-029",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "A resource can belong to two resource groups at the same time.",
+     "answer": false,
+     "why": "Every resource belongs to exactly one resource group at a time."
+    },
+    {
+     "text": "Resource groups can be nested inside other resource groups.",
+     "answer": false,
+     "why": "Resource groups can't be nested."
+    },
+    {
+     "text": "Granting access on a resource group applies to all its resources.",
+     "answer": true,
+     "why": "Actions on a group affect all resources inside it."
+    }
+   ],
+   "hint": "A resource has exactly one parent group, and groups are flat. Access flows down to what's inside.",
+   "explain": "One group per resource, no nesting, and group-level actions apply to everything inside.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-030",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Finance wants a separate invoice for the production workload and another for dev/test. What does Learn recommend?",
+   "options": [
+    {
+     "text": "Rename the subscription each month",
+     "why": "Renaming doesn't separate invoices."
+    },
+    {
+     "text": "Deploy the workloads to two zones",
+     "why": "Zones are physical infrastructure, not billing units."
+    },
+    {
+     "text": "Create two resource groups in one subscription",
+     "why": "Resource groups don't produce separate invoices."
+    },
+    {
+     "text": "Create separate subscriptions for each",
+     "why": "Correct. The subscription is a billing boundary. Azure generates separate billing reports and invoices for each subscription."
+    }
+   ],
+   "answer": 3,
+   "hint": "Invoices are generated per billing boundary. Which container is that?",
+   "explain": "Separate invoices → separate subscriptions (billing boundary).",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-031",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin made a typo when naming a resource group called “prodution-web”. What can the admin do?",
+   "options": [
+    {
+     "text": "Create a new group and move the resources",
+     "why": "Correct. Resource groups can't be renamed, but you can create a new group and move resources that support it."
+    },
+    {
+     "text": "Nest the old group inside a new, correctly named one",
+     "why": "Resource groups can't be nested."
+    },
+    {
+     "text": "Change the group's name by applying a resource lock",
+     "why": "Locks prevent changes or deletion. They don't rename anything."
+    },
+    {
+     "text": "Rename the group from its Overview page in the portal",
+     "why": "Learn: resource groups can't be renamed after creation."
+    }
+   ],
+   "answer": 0,
+   "hint": "A group's name is fixed after creation. What can still be changed is where the resources live.",
+   "explain": "Choose names carefully: resource groups can't be renamed.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-032",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A company has one Azure account. Which TWO reasons from Learn justify creating additional subscriptions? (Select two.)",
+   "options": [
+    {
+     "text": "Nest resource groups inside each other for each team",
+     "why": "Resource groups can't be nested."
+    },
+    {
+     "text": "Track costs separately for workloads",
+     "why": "Correct. Billing is a reason: track costs separately."
+    },
+    {
+     "text": "Separate dev and production environments",
+     "why": "Correct. Environments are a reason for separate subscriptions, and access control occurs at subscription level."
+    },
+    {
+     "text": "Be able to rename existing resource groups",
+     "why": "Subscriptions don't make resource groups renameable."
+    }
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "hint": "Think of the two boundaries that a subscription gives you: who can access what, and billing.",
+   "explain": "Separate subscriptions for environments, team/workload boundaries, and billing.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-033",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Dev and production must have different spending limits and different access rules. Which subscription boundary does this use?",
+   "options": [
+    {
+     "text": "Availability zone boundary",
+     "why": "Availability zones are physical infrastructure."
+    },
+    {
+     "text": "Access control boundary",
+     "why": "Correct. Learn's example: a dev subscription and a prod subscription, each with different spending limits and access rules, uses the access control boundary."
+    },
+    {
+     "text": "Billing boundary",
+     "why": "The billing boundary is about separate billing reports and invoices."
+    },
+    {
+     "text": "Resource group nesting",
+     "why": "Resource groups can't be nested."
+    }
+   ],
+   "answer": 1,
+   "hint": "Each subscription can have its own rules about who can do what. Which boundary type is that?",
+   "explain": "Access-management policies are applied at the subscription level.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-034",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "An Azure subscription links to an Azure account, which is an identity in Microsoft Entra ID.",
+     "answer": true,
+     "why": "Learn says this, or an identity in a directory that Entra ID trusts."
+    },
+    {
+     "text": "Deleting a resource group leaves its resources behind as orphans.",
+     "answer": false,
+     "why": "Deleting a resource group deletes everything in it."
+    },
+    {
+     "text": "Learn sets strict rules for how resource groups must be structured.",
+     "answer": false,
+     "why": "There are no hard rules. Choose what works for your situation."
+    },
+    {
+     "text": "A subscription is a unit of management, billing and scale.",
+     "answer": true,
+     "why": "That's how Learn describes subscriptions."
+    }
+   ],
+   "explain": "Subscriptions link to Entra identities; deleting a group deletes its resources; structure is flexible.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-035",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A company has 40 subscriptions across several departments and wants to apply one compliance rule to all of them at once. Which Azure feature fits?",
+   "options": [
+    {
+     "text": "Availability zones",
+     "why": "Zones are physical infrastructure."
+    },
+    {
+     "text": "Region pairs",
+     "why": "Region pairs are about resilience, not governance."
+    },
+    {
+     "text": "Management groups",
+     "why": "Correct. Management groups sit above subscriptions; conditions applied to a group are inherited by all its subscriptions."
+    },
+    {
+     "text": "Resource groups",
+     "why": "Resource groups sit below subscriptions, so they can't group subscriptions."
+    }
+   ],
+   "answer": 2,
+   "hint": "You need a level above subscriptions, so that one rule reaches all 40.",
+   "explain": "Govern many subscriptions at once → management groups.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-036",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "order",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Order the Azure management hierarchy from the TOP (broadest) to the BOTTOM.",
+   "steps": [
+    "Management groups",
+    "Subscriptions",
+    "Resource groups",
+    "Resources"
+   ],
+   "explain": "Resources go into resource groups, which go into subscriptions, which go into management groups.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-037",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A Production management group has a policy limiting VMs to the US West region. A subscription owner under that group tries to override it. What happens?",
+   "options": [
+    {
+     "text": "The owner can't override it, because it's inherited from the management group",
+     "why": "Correct. Learn: the policy inherits to all subscriptions and the resource or subscription owner can't override it."
+    },
+    {
+     "text": "The policy is removed from the whole tenant",
+     "why": "Nothing removes the policy tenant-wide."
+    },
+    {
+     "text": "The override works, because owners control their subscriptions",
+     "why": "Learn says the owner can't override an inherited management-group policy."
+    },
+    {
+     "text": "The policy applies to new subscriptions, not existing ones",
+     "why": "It applies to all subscriptions under the group, existing ones included."
+    }
+   ],
+   "answer": 0,
+   "hint": "Settings applied higher up flow down. Can a lower level cancel them?",
+   "explain": "Management group policies are inherited and can't be overridden lower down.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-038",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Management groups can be nested up to six levels deep, not counting the root or subscription level.",
+     "answer": true,
+     "why": "Learn gives this limit."
+    },
+    {
+     "text": "A subscription can have two parent management groups.",
+     "answer": false,
+     "why": "Each management group and subscription can have only one parent."
+    },
+    {
+     "text": "Every Microsoft Entra tenant has a single top-level Tenant Root Group.",
+     "answer": true,
+     "why": "All management groups and subscriptions fold up to it."
+    }
+   ],
+   "hint": "Each child has a single parent. Compare that with every row.",
+   "explain": "6 levels deep, one parent each, one Tenant Root Group per tenant.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-039",
+   "unit": "U05",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A security team must give auditors Reader access to all 25 subscriptions in the Finance department, and keep it in place as new subscriptions are added. What's the best approach from Learn?",
+   "options": [
+    {
+     "text": "One RBAC assignment on a management group",
+     "why": "Correct. One RBAC assignment on the management group is inherited by everything underneath, with no scripting per subscription."
+    },
+    {
+     "text": "One resource group that contains all 25 subscriptions",
+     "why": "Resource groups can't contain subscriptions."
+    },
+    {
+     "text": "A scripted RBAC assignment in each of the 25 subscriptions",
+     "why": "Learn says management groups remove the need to script RBAC across individual subscriptions."
+    },
+    {
+     "text": "Nest the 25 subscriptions inside each other in a chain",
+     "why": "Subscriptions can't be nested inside each other."
+    }
+   ],
+   "answer": 0,
+   "explain": "One RBAC assignment on a management group is inherited by all subscriptions and resources below.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp2m1-040",
+   "unit": "U05",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An architect designs a management group hierarchy for a large enterprise. Which TWO facts from Learn are limits they must respect? (Select two.)",
+   "options": [
+    {
+     "text": "Each management group and subscription can have only one parent",
+     "why": "Correct. Learn: each management group and subscription can have only one parent."
+    },
+    {
+     "text": "Management groups can be nested up to 20 levels deep",
+     "why": "The limit is six levels, not 20."
+    },
+    {
+     "text": "Each subscription can belong to several management groups at once",
+     "why": "A subscription has only one parent."
+    },
+    {
+     "text": "A single directory supports up to 10,000 management groups",
+     "why": "Correct. Learn: a single directory supports up to 10,000 management groups."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "One limit is a count for the whole directory. The other is about how many parents a child may have.",
+   "explain": "10,000 groups per directory, one parent each, six levels deep.",
+   "origin": "lab500"
+  }
+ ]
+}

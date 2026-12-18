@@ -1,0 +1,517 @@
+{
+  "title": "AZ-900: Microsoft Azure Fundamentals",
+  "exam": "AZ-900",
+  "courseCode": "AZ-900T00",
+  "site": "https://aryantripathi.dev/az-900",
+  "repo": "https://github.com/EricKart/az-900-prep",
+  "studyGuide": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+  "mock": {
+    "questions": 50,
+    "minutes": 45
+  },
+  "skillAreas": [
+    {
+      "n": 1,
+      "title": "Describe cloud concepts",
+      "weight": "25–30%",
+      "mockTarget": 14
+    },
+    {
+      "n": 2,
+      "title": "Describe Azure architecture and services",
+      "weight": "35–40%",
+      "mockTarget": 19
+    },
+    {
+      "n": 3,
+      "title": "Describe Azure management and governance",
+      "weight": "30–35%",
+      "mockTarget": 17
+    }
+  ],
+  "paths": [
+    {
+      "n": 1,
+      "id": "lp1",
+      "short": "Cloud concepts",
+      "title": "Describe cloud concepts",
+      "skillArea": 1,
+      "minutes": 56,
+      "learnUrl": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/",
+      "modules": [
+        {
+          "n": 1,
+          "id": "lp1m1",
+          "slug": "describe-cloud-compute",
+          "title": "Describe cloud computing",
+          "minutes": 24,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+          "units": [
+            {
+              "u": "U03",
+              "title": "What is cloud computing",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/3-what-cloud-compute",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe the shared responsibility model",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/4-describe-shared-responsibility-model",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Define cloud models",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/5-define-cloud-models",
+              "exercise": false
+            },
+            {
+              "u": "U06",
+              "title": "Describe the consumption-based model",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/6-describe-consumption-based-model",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "id": "lp1m2",
+          "slug": "describe-benefits-use-cloud-services",
+          "title": "Describe the benefits of using cloud services",
+          "minutes": 19,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe the benefits of high availability and scalability in the cloud",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/2-high-availability-scalability-cloud",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe the benefits of reliability and predictability in the cloud",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/3-reliability-predictability-cloud",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe the benefits of security and governance in the cloud",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/4-security-governance-cloud",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Describe the benefits of manageability in the cloud",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/5-manageability-cloud",
+              "exercise": false
+            },
+            {
+              "u": "U06",
+              "title": "Describe sustainability considerations in the cloud",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/5a-describe-sustainability-cloud",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "id": "lp1m3",
+          "slug": "describe-cloud-service-types",
+          "title": "Describe cloud service types",
+          "minutes": 13,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe Infrastructure as a Service",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/2-describe-infrastructure-service",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe Platform as a Service",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/3-describe-platform-service",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe Software as a Service",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/4-describe-software-service",
+              "exercise": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "id": "lp2",
+      "short": "Architecture and services",
+      "title": "Describe Azure architecture and services",
+      "skillArea": 2,
+      "minutes": 168,
+      "learnUrl": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/",
+      "modules": [
+        {
+          "n": 1,
+          "id": "lp2m1",
+          "slug": "describe-core-architectural-components-of-azure",
+          "title": "Describe the core architectural components of Azure",
+          "minutes": 28,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "What is Microsoft Azure",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/2-what-microsoft-azure",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Get started with Azure accounts",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/3-get-started-azure-accounts",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe Azure physical infrastructure",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/5-describe-azure-physical-infrastructure",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Describe Azure management infrastructure",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/6-describe-azure-management-infrastructure",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "id": "lp2m2",
+          "slug": "describe-azure-compute-networking-services",
+          "title": "Describe Azure compute services",
+          "minutes": 33,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe Azure virtual machines",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/2-virtual-machines",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe Azure virtual desktop",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/4-virtual-desktop",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe Azure containers",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/5-containers",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Describe Azure functions",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/6-functions",
+              "exercise": false
+            },
+            {
+              "u": "U06",
+              "title": "Describe AI, machine learning, and IoT/Edge services in Azure",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/12a-describe-ai-ml-iot-edge-services",
+              "exercise": false
+            },
+            {
+              "u": "U07",
+              "title": "Describe application hosting options",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/7-describe-application-hosting-options",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "id": "lp2m3",
+          "slug": "describe-azure-networking-services",
+          "title": "Describe Azure networking services",
+          "minutes": 24,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-azure-networking-services/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe Azure virtual networking",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-networking-services/2-virtual-network",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe Azure virtual private networks",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-networking-services/3-virtual-private-networks",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe Azure ExpressRoute",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-networking-services/4-expressroute",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Describe Azure DNS",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-networking-services/5-domain-name-system",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "id": "lp2m4",
+          "slug": "describe-azure-storage-services",
+          "title": "Describe Azure storage services",
+          "minutes": 36,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-azure-storage-services/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe Azure storage accounts",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-storage-services/2-accounts",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe Azure storage redundancy",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-storage-services/3-redundancy",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe Azure storage services",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-storage-services/4-describe-azure-storage-services",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Identify Azure data migration options",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-storage-services/6-identify-azure-data-migration-options",
+              "exercise": false
+            },
+            {
+              "u": "U06",
+              "title": "Identify Azure file movement options",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-storage-services/7-identify-azure-file-movement-options",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "id": "lp2m5",
+          "slug": "describe-azure-identity-access-security",
+          "title": "Describe Azure identity, access, and security",
+          "minutes": 47,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe Azure directory services",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/2-directory-services",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe Azure authentication methods",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/3-authentication-methods",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe Azure external identities",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/4-external-identities",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Describe Azure conditional access",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/5-conditional-access",
+              "exercise": false
+            },
+            {
+              "u": "U06",
+              "title": "Describe Azure role-based access control",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/6-role-based-access-control",
+              "exercise": false
+            },
+            {
+              "u": "U07",
+              "title": "Describe Zero Trust model",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/7-describe-zero-trust-model",
+              "exercise": false
+            },
+            {
+              "u": "U08",
+              "title": "Describe defense-in-depth",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/8-describe-defense-depth",
+              "exercise": false
+            },
+            {
+              "u": "U09",
+              "title": "Describe encryption and key management in Azure",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/9a-describe-encryption-key-management",
+              "exercise": false
+            },
+            {
+              "u": "U10",
+              "title": "Describe Microsoft Defender for Cloud",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/9-describe-microsoft-defender-for-cloud",
+              "exercise": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "id": "lp3",
+      "short": "Management and governance",
+      "title": "Describe Azure management and governance",
+      "skillArea": 3,
+      "minutes": 81,
+      "learnUrl": "https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/",
+      "modules": [
+        {
+          "n": 1,
+          "id": "lp3m1",
+          "slug": "describe-cost-management-azure",
+          "title": "Describe cost management in Azure",
+          "minutes": 27,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe factors that can affect costs in Azure",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/2-describe-factors-affect-costs-azure",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Explore the pricing calculator",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/3-compare-pricing-total-cost-of-ownership-calculators",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe the Microsoft Cost Management tool",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/6-describe-azure-tool",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Describe the purpose of tags",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/7-describe-purpose-of-tags",
+              "exercise": false
+            },
+            {
+              "u": "U06",
+              "title": "Describe cost optimization options in Azure",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/7a-describe-cost-optimization-options",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "id": "lp3m2",
+          "slug": "describe-features-tools-azure-for-governance-compliance",
+          "title": "Describe features and tools in Azure for governance and compliance",
+          "minutes": 19,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-azure-for-governance-compliance/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe the purpose of Microsoft Purview",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-azure-for-governance-compliance/2-describe-purpose-microsoft-purview",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe the purpose of Azure Policy",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-azure-for-governance-compliance/3-describe-purpose-azure-policy",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe the purpose of resource locks",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-azure-for-governance-compliance/4-describe-purpose-resource-locks",
+              "exercise": false
+            },
+            {
+              "u": "U05",
+              "title": "Describe the purpose of the Service Trust portal",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-azure-for-governance-compliance/6-describe-purpose-service-trust-portal",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "id": "lp3m3",
+          "slug": "describe-features-tools-manage-deploy-azure-resources",
+          "title": "Describe features and tools for managing and deploying Azure resources",
+          "minutes": 22,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-manage-deploy-azure-resources/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe tools for interacting with Azure",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-manage-deploy-azure-resources/2-describe-interacting-azure",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe the purpose of Azure Arc",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-manage-deploy-azure-resources/3-describe-purpose-of-azure-arc",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe Azure Resource Manager and Azure ARM templates",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-manage-deploy-azure-resources/4-describe-azure-resource-manager-azure-arm-templates",
+              "exercise": false
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "id": "lp3m4",
+          "slug": "describe-monitoring-tools-azure",
+          "title": "Describe monitoring tools in Azure",
+          "minutes": 13,
+          "learnUrl": "https://learn.microsoft.com/en-us/training/modules/describe-monitoring-tools-azure/",
+          "units": [
+            {
+              "u": "U02",
+              "title": "Describe the purpose of Azure Advisor",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-monitoring-tools-azure/2-describe-purpose-of-azure-advisor",
+              "exercise": false
+            },
+            {
+              "u": "U03",
+              "title": "Describe Azure Service Health",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-monitoring-tools-azure/3-describe-azure-service-health",
+              "exercise": false
+            },
+            {
+              "u": "U04",
+              "title": "Describe Azure Monitor",
+              "url": "https://learn.microsoft.com/en-us/training/modules/describe-monitoring-tools-azure/4-describe-azure-monitor",
+              "exercise": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

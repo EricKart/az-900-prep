@@ -1,0 +1,1142 @@
+{
+ "module": "lp3m4",
+ "title": "Describe monitoring tools in Azure",
+ "questions": [
+  {
+   "id": "lp3m4-001",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which is not one of the recommendation categories for Azure Advisor?",
+   "options": [
+    {
+     "text": "Operational Excellence",
+     "why": "Operational Excellence is one of the five Advisor categories."
+    },
+    {
+     "text": "Cost",
+     "why": "Cost is one of the five Advisor categories."
+    },
+    {
+     "text": "Capacity",
+     "why": "Correct. Capacity isn't an Advisor category."
+    },
+    {
+     "text": "Reliability",
+     "why": "Reliability is one of the five Advisor categories."
+    }
+   ],
+   "answer": 2,
+   "hint": "Advisor's five categories are Reliability, Security, Performance, Cost and one more. Which option is the outsider?",
+   "explain": "The five categories are Reliability, Security, Performance, Operational Excellence and Cost.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-002",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What does Azure Advisor do?",
+   "options": [
+    {
+     "text": "It projects on-premises servers into Azure Resource Manager",
+     "why": "Projecting non-Azure resources into ARM is Azure Arc."
+    },
+    {
+     "text": "It prevents resources from being deleted",
+     "why": "Preventing deletion is what resource locks do."
+    },
+    {
+     "text": "It recommends improvements based on your deployed resources",
+     "why": "Correct. Advisor is a personalized best-practices guide based on your actual resources."
+    },
+    {
+     "text": "It estimates the cost of resources you haven't deployed yet",
+     "why": "Estimating costs before deployment is the pricing calculator."
+    }
+   ],
+   "answer": 2,
+   "hint": "It looks at what you already run. What does it give you?",
+   "explain": "Advisor analyzes your deployed resources and recommends improvements, each with a suggested action.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-003",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Advisor recommends resizing a VM, but your team has a planned upgrade next month and doesn't want to act now. What can you do with the recommendation?",
+   "options": [
+    {
+     "text": "Postpone it until after the upgrade",
+     "why": "Correct. Each recommendation can be acted on right away, postponed or dismissed."
+    },
+    {
+     "text": "Move it to the Service Trust Portal",
+     "why": "The Service Trust Portal is for Microsoft compliance documents."
+    },
+    {
+     "text": "Nothing, Advisor applies it after 7 days",
+     "why": "Advisor doesn't apply changes automatically. You decide."
+    },
+    {
+     "text": "Convert it into a resource lock",
+     "why": "Recommendations can't be turned into locks."
+    }
+   ],
+   "answer": 0,
+   "hint": "You agree with it, just not yet.",
+   "explain": "Advisor recommendations include a suggested action that you can take right away, postpone or dismiss.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-004",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An admin wants to see Advisor recommendations for only one resource group in one of several subscriptions. Is this possible?",
+   "options": [
+    {
+     "text": "Yes, the dashboard can be filtered by subscription, resource group or service",
+     "why": "Correct. Learn says you can filter by subscription, resource group or service."
+    },
+    {
+     "text": "No, the dashboard shows one subscription at a time, without filters",
+     "why": "The dashboard shows recommendations for all your subscriptions and supports filters."
+    },
+    {
+     "text": "No, Advisor works at the management group level and not below",
+     "why": "Advisor isn't limited to management groups."
+    },
+    {
+     "text": "Yes, but you'd have to export the data to the pricing calculator",
+     "why": "The pricing calculator isn't connected to Advisor."
+    }
+   ],
+   "answer": 0,
+   "explain": "The Advisor dashboard covers all your subscriptions and can be filtered by subscription, resource group or service.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-005",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each Advisor recommendation to its category.",
+   "choices": [
+    "Reliability",
+    "Security",
+    "Performance",
+    "Cost"
+   ],
+   "items": [
+    {
+     "text": "Shut down a VM that has averaged 2% CPU for a month",
+     "answer": 3,
+     "why": "Reducing spend on an underused resource is a Cost recommendation."
+    },
+    {
+     "text": "A VM has a vulnerability that could lead to a breach",
+     "answer": 1,
+     "why": "Threats and vulnerabilities are the Security category."
+    },
+    {
+     "text": "An app's single instance is a configuration risk to its availability",
+     "answer": 0,
+     "why": "Configuration risks that could stop an app running are the Reliability category."
+    },
+    {
+     "text": "A database is hitting its limits and slowing the app down",
+     "answer": 2,
+     "why": "Changes that speed up your applications are the Performance category."
+    }
+   ],
+   "hint": "Continuity, threats, speed or spending?",
+   "explain": "Reliability keeps apps running, Security finds vulnerabilities, Performance speeds things up, and Cost lowers spending.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-006",
+   "unit": "U02",
+   "pool": "mock",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Advisor can notify you when new recommendations appear.",
+     "answer": true,
+     "why": "You can set up notifications for new recommendations."
+    },
+    {
+     "text": "Azure Advisor blocks deployments that don't follow its recommendations.",
+     "answer": false,
+     "why": "Advisor only recommends. Blocking non-compliant deployments is Azure Policy's job."
+    },
+    {
+     "text": "Operational Excellence recommendations suggest improvements to workflows and deployments.",
+     "answer": true,
+     "why": "That's how Learn describes the Operational Excellence category."
+    }
+   ],
+   "explain": "Advisor notifies and recommends; it doesn't enforce.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-007",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Your manager asks for one place in the portal that gives personalized suggestions to cut Azure spending and close security gaps on resources you already run. Which service is it?",
+   "options": [
+    {
+     "text": "Azure Status",
+     "why": "Azure Status shows global Azure health, not personalized suggestions."
+    },
+    {
+     "text": "Microsoft Purview",
+     "why": "Purview governs data. It doesn't recommend cost savings for resources."
+    },
+    {
+     "text": "Azure pricing calculator",
+     "why": "The calculator estimates planned resources. It doesn't analyze what you already run."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Correct. Advisor's Cost and Security categories cover both, based on your actual resources."
+    }
+   ],
+   "answer": 3,
+   "hint": "Suggestions for resources you already run, covering both savings and security.",
+   "explain": "Advisor is a personalized best-practices guide built into the portal, covering cost, security, reliability, performance and operational excellence.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-008",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Advisor recommends a change the team has decided it will never make, because it doesn't fit their design. What can they do with the recommendation?",
+   "options": [
+    {
+     "text": "Delete Azure Advisor from the portal",
+     "why": "Advisor is built into the portal; you don't delete it."
+    },
+    {
+     "text": "Put a lock on the recommendation",
+     "why": "Locks apply to resources, not recommendations."
+    },
+    {
+     "text": "Move the recommendation to another region",
+     "why": "Recommendations don't live in regions."
+    },
+    {
+     "text": "Dismiss the recommendation",
+     "why": "Correct. Each recommendation can be acted on right away, postponed or dismissed."
+    }
+   ],
+   "answer": 3,
+   "hint": "They'll never act on it. Is there a way to clear it from the list?",
+   "explain": "Act now, postpone, or dismiss.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-009",
+   "unit": "U02",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Advisor recommendations fall into five categories.",
+     "answer": true,
+     "why": "Reliability, Security, Performance, Operational Excellence and Cost."
+    },
+    {
+     "text": "Azure Advisor is a third-party tool bought from Azure Marketplace.",
+     "answer": false,
+     "why": "Advisor is a personalized best-practices guide built into the Azure portal."
+    },
+    {
+     "text": "Advisor's Performance category finds ways to reduce your Azure spending.",
+     "answer": false,
+     "why": "That's the Cost category. Performance identifies changes that speed up your applications."
+    },
+    {
+     "text": "Advisor's Reliability category flags configuration risks.",
+     "answer": true,
+     "why": "Reliability helps keep apps running by flagging configuration risks."
+    }
+   ],
+   "hint": "Spending and speed are separate categories. Advisor is a built-in Azure service.",
+   "explain": "Five categories, built into the portal; know what each category does.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-010",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "Which part of Azure Service Health gives a global view of Azure health across all services and regions?",
+   "options": [
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor gives recommendations. It isn't one of the three health views."
+    },
+    {
+     "text": "Azure Status",
+     "why": "Correct. Azure Status shows Azure health across all services and regions."
+    },
+    {
+     "text": "Service Health",
+     "why": "Service Health focuses on the services and regions you use, not all of them."
+    },
+    {
+     "text": "Resource Health",
+     "why": "Resource Health focuses on individual resources, not the global picture."
+    }
+   ],
+   "answer": 1,
+   "explain": "Azure Status is the broadest view: everything in Azure, worldwide.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-011",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A virtual machine has stopped responding. Which view tells the team whether that specific VM is running normally, and whether the problem is on Azure's side or theirs?",
+   "options": [
+    {
+     "text": "Azure Policy",
+     "why": "Azure Policy checks compliance, not health."
+    },
+    {
+     "text": "Resource Health",
+     "why": "Correct. Resource Health zooms in on individual resources and says whose side a problem is on."
+    },
+    {
+     "text": "Azure Status",
+     "why": "Azure Status is global and doesn't look at your specific VM."
+    },
+    {
+     "text": "Cost analysis",
+     "why": "Cost analysis shows spending, not health."
+    }
+   ],
+   "answer": 1,
+   "hint": "The question is about one specific resource, so you need the narrowest view.",
+   "explain": "Resource Health is the narrowest view: one specific resource and the cause of its problem.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-012",
+   "unit": "U03",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "You receive an email that VMs in an Azure region where you have VMs deployed are experiencing an outage. Which component of Azure Service Health will tell you whether your application is impacted?",
+   "options": [
+    {
+     "text": "Resource Health",
+     "why": "Correct. Resource Health tells you whether your specific resources are running normally or affected."
+    },
+    {
+     "text": "Service Health",
+     "why": "Service Health shows events for the services and regions you use, but not whether each of your resources is affected."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor gives recommendations, not health status."
+    },
+    {
+     "text": "Azure Status",
+     "why": "Azure Status shows the global picture, not the impact on your specific resources."
+    }
+   ],
+   "answer": 0,
+   "explain": "This is Learn's knowledge-check question. To see if your own resources (and so your app) are affected, use Resource Health.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-013",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Which TWO kinds of information does the Service Health view show for the services and regions you use? (Select two.)",
+   "options": [
+    {
+     "text": "Health advisories",
+     "why": "Correct. Service Health shows health advisories relevant to you."
+    },
+    {
+     "text": "Sensitive data classification",
+     "why": "Data classification is a Microsoft Purview capability."
+    },
+    {
+     "text": "Planned maintenance",
+     "why": "Correct. Service Health shows planned maintenance relevant to you."
+    },
+    {
+     "text": "Monthly spending by resource group",
+     "why": "Spending is shown in Cost Management."
+    }
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "hint": "Choose items about the condition of Azure services, not about spending or data.",
+   "explain": "Service Health shows outages, planned maintenance and health advisories for your environment, and you can set alerts on them.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-014",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "order",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "Order the three Azure Service Health views from the broadest scope to the narrowest.",
+   "steps": [
+    "Azure Status",
+    "Service Health",
+    "Resource Health"
+   ],
+   "hint": "Start with all of Azure worldwide, and finish with one item you own.",
+   "explain": "Azure Status covers all of Azure, Service Health covers the services and regions you use, and Resource Health covers one resource.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-015",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Service Health can send you alerts about issues that affect the services you use.",
+     "answer": true,
+     "why": "You can set up alerts in Service Health so you're notified automatically."
+    },
+    {
+     "text": "Azure Service Health deletes old alerts as soon as an issue is resolved.",
+     "answer": false,
+     "why": "Historical alerts are retained so you can spot recurring trends."
+    },
+    {
+     "text": "Azure Status shows only the services you have deployed.",
+     "answer": false,
+     "why": "Azure Status is global: all services and all regions. Service Health is the personalized view."
+    },
+    {
+     "text": "When an event affects your workloads, Service Health provides links to support.",
+     "answer": true,
+     "why": "Learn describes support links as part of Service Health's operational value."
+    }
+   ],
+   "hint": "One view is global and shows everything. Past events stay available for you to review.",
+   "explain": "Service Health has alerts and support links, keeps history, and Azure Status is the global (not personalized) view.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-016",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each situation to the right view.",
+   "choices": [
+    "Azure Status",
+    "Service Health",
+    "Resource Health"
+   ],
+   "items": [
+    {
+     "text": "News sites report a big cloud outage and you want to know whether Azure is involved",
+     "answer": 0,
+     "why": "Azure Status gives the global picture across all services and regions."
+    },
+    {
+     "text": "You want to be told in advance about planned maintenance in the regions you use",
+     "answer": 1,
+     "why": "Service Health shows planned maintenance for the services and regions you use, with alerts."
+    },
+    {
+     "text": "One VM isn't responding and you need to know whether Azure is at fault",
+     "answer": 2,
+     "why": "Resource Health tells you if a specific resource has a problem and whether it's on Azure's side or yours."
+    }
+   ],
+   "hint": "All of Azure, the services you use, or one single resource?",
+   "explain": "Global → Azure Status. Your services and regions → Service Health. One resource → Resource Health.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-017",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "Service Health shows a team only the outages and maintenance relevant to the services and regions it uses. How does it know which ones matter?",
+   "options": [
+    {
+     "text": "It shows every Azure service in every region",
+     "why": "That's Azure Status, the global view."
+    },
+    {
+     "text": "You're signed in to your account",
+     "why": "Correct. Learn: because you're signed in, Service Health knows which services matter to you."
+    },
+    {
+     "text": "It reads your Service Trust Portal library",
+     "why": "The Service Trust Portal is unrelated."
+    },
+    {
+     "text": "You email Microsoft a list of services each month",
+     "why": "No list is needed."
+    }
+   ],
+   "answer": 1,
+   "hint": "The view is personalized. What tells Azure who you are and what you use?",
+   "explain": "Service Health is personalized because you're signed in.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-018",
+   "unit": "U03",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "An ops lead suspects the same type of Azure issue hits their region every few months and wants to check past events. What does Learn say helps?",
+   "options": [
+    {
+     "text": "The Service Trust Portal keeps them",
+     "why": "The Service Trust Portal holds compliance documents."
+    },
+    {
+     "text": "Alerts are deleted once resolved",
+     "why": "Alerts are retained, not deleted."
+    },
+    {
+     "text": "Azure Advisor keeps the health history",
+     "why": "Advisor gives recommendations; it isn't the place for health history."
+    },
+    {
+     "text": "Historical alerts are kept for trends",
+     "why": "Correct. Learn: historical alerts are retained so you can spot recurring trends."
+    }
+   ],
+   "answer": 3,
+   "hint": "Looking back over past events needs a record. Does Service Health keep one?",
+   "explain": "Service Health keeps history for trend spotting and links to support.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-019",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": false,
+   "difficulty": "easy",
+   "q": "What is Azure Monitor?",
+   "options": [
+    {
+     "text": "A portal where Microsoft publishes its compliance documents",
+     "why": "That's the Service Trust Portal."
+    },
+    {
+     "text": "A declarative language for writing Azure deployment templates",
+     "why": "That's Bicep (or ARM template JSON)."
+    },
+    {
+     "text": "A tool for estimating what future Azure resources will cost",
+     "why": "That's the pricing calculator."
+    },
+    {
+     "text": "A platform that collects, analyzes and acts on monitoring data",
+     "why": "Correct. Azure Monitor collects logs and metrics, stores them centrally, and makes them available through dashboards, queries and alerts."
+    }
+   ],
+   "answer": 3,
+   "hint": "It gathers logs and metrics and lets you respond to them.",
+   "explain": "Azure Monitor is the platform for monitoring data across your resources and applications.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-020",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An engineer wants to write and run queries against the data that Azure Monitor collects. Which tool in the Azure portal should they open?",
+   "options": [
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor shows recommendations. It isn't a query tool."
+    },
+    {
+     "text": "Log Analytics",
+     "why": "Correct. Log Analytics is where you write and run queries on Azure Monitor data."
+    },
+    {
+     "text": "Resource Health",
+     "why": "Resource Health shows the health of individual resources, not query results."
+    },
+    {
+     "text": "Azure Arc",
+     "why": "Arc extends management to non-Azure resources."
+    }
+   ],
+   "answer": 1,
+   "hint": "You need the place where queries against collected logs are written.",
+   "explain": "Log Analytics lets you do anything from simple filtering (all errors in the last hour) to advanced trend analysis.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-021",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Your servers run in Azure, in an on-premises datacenter and in another cloud. Can Azure Monitor collect data from all of them?",
+   "options": [
+    {
+     "text": "No, Azure Monitor works with Azure resources and nothing else",
+     "why": "Learn says Azure Monitor works with on-premises and multicloud environments as well as Azure."
+    },
+    {
+     "text": "Yes, it works with Azure, on-premises and multicloud environments",
+     "why": "Correct. Azure Monitor works across Azure, on-premises and multicloud."
+    },
+    {
+     "text": "Yes, but just for servers that are in the same Azure region",
+     "why": "Region doesn't limit Azure Monitor's reach."
+    },
+    {
+     "text": "Yes, but just for servers that run the Windows operating system",
+     "why": "Learn doesn't restrict Azure Monitor to Windows."
+    }
+   ],
+   "answer": 1,
+   "hint": "Azure Monitor isn't limited to where the server runs.",
+   "explain": "Azure Monitor collects data from Azure, on-premises and multicloud sources and stores it centrally.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-022",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "multi",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "From which TWO layers does Azure Monitor gather logs and metrics, according to Microsoft Learn? (Select two.)",
+   "options": [
+    {
+     "text": "Applications",
+     "why": "Correct. Azure Monitor collects data from applications."
+    },
+    {
+     "text": "The Service Trust Portal",
+     "why": "The Service Trust Portal is a document library, not a monitored layer."
+    },
+    {
+     "text": "The Azure pricing calculator",
+     "why": "The pricing calculator is a planning tool, not a monitored layer."
+    },
+    {
+     "text": "Operating systems",
+     "why": "Correct. Azure Monitor collects data from operating systems."
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "hint": "Think of the layers of a running system, from the code down to the platform.",
+   "explain": "Azure Monitor gathers logs and metrics from your applications, operating systems and network layers.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-023",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Azure Monitor stores the data it collects centrally.",
+     "answer": true,
+     "why": "It stores data centrally and makes it available through dashboards, queries and alerts."
+    },
+    {
+     "text": "Log Analytics can only do simple filtering, not analysis of trends over time.",
+     "answer": false,
+     "why": "Log Analytics supports simple filtering and advanced analytics, such as visualizing trends."
+    },
+    {
+     "text": "Azure Monitor and Azure Service Health are two names for the same service.",
+     "answer": false,
+     "why": "Service Health reports on Azure's services. Azure Monitor collects data from your own resources and apps."
+    }
+   ],
+   "hint": "Advanced analysis such as trends is possible in Log Analytics. Platform health is a different service.",
+   "explain": "Azure Monitor centralizes your data, Log Analytics queries it, and Service Health is a separate service about Azure itself.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-024",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each question to the tool that answers it.",
+   "choices": [
+    "Log Analytics",
+    "Resource Health",
+    "Azure Advisor"
+   ],
+   "items": [
+    {
+     "text": "\"Show every error our web servers logged in the last hour\"",
+     "answer": 0,
+     "why": "Querying collected log data is done in Log Analytics."
+    },
+    {
+     "text": "\"Is this VM down because of a problem on Azure's side?\"",
+     "answer": 1,
+     "why": "Resource Health tells you whether a resource's problem is on Azure's side or yours."
+    },
+    {
+     "text": "\"How could we make our deployment more reliable?\"",
+     "answer": 2,
+     "why": "Advisor recommends improvements, including reliability."
+    }
+   ],
+   "hint": "Searching logs, checking one resource's condition, or getting suggestions?",
+   "explain": "Query your data → Log Analytics. Health of one resource → Resource Health. Improvement suggestions → Advisor.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-025",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "A support engineer wants to know how many failed sign-in errors their app logged each day for the past month, shown as a trend. What should they use?",
+   "options": [
+    {
+     "text": "A ReadOnly lock that freezes the app's settings",
+     "why": "A lock prevents changes. It doesn't analyze logs."
+    },
+    {
+     "text": "A Log Analytics query over the collected logs",
+     "why": "Correct. Log Analytics can run advanced queries to visualize trends over time."
+    },
+    {
+     "text": "The Azure pricing calculator's monthly estimate",
+     "why": "The calculator estimates costs. It has no log data."
+    },
+    {
+     "text": "The global Azure Status page for the last month",
+     "why": "Azure Status shows global Azure health, not your app's logs."
+    }
+   ],
+   "answer": 1,
+   "hint": "Counting errors per day over a month means querying stored records.",
+   "explain": "Log Analytics goes beyond simple filtering: it can analyze and visualize trends over time.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-026",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An ops team wants the logs and metrics it collects to be stored centrally and available through dashboards, queries and alerts. Which Azure service does this?",
+   "options": [
+    {
+     "text": "Azure Monitor",
+     "why": "Correct. Azure Monitor gathers logs and metrics, stores them centrally and makes them available through dashboards, queries and alerts."
+    },
+    {
+     "text": "Azure Status",
+     "why": "Azure Status shows global Azure health."
+    },
+    {
+     "text": "Azure Marketplace",
+     "why": "Marketplace sells third-party solutions."
+    },
+    {
+     "text": "Microsoft Purview",
+     "why": "Purview governs data estates, not monitoring telemetry."
+    }
+   ],
+   "answer": 0,
+   "explain": "Collect, analyze and act on monitoring data → Azure Monitor.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-027",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "match",
+   "scenario": false,
+   "difficulty": "medium",
+   "q": "Match each data example to whether Azure Monitor treats it as a metric or a log.",
+   "choices": [
+    "Metric",
+    "Log"
+   ],
+   "items": [
+    {
+     "text": "CPU percentage sampled every minute",
+     "answer": 0,
+     "why": "Metrics are numbers measured over time."
+    },
+    {
+     "text": "An error message with a timestamp",
+     "answer": 1,
+     "why": "Logs are records of events."
+    },
+    {
+     "text": "Network bytes in per minute",
+     "answer": 0,
+     "why": "A number measured over time is a metric."
+    },
+    {
+     "text": "A record that a user signed in at 09:02",
+     "answer": 1,
+     "why": "An event record is a log."
+    }
+   ],
+   "explain": "Metrics = numbers over time; logs = event records.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-028",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An ops team wants the on-call engineer emailed and a runbook started whenever an Azure Monitor alert fires. Which part of an alert controls this?",
+   "options": [
+    {
+     "text": "The action group",
+     "why": "Correct. The action group controls who gets notified and what happens next."
+    },
+    {
+     "text": "The resource lock",
+     "why": "Locks prevent deletion or changes. They aren't part of alerting."
+    },
+    {
+     "text": "The alert rule",
+     "why": "The alert rule specifies the condition, not who is notified."
+    },
+    {
+     "text": "The initiative",
+     "why": "Initiatives group Azure Policy definitions."
+    }
+   ],
+   "answer": 0,
+   "hint": "One part decides when the alert fires. Another decides who is told and what runs.",
+   "explain": "An alert rule defines the condition; an action group defines the notifications and actions.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-029",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "A developer wants to monitor the performance and usage of a live web application. Which Azure Monitor feature fits?",
+   "options": [
+    {
+     "text": "Microsoft Purview",
+     "why": "Purview governs data, not app performance."
+    },
+    {
+     "text": "Application Insights",
+     "why": "Correct. Application Insights monitors web app performance and usage."
+    },
+    {
+     "text": "Azure Arc",
+     "why": "Arc extends Azure management to non-Azure resources."
+    },
+    {
+     "text": "Azure Status",
+     "why": "Azure Status shows the global health of Azure services."
+    }
+   ],
+   "answer": 1,
+   "explain": "Application Insights tracks request rates, response times, failures, dependencies, page loads, users and server counters.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-030",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "You want an email when a VM's CPU stays above 80%. What kind of alert is this?",
+   "options": [
+    {
+     "text": "A Service Trust Portal notification",
+     "why": "The Service Trust Portal notifies you about updated compliance documents, not CPU."
+    },
+    {
+     "text": "A metric alert",
+     "why": "Correct. CPU percentage is a metric, so this is a metric-based alert."
+    },
+    {
+     "text": "A credit alert",
+     "why": "Credit alerts track Azure Prepayment for EA customers."
+    },
+    {
+     "text": "A budget alert",
+     "why": "Budget alerts are about spending, not CPU."
+    }
+   ],
+   "answer": 1,
+   "hint": "CPU percentage is a number measured over time. Which alert type watches numbers?",
+   "explain": "Learn's example of a metric alert is emailing you when a VM's CPU stays above 80%.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-031",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "Your web app gets almost no traffic overnight, but you need to know it's still responding at 3 a.m. Which Application Insights feature helps?",
+   "options": [
+    {
+     "text": "Availability tests",
+     "why": "Correct. Availability tests send synthetic requests to your app, so you know it's responding even during low-traffic periods."
+    },
+    {
+     "text": "Resource tags with owner names",
+     "why": "Tags are metadata for organizing resources. They don't check availability."
+    },
+    {
+     "text": "A ReadOnly resource lock",
+     "why": "A lock prevents deletion or changes. It doesn't test whether the app responds."
+    },
+    {
+     "text": "Budget alerts in Cost Management",
+     "why": "Budget alerts track spending, not app availability."
+    }
+   ],
+   "answer": 0,
+   "hint": "There are no real visitors at 3 a.m. What can send test requests instead?",
+   "explain": "Availability tests send synthetic requests to check that your app responds, even when real users aren't there.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-032",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "yesno",
+   "scenario": false,
+   "difficulty": "hard",
+   "q": "For each statement, select Yes if the statement is true. Otherwise, select No.",
+   "rows": [
+    {
+     "text": "Application Insights can monitor a web app that runs on-premises.",
+     "answer": true,
+     "why": "Application Insights monitors web apps whether they run in Azure, on-premises or in another cloud."
+    },
+    {
+     "text": "You must change your application's code to use Application Insights.",
+     "answer": false,
+     "why": "You can add an SDK, or enable the Application Insights agent without code changes."
+    },
+    {
+     "text": "An action group created for Azure Monitor can also be used by Service Health and Azure Advisor.",
+     "answer": true,
+     "why": "Action groups are reusable across Azure Monitor, Service Health and Azure Advisor."
+    },
+    {
+     "text": "Log-based alerts can only watch a single resource.",
+     "answer": false,
+     "why": "A log alert can watch for an error pattern across multiple resources."
+    }
+   ],
+   "hint": "It works on-premises too, and it can be enabled without touching the code. One alert can cover many resources.",
+   "explain": "App Insights works anywhere and doesn't require code changes; action groups are reusable; log alerts can span many resources.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-033",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "match",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "Match each monitoring need to the right Azure Monitor feature.",
+   "choices": [
+    "Metric alert",
+    "Log alert",
+    "Application Insights",
+    "Log Analytics"
+   ],
+   "items": [
+    {
+     "text": "Email the team when a VM's CPU stays above 80%",
+     "answer": 0,
+     "why": "A numeric threshold on CPU is a metric alert."
+    },
+    {
+     "text": "Notify the team when a specific error pattern appears across many resources",
+     "answer": 1,
+     "why": "Watching for an error pattern in logs across resources is a log-based alert."
+    },
+    {
+     "text": "Track page load times and user sessions of a web app",
+     "answer": 2,
+     "why": "Application Insights monitors page load times, user counts and session trends."
+    },
+    {
+     "text": "Run an ad-hoc query to find all errors from yesterday",
+     "answer": 3,
+     "why": "Writing and running queries on collected data is done in Log Analytics."
+    }
+   ],
+   "hint": "A number crossing a limit, a pattern in logs, an app's behavior, or writing queries?",
+   "explain": "Metric alerts watch numbers, log alerts watch log patterns, Application Insights watches web apps, and Log Analytics runs queries.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-034",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "hard",
+   "q": "An app suddenly becomes slow. Application Insights shows the app's own code is fast, but calls to an external payment API take 8 seconds. Which Application Insights capability revealed this?",
+   "options": [
+    {
+     "text": "The Azure Status page for the region",
+     "why": "Azure Status shows global Azure health, not your app's dependencies."
+    },
+    {
+     "text": "Department spending quota alerts",
+     "why": "Spending quota alerts are about EA department budgets."
+    },
+    {
+     "text": "Dependency call monitoring",
+     "why": "Correct. Application Insights tracks dependency calls (calls your app makes to other services) and how long they take."
+    },
+    {
+     "text": "Sensitive data classification",
+     "why": "Data classification is Microsoft Purview."
+    }
+   ],
+   "answer": 2,
+   "hint": "The slow part is an external service that the app calls. What is being tracked?",
+   "explain": "Application Insights monitors dependency calls and their performance, which helps you find slow external services.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-035",
+   "unit": "U04",
+   "pool": "mock",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "easy",
+   "q": "An admin wants to define the condition “CPU above 80% for 5 minutes” for an Azure Monitor alert. Which part of the alert holds that condition?",
+   "options": [
+    {
+     "text": "The resource lock",
+     "why": "Locks prevent deletion or changes."
+    },
+    {
+     "text": "Log Analytics workspace name",
+     "why": "A workspace name doesn't define alert conditions."
+    },
+    {
+     "text": "The action group",
+     "why": "The action group controls who gets notified and what happens next."
+    },
+    {
+     "text": "The alert rule",
+     "why": "Correct. You create an alert rule that specifies the condition."
+    }
+   ],
+   "answer": 3,
+   "explain": "Alert rule = condition; action group = who/what next.",
+   "origin": "lab500"
+  },
+  {
+   "id": "lp3m4-036",
+   "unit": "U04",
+   "pool": "practice",
+   "type": "single",
+   "scenario": true,
+   "difficulty": "medium",
+   "q": "A web app runs slowly and the team wants to see the server's CPU, memory and network usage alongside request data. Which Azure Monitor feature can show these counters?",
+   "options": [
+    {
+     "text": "Application Insights",
+     "why": "Correct. Application Insights monitors server performance counters such as CPU, memory and network usage, along with requests and dependencies."
+    },
+    {
+     "text": "Microsoft Cost Management",
+     "why": "Cost Management tracks spending."
+    },
+    {
+     "text": "Azure Advisor",
+     "why": "Advisor gives recommendations, not live counters."
+    },
+    {
+     "text": "Azure Status",
+     "why": "Azure Status shows global Azure health."
+    }
+   ],
+   "answer": 0,
+   "hint": "They want server counters next to request data, in the tool made for web apps.",
+   "explain": "Application Insights: requests, dependencies, page loads/users/sessions, server counters, availability tests.",
+   "origin": "lab500"
+  }
+ ]
+}
