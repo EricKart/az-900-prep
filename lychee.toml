@@ -11,6 +11,4 @@ exclude = [
   'ossrdbms-aad\.database\.windows\.net',
   # Works in a browser, but answers automated checks with 403
   '^https://shell\.azure\.com',
-  # The course site: remove this line once aryantripathi.dev/az-900 is live
-  '^https://aryantripathi\.dev/az-900',
 ]
